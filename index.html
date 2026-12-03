@@ -15,7 +15,7 @@
       --muted: #93a7c4;
       --border: rgba(255, 255, 255, 0.1);
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
     body { background: var(--bg); color: var(--text); min-height: 100vh; padding: 16px; }
     .container { max-width: 1120px; margin: 0 auto; }
     .topbar {
@@ -47,7 +47,7 @@
       border-radius: 14px;
       padding: 14px;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
       gap: 10px;
       margin-bottom: 16px;
     }
@@ -165,6 +165,10 @@
         <option value="Women Division 1">Women Division 1</option>
         <option value="Men Premier League">Men Premier League</option>
         <option value="Men Division 1">Men Division 1</option>
+      </select>
+
+      <select id="teamFilter" aria-label="Filter by team">
+        <option value="ALL">All Teams</option>
       </select>
 
       <select id="stageFilter" aria-label="Filter by season stage">
@@ -405,6 +409,30 @@
       divSelect.value = orderedDivisions.includes(currentVal) ? currentVal : "ALL";
     }
 
+    function populateTeamFilter() {
+      const teamSelect = document.getElementById("teamFilter");
+      if (!teamSelect) return;
+      const currentVal = teamSelect.value || "ALL";
+      const yearVal = document.getElementById("yearFilter")?.value || "ALL";
+      const divVal = document.getElementById("divisionFilter")?.value || "ALL";
+
+      const teamSet = new Set();
+      if (Array.isArray(DATASET.players)) {
+        DATASET.players.forEach(p => {
+          const t = String(p.team || "").trim();
+          if (!t) return;
+          const divOk = divVal === "ALL" || p.division === divVal;
+          const yearOk = yearVal === "ALL" || Boolean(p.by_year && p.by_year[yearVal]);
+          if (divOk && yearOk) teamSet.add(t);
+        });
+      }
+
+      const sortedTeams = Array.from(teamSet).sort((a, b) => a.localeCompare(b));
+      teamSelect.innerHTML = `<option value="ALL">All Teams</option>` +
+        sortedTeams.map(t => `<option value="${t}">${t}</option>`).join("");
+      teamSelect.value = sortedTeams.includes(currentVal) ? currentVal : "ALL";
+    }
+
     async function loadData() {
       try {
         const res = await fetch("./knbl_dashboard_data.json");
@@ -415,6 +443,7 @@
       }
       populateYearFilter();
       populateDivisionFilter();
+      populateTeamFilter();
       render();
     }
 
@@ -452,21 +481,24 @@
       const scopeLabel = yearVal === "ALL" ? "All Years" : `${yearVal} Season`;
 
       const matchingGames = Array.isArray(DATASET.games)
-        ? DATASET.games.filter(g => {
-            const samePlayer = String(g.player || "").toLowerCase() === String(player.player || "").toLowerCase()
-              && String(g.team || "").toLowerCase() === String(player.team || "").toLowerCase()
-              && (!player.division || !g.division || g.division === player.division);
-            const yearOk = yearVal === "ALL" || extractGameYear(g) === yearVal;
-            const stageOk = stageVal === "all" || String(g.stage || "regular").toLowerCase().includes(stageVal === "playoffs" ? "playoff" : "reg");
-            return samePlayer && yearOk && stageOk;
-          }).slice(0, 5)
+        ? DATASET.games
+            .filter(g => {
+              const samePlayer = String(g.player || "").toLowerCase() === String(player.player || "").toLowerCase()
+                && String(g.team || "").toLowerCase() === String(player.team || "").toLowerCase()
+                && (!player.division || !g.division || g.division === player.division);
+              const yearOk = yearVal === "ALL" || extractGameYear(g) === yearVal;
+              const stageOk = stageVal === "all" || String(g.stage || "regular").toLowerCase().includes(stageVal === "playoffs" ? "playoff" : "reg");
+              return samePlayer && yearOk && stageOk;
+            })
+            .sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")))
+            .slice(0, 5)
         : [];
 
       const gamesHtml = matchingGames.length
         ? `<div class="game-list">` + matchingGames.map(g => `
             <div class="game-row">
               <span>${formatStageBadge(g.stage)} ${g.date || ""} ${g.opponent ? `vs ${g.opponent}` : ""}</span>
-              <strong>${g.pts ?? 0} PTS / ${g.reb ?? 0} REB / ${g.ast ?? 0} AST</strong>
+              <strong>${g.pts ?? 0} PTS / ${g.reb ?? 0} REB / ${g.ast ?? 0} AST / ${g.blk ?? 0} BLK (${g.eff ?? 0} EFF)</strong>
             </div>
           `).join("") + `</div>`
         : "";
@@ -517,6 +549,7 @@
     function render() {
       const yearVal = document.getElementById("yearFilter").value;
       const divVal = document.getElementById("divisionFilter").value;
+      const teamVal = document.getElementById("teamFilter")?.value || "ALL";
       const stageVal = document.getElementById("stageFilter").value;
       const statKey = document.getElementById("statSelect").value;
       const query = document.getElementById("searchInput").value.trim().toLowerCase();
@@ -524,22 +557,25 @@
       const statLabel = STAT_LABELS[statKey] || statKey.toUpperCase();
       const stageLabel = STAGE_LABELS[stageVal] || "All Games";
       const yearPrefix = yearVal === "ALL" ? "" : `${yearVal} • `;
+      const scopeParts = [divVal === "ALL" ? "All Divisions" : divVal];
+      if (teamVal !== "ALL") scopeParts.push(teamVal);
 
       document.getElementById("activeStatHeader").textContent = statLabel;
       document.getElementById("tableTitle").textContent =
-        `${yearPrefix}${divVal === "ALL" ? "All Divisions" : divVal} (${stageLabel}) — ${statLabel} Leaders`;
+        `${yearPrefix}${scopeParts.join(" — ")} (${stageLabel}) — ${statLabel} Leaders`;
 
       const filtered = DATASET.players
         .map(p => ({ base: p, stats: getStageStats(p, stageVal, yearVal) }))
         .filter(({ base, stats }) => {
           if (!stats) return false;
           const divMatch = divVal === "ALL" || base.division === divVal;
+          const teamMatch = teamVal === "ALL" || base.team === teamVal;
           const qMatch = !query ||
             base.player.toLowerCase().includes(query) ||
             base.team.toLowerCase().includes(query);
           const stageGp = stats?.gp ?? 0;
           const stageMatch = (yearVal !== "ALL" || stageVal !== "all") ? stageGp > 0 : true;
-          return divMatch && qMatch && stageMatch;
+          return divMatch && teamMatch && qMatch && stageMatch;
         })
         .sort((a, b) => {
           if (PCT_META[statKey]) {
@@ -589,7 +625,13 @@
       renderPlayerDetail(activeMatch.base, stageVal, yearVal);
     }
 
-    ["yearFilter", "divisionFilter", "stageFilter", "statSelect"].forEach(id => {
+    ["yearFilter", "divisionFilter"].forEach(id => {
+      document.getElementById(id)?.addEventListener("change", () => {
+        populateTeamFilter();
+        render();
+      });
+    });
+    ["teamFilter", "stageFilter", "statSelect"].forEach(id => {
       document.getElementById(id)?.addEventListener("change", render);
     });
     document.getElementById("searchInput")?.addEventListener("input", render);
