@@ -11,6 +11,8 @@
       --panel-2: #122442;
       --accent: #00b8ff;
       --gold: #ffb800;
+      --ok: #38d399;
+      --warn: #f59e0b;
       --text: #f3f7fc;
       --muted: #93a7c4;
       --border: rgba(255, 255, 255, 0.1);
@@ -60,6 +62,40 @@
       color: var(--text);
       font-size: 0.92rem;
     }
+    .subbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .toggle-group {
+      display: inline-flex;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .toggle-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .toggle-btn.active {
+      background: var(--gold);
+      color: #050d1a;
+    }
+    .qual-note {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
     .grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 16px; }
     @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
     .card {
@@ -72,10 +108,32 @@
     .card h2 { font-size: 1.05rem; margin-bottom: 10px; color: var(--gold); }
     table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
     th, td { padding: 9px 8px; text-align: left; border-bottom: 1px solid var(--border); }
-    th { color: var(--muted); font-weight: 600; cursor: pointer; user-select: none; }
+    th { color: var(--muted); font-weight: 600; user-select: none; }
     tr.player-row:hover { background: rgba(0, 184, 255, 0.08); cursor: pointer; }
     .stat-hi { color: var(--gold); font-weight: 700; }
     .stat-sub { color: var(--muted); font-weight: 500; font-size: 0.8rem; margin-left: 4px; }
+    .qual-pill {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    .qual-yes { background: rgba(56, 211, 153, 0.14); color: var(--ok); border: 1px solid rgba(56, 211, 153, 0.35); }
+    .qual-no { background: rgba(245, 158, 11, 0.14); color: var(--warn); border: 1px solid rgba(245, 158, 11, 0.35); }
+    .inline-link-btn {
+      margin-left: 8px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--gold);
+      background: rgba(255, 184, 0, 0.14);
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
     .detail-box { display: flex; flex-direction: column; gap: 10px; }
     .detail-header {
       background: var(--panel-2);
@@ -215,6 +273,16 @@
       <input id="searchInput" type="text" placeholder="Search player or team (e.g. Storms, Malaikas)..." />
     </div>
 
+    <div class="subbar">
+      <div id="qualToggleGroup" class="toggle-group" role="group" aria-label="Leaderboard qualification filter">
+        <button type="button" id="btnQualified" data-qual="qualified" class="toggle-btn active" aria-pressed="true">Qualified Only</button>
+        <button type="button" id="btnAllPlayers" data-qual="all" class="toggle-btn" aria-pressed="false">All Players</button>
+      </div>
+      <div id="qualCaption" class="qual-note">
+        Qualification: &ge;50% of team games played; FG%/2P% &ge;15 att, 3P% &ge;8 3PA, FT% &ge;8 FTA.
+      </div>
+    </div>
+
     <div class="grid">
       <div class="card">
         <h2 id="tableTitle">Leaderboard</h2>
@@ -248,6 +316,17 @@
     const PPV_ENABLED = false;
     let DATASET = { years: [], players: [], games: [] };
     let selectedPlayerKey = null;
+    let qualificationMode = "qualified"; // "qualified" | "all"
+
+    const QUAL_RULES = {
+      minTeamGpRatio: 0.5,
+      minAttempts: {
+        fg_pct: 15,
+        two_pct: 15,
+        tp_pct: 8,
+        ft_pct: 8,
+      },
+    };
 
     const PREFERRED_DIVISIONS = [
       "Women Premier League",
@@ -286,10 +365,10 @@
     };
 
     const PCT_META = {
-      ft_pct: { madeKey: "ftm", attKey: "fta" },
-      fg_pct: { madeKey: "fgm", attKey: "fga" },
-      two_pct: { madeKey: "two_pm", attKey: "two_pa" },
-      tp_pct: { madeKey: "tpm", attKey: "tpa" },
+      ft_pct: { madeKey: "ftm", attKey: "fta", label: "FTA" },
+      fg_pct: { madeKey: "fgm", attKey: "fga", label: "FGA" },
+      two_pct: { madeKey: "two_pm", attKey: "two_pa", label: "2PA" },
+      tp_pct: { madeKey: "tpm", attKey: "tpa", label: "3PA" },
     };
 
     const STAGE_LABELS = {
@@ -340,6 +419,88 @@
 
     function getPlayerKey(player) {
       return `${player.division}::${player.player}::${player.team}`;
+    }
+
+    function buildTeamGamesMap(scopedItems, yearVal, stageVal) {
+      const dateSetsByTeam = new Map();
+
+      if (Array.isArray(DATASET.games) && DATASET.games.length > 0) {
+        for (const g of DATASET.games) {
+          const team = String(g.team || "").trim();
+          const date = String(g.date || "").slice(0, 10);
+          if (!team || !date) continue;
+          const yearOk = yearVal === "ALL" || extractGameYear(g) === yearVal;
+          const stageOk =
+            stageVal === "all" ||
+            String(g.stage || "regular").toLowerCase().includes(stageVal === "playoffs" ? "playoff" : "reg");
+          if (!yearOk || !stageOk) continue;
+
+          if (!dateSetsByTeam.has(team)) dateSetsByTeam.set(team, new Set());
+          dateSetsByTeam.get(team).add(date);
+        }
+      }
+
+      const teamGamesMap = new Map();
+      for (const [team, set] of dateSetsByTeam.entries()) {
+        teamGamesMap.set(team, set.size);
+      }
+
+      // Fallback / floor from player GP if game-level rows aren't present for a team in this slice
+      for (const item of scopedItems || []) {
+        const team = String(item.base?.team || "").trim();
+        const gp = Number(item.stats?.gp ?? 0);
+        if (!team) continue;
+        const current = teamGamesMap.get(team) ?? 0;
+        if (gp > current) teamGamesMap.set(team, gp);
+      }
+
+      return teamGamesMap;
+    }
+
+    function evaluateQualification(item, teamGamesMap, statKey) {
+      const team = String(item.base?.team || "").trim();
+      const gp = Number(item.stats?.gp ?? 0);
+      const teamGames = Number(teamGamesMap.get(team) ?? gp);
+      const minGp = teamGames > 0 ? Math.max(1, Math.ceil(teamGames * QUAL_RULES.minTeamGpRatio)) : 1;
+      const gpOk = gp >= minGp;
+
+      const reasons = [];
+      if (!gpOk) {
+        reasons.push(`${gp}/${teamGames} GP (need ${minGp})`);
+      }
+
+      let volOk = true;
+      const minAtt = QUAL_RULES.minAttempts[statKey];
+      if (typeof minAtt === "number" && PCT_META[statKey]) {
+        const { attKey, label } = PCT_META[statKey];
+        const attempts = Number(item.stats?.[attKey] ?? 0);
+        if (attempts < minAtt) {
+          volOk = false;
+          reasons.push(`${attempts}/${minAtt} ${label}`);
+        }
+      }
+
+      return {
+        qualified: gpOk && volOk,
+        gpOk,
+        volOk,
+        teamGames,
+        minGp,
+        reasonText: reasons.join(" • "),
+      };
+    }
+
+    function setQualificationMode(nextMode) {
+      if (nextMode !== "qualified" && nextMode !== "all") return;
+      qualificationMode = nextMode;
+
+      document.querySelectorAll("#qualToggleGroup .toggle-btn").forEach(btn => {
+        const active = btn.dataset.qual === qualificationMode;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-pressed", String(active));
+      });
+
+      render();
     }
 
     function formatStageBadge(rawStage) {
@@ -469,7 +630,7 @@
         </div>`;
     }
 
-    function renderPlayerDetail(player, stageVal, yearVal) {
+    function renderPlayerDetail(player, stageVal, yearVal, qualInfo) {
       const detailEl = document.getElementById("playerDetail");
       if (!player) {
         detailEl.innerHTML = `<p class="empty">No player selected for this filter.</p>`;
@@ -479,6 +640,11 @@
       const splits = getScopedSplits(player, yearVal);
       const activeStats = getStageStats(player, stageVal, yearVal) || splits.all || enrichTwoPointStats(player);
       const scopeLabel = yearVal === "ALL" ? "All Years" : `${yearVal} Season`;
+      const qualStatusLine = qualInfo
+        ? (qualInfo.qualified
+            ? `<span class="qual-pill qual-yes">Qualified</span>`
+            : `<span class="qual-pill qual-no">Unqualified: ${qualInfo.reasonText || "Below threshold"}</span>`)
+        : "";
 
       const matchingGames = Array.isArray(DATASET.games)
         ? DATASET.games
@@ -505,7 +671,7 @@
 
       detailEl.innerHTML = `
         <div class="detail-header">
-          <div class="detail-name">${player.player}</div>
+          <div class="detail-name">${player.player} ${qualStatusLine}</div>
           <div class="detail-sub">${player.team} • ${player.division || ""} • ${scopeLabel}</div>
         </div>
 
@@ -564,7 +730,7 @@
       document.getElementById("tableTitle").textContent =
         `${yearPrefix}${scopeParts.join(" — ")} (${stageLabel}) — ${statLabel} Leaders`;
 
-      const filtered = DATASET.players
+      const sliceScoped = DATASET.players
         .map(p => ({ base: p, stats: getStageStats(p, stageVal, yearVal) }))
         .filter(({ base, stats }) => {
           if (!stats) return false;
@@ -576,35 +742,58 @@
           const stageGp = stats?.gp ?? 0;
           const stageMatch = (yearVal !== "ALL" || stageVal !== "all") ? stageGp > 0 : true;
           return divMatch && teamMatch && qMatch && stageMatch;
-        })
-        .sort((a, b) => {
-          if (PCT_META[statKey]) {
-            const { madeKey, attKey } = PCT_META[statKey];
-            const aAtt = Number(a.stats?.[attKey] ?? 0);
-            const bAtt = Number(b.stats?.[attKey] ?? 0);
-            if ((aAtt > 0) !== (bAtt > 0)) return bAtt > 0 ? 1 : -1;
-            const pctDiff = Number(b.stats?.[statKey] ?? 0) - Number(a.stats?.[statKey] ?? 0);
-            if (pctDiff !== 0) return pctDiff;
-            return Number(b.stats?.[madeKey] ?? 0) - Number(a.stats?.[madeKey] ?? 0);
-          }
-          return Number(b.stats?.[statKey] ?? 0) - Number(a.stats?.[statKey] ?? 0);
         });
+
+      const teamGamesMap = buildTeamGamesMap(sliceScoped, yearVal, stageVal);
+
+      const enriched = sliceScoped.map(item => ({
+        ...item,
+        qual: evaluateQualification(item, teamGamesMap, statKey),
+      }));
+
+      const totalMatchingCount = enriched.length;
+      const qualifiedCount = enriched.filter(x => x.qual.qualified).length;
+
+      const filtered = (qualificationMode === "qualified"
+        ? enriched.filter(x => x.qual.qualified)
+        : enriched
+      ).sort((a, b) => {
+        if (PCT_META[statKey]) {
+          const { madeKey, attKey } = PCT_META[statKey];
+          const aAtt = Number(a.stats?.[attKey] ?? 0);
+          const bAtt = Number(b.stats?.[attKey] ?? 0);
+          if ((aAtt > 0) !== (bAtt > 0)) return bAtt > 0 ? 1 : -1;
+          const pctDiff = Number(b.stats?.[statKey] ?? 0) - Number(a.stats?.[statKey] ?? 0);
+          if (pctDiff !== 0) return pctDiff;
+          return Number(b.stats?.[madeKey] ?? 0) - Number(a.stats?.[madeKey] ?? 0);
+        }
+        return Number(b.stats?.[statKey] ?? 0) - Number(a.stats?.[statKey] ?? 0);
+      });
 
       const tbody = document.getElementById("leaderboardBody");
       if (!filtered.length) {
-        tbody.innerHTML = `<tr><td colspan="5" class="empty">No matching players found for ${yearPrefix}${stageLabel}. Export <code>knbl_dashboard_data.json</code> or adjust filters.</td></tr>`;
+        const showAllBtn = qualificationMode === "qualified" && totalMatchingCount > 0
+          ? `<button type="button" id="emptyShowAllBtn" class="inline-link-btn">Show All (${totalMatchingCount})</button>`
+          : "";
+        tbody.innerHTML = `<tr><td colspan="5" class="empty">No ${qualificationMode === "qualified" ? "qualified " : ""}players found for ${yearPrefix}${stageLabel} (${qualifiedCount}/${totalMatchingCount} qualified). ${showAllBtn}</td></tr>`;
+        document.getElementById("emptyShowAllBtn")?.addEventListener("click", () => setQualificationMode("all"));
         document.getElementById("playerDetail").innerHTML = `<p class="empty">No player selected for this filter.</p>`;
         return;
       }
 
-      tbody.innerHTML = filtered.map(({ base, stats }, idx) => {
+      tbody.innerHTML = filtered.map(({ base, stats, qual }, idx) => {
         const pKey = getPlayerKey(base);
+        const badgeHtml = qualificationMode === "all"
+          ? (qual.qualified
+              ? `<span class="qual-pill qual-yes">QUAL</span>`
+              : `<span class="qual-pill qual-no" title="${qual.reasonText}">${qual.reasonText || "UNQUAL"}</span>`)
+          : "";
         return `
           <tr class="player-row" data-pkey="${encodeURIComponent(pKey)}">
             <td>${idx + 1}</td>
-            <td><strong>${base.player}</strong></td>
+            <td><strong>${base.player}</strong>${badgeHtml}</td>
             <td>${base.team}</td>
-            <td>${stats.gp}</td>
+            <td>${stats.gp}/${qual.teamGames}</td>
             <td class="stat-hi">${formatLeaderboardValue(statKey, stats)}</td>
           </tr>
         `;
@@ -614,7 +803,7 @@
         tr.addEventListener("click", () => {
           selectedPlayerKey = decodeURIComponent(tr.dataset.pkey);
           const match = filtered.find(item => getPlayerKey(item.base) === selectedPlayerKey) || filtered[0];
-          renderPlayerDetail(match.base, stageVal, yearVal);
+          renderPlayerDetail(match.base, stageVal, yearVal, match.qual);
         });
       });
 
@@ -622,8 +811,12 @@
         (selectedPlayerKey && filtered.find(item => getPlayerKey(item.base) === selectedPlayerKey)) ||
         filtered[0];
       selectedPlayerKey = getPlayerKey(activeMatch.base);
-      renderPlayerDetail(activeMatch.base, stageVal, yearVal);
+      renderPlayerDetail(activeMatch.base, stageVal, yearVal, activeMatch.qual);
     }
+
+    document.querySelectorAll("#qualToggleGroup .toggle-btn").forEach(btn => {
+      btn.addEventListener("click", () => setQualificationMode(btn.dataset.qual));
+    });
 
     ["yearFilter", "divisionFilter"].forEach(id => {
       document.getElementById(id)?.addEventListener("change", () => {
