@@ -49,7 +49,7 @@
       border-radius: 14px;
       padding: 14px;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 10px;
       margin-bottom: 16px;
     }
@@ -200,13 +200,14 @@
       border-top: 1px solid var(--border);
       padding-top: 10px;
     }
-  </style>
+  @media (max-width: 560px) { .split-grid { grid-template-columns: 1fr; } .pill { padding: 8px 6px; } .pill .val { font-size: 1rem; } }
+</style>
 </head>
 <body>
   <div class="container">
     <div class="topbar">
       <div class="brand">
-        <h1>KNBL INTERACTIVE STATS HUB</h1>
+        <h1>KNBL STATS HUB</h1>
         <p>Search any player, team, or stat category across KNBL match weekends</p>
       </div>
       <div id="accessBadge" class="badge-free">OPEN ACCESS • FREE PREVIEW</div>
@@ -781,7 +782,8 @@
         return;
       }
 
-      tbody.innerHTML = filtered.map(({ base, stats, qual }, idx) => {
+      const rowsToRender = teamVal === "ALL" ? filtered.slice(0, 20) : filtered;
+      tbody.innerHTML = rowsToRender.map(({ base, stats, qual }, idx) => {
         const pKey = getPlayerKey(base);
         const badgeHtml = qualificationMode === "all"
           ? (qual.qualified
