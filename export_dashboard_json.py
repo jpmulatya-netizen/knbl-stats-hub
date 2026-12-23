@@ -748,12 +748,39 @@ def load_stat_rows() -> list[dict]:
     return []
 
 
+
+_MIN_RE = re.compile(r"^(\d+):([0-5]\d)(?::([0-5]\d))?$")
+
+def parse_min_seconds(val) -> int:
+    if val is None or isinstance(val, bool):
+        return 0
+    if isinstance(val, (int, float)):
+        return max(0, int(round(float(val) * 60))) if val <= 300 else max(0, int(round(float(val))))
+    s = clean_text(val)
+    if not s or s.upper() in {"DNP", "N/A", "-", "--", "DNS"}:
+        return 0
+    m = _MIN_RE.match(s)
+    if m:
+        a, b, c = int(m.group(1)), int(m.group(2)), m.group(3)
+        return (a * 3600 + b * 60 + int(c)) if c is not None else (a * 60 + b)
+    try:
+        num = float(s)
+        return max(0, int(round(num * 60)))
+    except ValueError:
+        return 0
+
+def format_min_mmss(seconds: int) -> str:
+    sec = max(0, int(seconds or 0))
+    m, s = divmod(sec, 60)
+    return f"{m}:{s:02d}"
+
 def build_stat_bucket() -> dict:
     return {
         "dates": set(),
         "game_count": 0,
         "pts": 0.0, "reb": 0.0, "ast": 0.0, "stl": 0.0, "blk": 0.0, "to": 0.0, "eff": 0.0,
         "plus_minus": 0.0,
+        "min_sec": 0,
         "fgm": 0.0, "fga": 0.0, "tpm": 0.0, "tpa": 0.0, "ftm": 0.0, "fta": 0.0,
     }
 
@@ -770,6 +797,9 @@ def add_to_bucket(b: dict, game: dict) -> None:
     b["to"] += game["to"]
     b["eff"] += game["eff"]
     b["plus_minus"] += game["plus_minus"]
+    _gmin = int(game.get("min_sec", 0) or 0)
+    if _gmin <= 3600:
+        b["min_sec"] += _gmin
     b["fgm"] += game["fgm"]
     b["fga"] += game["fga"]
     b["tpm"] += game["tpm"]
@@ -787,6 +817,10 @@ def finalize_bucket(b: dict) -> dict:
             "pmg": 0.0,
             "pts": 0.0, "reb": 0.0, "ast": 0.0, "stl": 0.0, "blk": 0.0, "to": 0.0, "eff": 0.0,
             "plus_minus": 0.0,
+            "min_sec": 0,
+            "min_total": 0.0,
+            "min_display": "0:00",
+            "mpg": 0.0,
             "fgm": 0.0, "fga": 0.0, "fg_pct": 0.0,
             "tpm": 0.0, "tpa": 0.0, "tp_pct": 0.0,
             "ftm": 0.0, "fta": 0.0, "ft_pct": 0.0,
@@ -809,6 +843,10 @@ def finalize_bucket(b: dict) -> dict:
         "to": round(b["to"], 1),
         "eff": round(b["eff"], 1),
         "plus_minus": round(b["plus_minus"], 1),
+        "min_sec": int(b.get("min_sec", 0) or 0),
+        "min_total": round((b.get("min_sec", 0) or 0) / 60.0, 1),
+        "min_display": format_min_mmss(b.get("min_sec", 0) or 0),
+        "mpg": round(((b.get("min_sec", 0) or 0) / 60.0) / gp, 1),
         "fgm": round(b["fgm"], 1),
         "fga": round(b["fga"], 1),
         "fg_pct": round((b["fgm"] / b["fga"] * 100), 1) if b["fga"] > 0 else 0.0,
@@ -918,6 +956,9 @@ def main():
 
         stage = normalize_stage(row.get("Stage", ""), date, division)
 
+        _raw_min = clean_text(row.get("MIN", "")).upper()
+        if _raw_min in {"DNP", "DNS"}:
+            continue
         parsed_rows.append({
             "date": date,
             "year": year,
@@ -928,6 +969,7 @@ def main():
             "opponent": opp,
             "player": player,
             "min": clean_text(row.get("MIN", "")),
+            "min_sec": parse_min_seconds(row.get("MIN", "")),
             "pts": to_float(row.get("PTS")),
             "reb": to_float(row.get("TOT_REB")),
             "ast": to_float(row.get("AS")),
@@ -1001,7 +1043,7 @@ def main():
 
     for game_obj in parsed_rows:
         _p_base = re.sub(r"\s*\(c\)\s*$", "", re.sub(r"\s+", " ", game_obj.get("player") or ""), flags=re.I).strip().lower()
-        if _lb_allowed_players and _p_base not in _lb_allowed_players:
+        if False and _lb_allowed_players and _p_base not in _lb_allowed_players:
             continue
         _g_div = (game_obj.get("division") or "").strip().lower()
         _g_tm = re.sub(r"\s*\([^)]*\)", "", game_obj.get("team") or "").strip().lower()
@@ -1116,7 +1158,12 @@ def main():
         encoding="utf-8",
     )
     print(f"Exported {len(payload['players'])} players and {len(payload['games'])} deduplicated game rows to {OUT_JSON}")
-    publish_to_github(OUT_JSON)
+    _pub_payload = json.loads(OUT_JSON.read_text(encoding='utf-8')) if OUT_JSON.exists() else {}
+    _pub_count = len(_pub_payload.get('players', [])) if isinstance(_pub_payload, dict) else 0
+    if _pub_count < 50 and os.environ.get('KNBL_FORCE_PUBLISH') != '1':
+        print(f'ABORT PUBLISH: players count ({_pub_count}) < 50. Set KNBL_FORCE_PUBLISH=1 to override.')
+    else:
+        publish_to_github(OUT_JSON)
 
 
 if __name__ == "__main__":
