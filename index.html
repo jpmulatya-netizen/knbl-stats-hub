@@ -246,6 +246,7 @@
           <option value="tpg">Turnovers Per Game (TO/G)</option>
           <option value="epg">Efficiency Per Game (EFF/G)</option>
           <option value="pmg">Plus / Minus Per Game (+/- /G)</option>
+          <option value="mpg">Minutes Per Game (MPG)</option>
         </optgroup>
         <optgroup label="Shooting Percentages">
           <option value="ft_pct">Free Throw Percentage (FT%)</option>
@@ -255,6 +256,7 @@
         </optgroup>
         <optgroup label="Season Totals">
           <option value="pts">Total Points (PTS)</option>
+          <option value="min_total">Total Minutes (MIN)</option>
           <option value="reb">Total Rebounds (REB)</option>
           <option value="ast">Total Assists (AST)</option>
           <option value="stl">Total Steals (STL)</option>
@@ -345,6 +347,8 @@
       tpg: "TO/G",
       epg: "EFF/G",
       pmg: "+/-/G",
+      mpg: "MPG",
+     min_total: "MIN",
       ft_pct: "FT%",
       fg_pct: "FG%",
       two_pct: "2P%",
@@ -528,6 +532,15 @@
         return `${pct}%<span class="stat-sub">(${made}/${att})</span>`;
       }
       const val = stats[statKey] ?? 0;
+        if (statKey === "mpg") {
+    const num = Number(val);
+    return Number.isFinite(num) ? num.toFixed(1) : "0.0";
+  }
+  if (statKey === "min_total") {
+    if (stats.min_display) return stats.min_display;
+    const num = Number(val);
+    return Number.isFinite(num) ? String(Math.round(num)) : "0";
+  }
       if (statKey === "pmg" || statKey === "plus_minus") {
         return formatSignedStat(val);
       }
