@@ -422,9 +422,16 @@
       return yearVal === "ALL" ? enrichTwoPointStats(player) : null;
     }
 
-    function getPlayerKey(player) {
-      return `${player.division}::${player.player}::${player.team}`;
-    }
+    function getPlayerKey(player, mergeDivisions = false) {
+  const team = String(player.team || "").trim().toUpperCase();
+  const name = String(player.player || "").trim().toLowerCase();
+  if (mergeDivisions) {
+    return `ALL::${team}::${name}`;
+  }
+  const div = String(player.division || "").trim();
+  return `${div}::${team}::${name}`;
+}
+
 
     function buildTeamGamesMap(scopedItems, yearVal, stageVal) {
       const dateSetsByTeam = new Map();
