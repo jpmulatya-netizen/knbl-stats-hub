@@ -1,0 +1,45 @@
+name: Check Dashboard
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Check inline script syntax
+        run: |
+          node -e '
+            const fs = require("fs");
+            const vm = require("vm");
+            const html = fs.readFileSync("index.html", "utf8");
+            const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)];
+            if (!scripts.length) throw new Error("No inline script found");
+            scripts.forEach((m, i) => {
+              new vm.Script(m[1], { filename: `index.html:script${i}` });
+            });
+          '
+      - name: Check for duplicate (division, team, player) entries in JSON
+        run: |
+          node -e '
+            const fs = require("fs");
+            const data = JSON.parse(fs.readFileSync("knbl_dashboard_data.json", "utf8"));
+            const rows = Array.isArray(data.players) ? data.players : [];
+            const seen = new Set();
+            const dupes = [];
+            for (const p of rows) {
+              const key = `${String(p.division || "").trim()}::${String(p.team || "").trim().toUpperCase()}::${String(p.player || "").trim().toLowerCase()}`;
+              if (seen.has(key)) dupes.push(key);
+              seen.add(key);
+            }
+            if (dupes.length) {
+              throw new Error("Duplicate player keys found:\n" + dupes.join("\n"));
+            }
+          '
