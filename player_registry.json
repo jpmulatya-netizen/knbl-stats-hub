@@ -1,0 +1,6602 @@
+{
+  "version": 1,
+  "players": [
+    {
+      "player_id": "PLY-0001",
+      "canonical_name": "Adhar Kuel",
+      "division": "Men Division 1",
+      "teams": [
+        "Clique Mambas"
+      ],
+      "aliases": [
+        "Adhar Kuel"
+      ]
+    },
+    {
+      "player_id": "PLY-0002",
+      "canonical_name": "Brian Kakibo",
+      "division": "Men Division 1",
+      "teams": [
+        "Clique Mambas"
+      ],
+      "aliases": [
+        "Brian Kakibo"
+      ]
+    },
+    {
+      "player_id": "PLY-0003",
+      "canonical_name": "Duke Mairura (C)",
+      "division": "Men Division 1",
+      "teams": [
+        "Clique Mambas"
+      ],
+      "aliases": [
+        "Duke Mairura (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0004",
+      "canonical_name": "Eugene Mugendi",
+      "division": "Men Division 1",
+      "teams": [
+        "Clique Mambas"
+      ],
+      "aliases": [
+        "Eugene Mugendi"
+      ]
+    },
+    {
+      "player_id": "PLY-0005",
+      "canonical_name": "Ian Mwangi",
+      "division": "Men Division 1",
+      "teams": [
+        "Clique Mambas"
+      ],
+      "aliases": [
+        "Ian Mwangi"
+      ]
+    },
+    {
+      "player_id": "PLY-0006",
+      "canonical_name": "Majok Kaijan",
+      "division": "Men Division 1",
+      "teams": [
+        "Clique Mambas"
+      ],
+      "aliases": [
+        "Majok Kaijan"
+      ]
+    },
+    {
+      "player_id": "PLY-0007",
+      "canonical_name": "Mark Nhial",
+      "division": "Men Division 1",
+      "teams": [
+        "Clique Mambas"
+      ],
+      "aliases": [
+        "Mark Nhial"
+      ]
+    },
+    {
+      "player_id": "PLY-0008",
+      "canonical_name": "Matheu Sisulu",
+      "division": "Men Division 1",
+      "teams": [
+        "Clique Mambas"
+      ],
+      "aliases": [
+        "Matheu Sisulu"
+      ]
+    },
+    {
+      "player_id": "PLY-0009",
+      "canonical_name": "Morgan Miare",
+      "division": "Men Division 1",
+      "teams": [
+        "Clique Mambas"
+      ],
+      "aliases": [
+        "Morgan Miare"
+      ]
+    },
+    {
+      "player_id": "PLY-0010",
+      "canonical_name": "Yai Garang",
+      "division": "Men Division 1",
+      "teams": [
+        "Clique Mambas"
+      ],
+      "aliases": [
+        "Yai Garang"
+      ]
+    },
+    {
+      "player_id": "PLY-0011",
+      "canonical_name": "Zawadi Joshua",
+      "division": "Men Division 1",
+      "teams": [
+        "Clique Mambas"
+      ],
+      "aliases": [
+        "Zawadi Joshua"
+      ]
+    },
+    {
+      "player_id": "PLY-0012",
+      "canonical_name": "chaba Eddy",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "chaba Eddy"
+      ]
+    },
+    {
+      "player_id": "PLY-0013",
+      "canonical_name": "Cliff Omollo",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Cliff Omollo"
+      ]
+    },
+    {
+      "player_id": "PLY-0014",
+      "canonical_name": "Cliff Omondi",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Cliff Omondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0015",
+      "canonical_name": "Edmond Chaba",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Edmond Chaba"
+      ]
+    },
+    {
+      "player_id": "PLY-0016",
+      "canonical_name": "Eric Ochieng",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Eric Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0017",
+      "canonical_name": "Ferdinand Kumba",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Ferdinand Kumba"
+      ]
+    },
+    {
+      "player_id": "PLY-0018",
+      "canonical_name": "Fiston Sengemoja",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Fiston Sengemoja"
+      ]
+    },
+    {
+      "player_id": "PLY-0019",
+      "canonical_name": "Hezron Omondi",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Hezron Omondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0020",
+      "canonical_name": "James Mwandika",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "James Mwandika"
+      ]
+    },
+    {
+      "player_id": "PLY-0021",
+      "canonical_name": "James Mwandikwa",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "James Mwandikwa"
+      ]
+    },
+    {
+      "player_id": "PLY-0022",
+      "canonical_name": "Kelvin Odeke",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Kelvin Odeke"
+      ]
+    },
+    {
+      "player_id": "PLY-0023",
+      "canonical_name": "Kevin Odeke",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Kevin Odeke"
+      ]
+    },
+    {
+      "player_id": "PLY-0024",
+      "canonical_name": "Kombo Abdul-Haq",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Kombo Abdul-Haq"
+      ]
+    },
+    {
+      "player_id": "PLY-0025",
+      "canonical_name": "Linus Kausi",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Linus Kausi"
+      ]
+    },
+    {
+      "player_id": "PLY-0026",
+      "canonical_name": "Linux Kamusi",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Linux Kamusi"
+      ]
+    },
+    {
+      "player_id": "PLY-0028",
+      "canonical_name": "Michael Maina",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Michael Maina"
+      ]
+    },
+    {
+      "player_id": "PLY-0029",
+      "canonical_name": "Mitchell Okello",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Mitchell Okello"
+      ]
+    },
+    {
+      "player_id": "PLY-0030",
+      "canonical_name": "Monte Kimber",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Monte Kimber"
+      ]
+    },
+    {
+      "player_id": "PLY-0031",
+      "canonical_name": "ochola Stephen",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "ochola Stephen"
+      ]
+    },
+    {
+      "player_id": "PLY-0032",
+      "canonical_name": "Omondi Hezron",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Omondi Hezron"
+      ]
+    },
+    {
+      "player_id": "PLY-0033",
+      "canonical_name": "Philip Kiplagat",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Philip Kiplagat"
+      ]
+    },
+    {
+      "player_id": "PLY-0034",
+      "canonical_name": "sengemoja feston",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "sengemoja feston"
+      ]
+    },
+    {
+      "player_id": "PLY-0035",
+      "canonical_name": "Stephen Otieno",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Stephen Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0036",
+      "canonical_name": "Swaleh Mbarak",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Swaleh Mbarak",
+        "Mbarak swaleh"
+      ]
+    },
+    {
+      "player_id": "PLY-0037",
+      "canonical_name": "Wade Deng",
+      "division": "Men Division 1",
+      "teams": [
+        "Coastal Kings"
+      ],
+      "aliases": [
+        "Wade Deng"
+      ]
+    },
+    {
+      "player_id": "PLY-0038",
+      "canonical_name": "Bartdin Ali",
+      "division": "Men Division 1",
+      "teams": [
+        "JKUAT Straycats"
+      ],
+      "aliases": [
+        "Bartdin Ali"
+      ]
+    },
+    {
+      "player_id": "PLY-0039",
+      "canonical_name": "Brilliant Sitati",
+      "division": "Men Division 1",
+      "teams": [
+        "JKUAT Straycats"
+      ],
+      "aliases": [
+        "Brilliant Sitati"
+      ]
+    },
+    {
+      "player_id": "PLY-0040",
+      "canonical_name": "Craig Amuok",
+      "division": "Men Division 1",
+      "teams": [
+        "JKUAT Straycats"
+      ],
+      "aliases": [
+        "Craig Amuok"
+      ]
+    },
+    {
+      "player_id": "PLY-0041",
+      "canonical_name": "Cristiphine Matoke",
+      "division": "Men Division 1",
+      "teams": [
+        "JKUAT Straycats"
+      ],
+      "aliases": [
+        "Cristiphine Matoke"
+      ]
+    },
+    {
+      "player_id": "PLY-0042",
+      "canonical_name": "Jeremy Junior",
+      "division": "Men Division 1",
+      "teams": [
+        "JKUAT Straycats"
+      ],
+      "aliases": [
+        "Jeremy Junior"
+      ]
+    },
+    {
+      "player_id": "PLY-0043",
+      "canonical_name": "John Onyango",
+      "division": "Men Division 1",
+      "teams": [
+        "JKUAT Straycats"
+      ],
+      "aliases": [
+        "John Onyango"
+      ]
+    },
+    {
+      "player_id": "PLY-0044",
+      "canonical_name": "Joshua Faraja",
+      "division": "Men Division 1",
+      "teams": [
+        "JKUAT Straycats"
+      ],
+      "aliases": [
+        "Joshua Faraja"
+      ]
+    },
+    {
+      "player_id": "PLY-0045",
+      "canonical_name": "Raymond Ochieng",
+      "division": "Men Division 1",
+      "teams": [
+        "JKUAT Straycats"
+      ],
+      "aliases": [
+        "Raymond Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0046",
+      "canonical_name": "Sean Ogila",
+      "division": "Men Division 1",
+      "teams": [
+        "JKUAT Straycats"
+      ],
+      "aliases": [
+        "Sean Ogila"
+      ]
+    },
+    {
+      "player_id": "PLY-0047",
+      "canonical_name": "Sheldon Owino",
+      "division": "Men Division 1",
+      "teams": [
+        "JKUAT Straycats"
+      ],
+      "aliases": [
+        "Sheldon Owino"
+      ]
+    },
+    {
+      "player_id": "PLY-0048",
+      "canonical_name": "Tonny Mwenda",
+      "division": "Men Division 1",
+      "teams": [
+        "JKUAT Straycats"
+      ],
+      "aliases": [
+        "Tonny Mwenda"
+      ]
+    },
+    {
+      "player_id": "PLY-0049",
+      "canonical_name": "Biko K",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Biko K"
+      ]
+    },
+    {
+      "player_id": "PLY-0050",
+      "canonical_name": "Charles Banda",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Charles Banda"
+      ]
+    },
+    {
+      "player_id": "PLY-0051",
+      "canonical_name": "Cristiphine Matoke",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Cristiphine Matoke"
+      ]
+    },
+    {
+      "player_id": "PLY-0052",
+      "canonical_name": "Derrick M",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Derrick M"
+      ]
+    },
+    {
+      "player_id": "PLY-0053",
+      "canonical_name": "Frank Atei",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Frank Atei"
+      ]
+    },
+    {
+      "player_id": "PLY-0054",
+      "canonical_name": "Frederick Onyango",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Frederick Onyango"
+      ]
+    },
+    {
+      "player_id": "PLY-0055",
+      "canonical_name": "Hilary Simba",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Hilary Simba"
+      ]
+    },
+    {
+      "player_id": "PLY-0056",
+      "canonical_name": "Isiah Kiyaka",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Isiah Kiyaka"
+      ]
+    },
+    {
+      "player_id": "PLY-0057",
+      "canonical_name": "Jack Iganga",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Jack Iganga"
+      ]
+    },
+    {
+      "player_id": "PLY-0058",
+      "canonical_name": "John Mbata",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "John Mbata"
+      ]
+    },
+    {
+      "player_id": "PLY-0059",
+      "canonical_name": "Luka G",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Luka G"
+      ]
+    },
+    {
+      "player_id": "PLY-0060",
+      "canonical_name": "Moffart Ogeri",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Moffart Ogeri"
+      ]
+    },
+    {
+      "player_id": "PLY-0061",
+      "canonical_name": "Nick Otindo",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Nick Otindo"
+      ]
+    },
+    {
+      "player_id": "PLY-0062",
+      "canonical_name": "Philbert Adhola",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Philbert Adhola"
+      ]
+    },
+    {
+      "player_id": "PLY-0063",
+      "canonical_name": "S Peter M",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "S Peter M"
+      ]
+    },
+    {
+      "player_id": "PLY-0064",
+      "canonical_name": "Silas Kinyanjui",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Silas Kinyanjui"
+      ]
+    },
+    {
+      "player_id": "PLY-0065",
+      "canonical_name": "Vincent O",
+      "division": "Men Division 1",
+      "teams": [
+        "Kisii Raptors"
+      ],
+      "aliases": [
+        "Vincent O"
+      ]
+    },
+    {
+      "player_id": "PLY-0066",
+      "canonical_name": "Anthony Lekayan",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Anthony Lekayan"
+      ]
+    },
+    {
+      "player_id": "PLY-0067",
+      "canonical_name": "Anthony Otieno",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Anthony Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0068",
+      "canonical_name": "Brandon Juma",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Brandon Juma"
+      ]
+    },
+    {
+      "player_id": "PLY-0069",
+      "canonical_name": "Derick Omondi",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Derick Omondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0070",
+      "canonical_name": "Erick Mutiso",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Erick Mutiso"
+      ]
+    },
+    {
+      "player_id": "PLY-0071",
+      "canonical_name": "Frank Mwinzi (C)",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Frank Mwinzi (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0072",
+      "canonical_name": "Jeff Barasa",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Jeff Barasa"
+      ]
+    },
+    {
+      "player_id": "PLY-0073",
+      "canonical_name": "Jim Okoth",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Jim Okoth"
+      ]
+    },
+    {
+      "player_id": "PLY-0074",
+      "canonical_name": "Lesley Alenga",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Lesley Alenga"
+      ]
+    },
+    {
+      "player_id": "PLY-0075",
+      "canonical_name": "Mark Kaira",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Mark Kaira"
+      ]
+    },
+    {
+      "player_id": "PLY-0076",
+      "canonical_name": "Maxwel Ouma",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Maxwel Ouma"
+      ]
+    },
+    {
+      "player_id": "PLY-0077",
+      "canonical_name": "Polycarp Ogechi",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Polycarp Ogechi"
+      ]
+    },
+    {
+      "player_id": "PLY-0078",
+      "canonical_name": "Prince Wandera",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Prince Wandera"
+      ]
+    },
+    {
+      "player_id": "PLY-0079",
+      "canonical_name": "Rooney Onyango",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Rooney Onyango"
+      ]
+    },
+    {
+      "player_id": "PLY-0080",
+      "canonical_name": "Sidney Bosire",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Sidney Bosire"
+      ]
+    },
+    {
+      "player_id": "PLY-0081",
+      "canonical_name": "Victor Mokua",
+      "division": "Men Division 1",
+      "teams": [
+        "Moi Air Base (MAB)"
+      ],
+      "aliases": [
+        "Victor Mokua"
+      ]
+    },
+    {
+      "player_id": "PLY-0082",
+      "canonical_name": "Billy Otieno",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Billy Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0083",
+      "canonical_name": "Bior Aguer",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Bior Aguer"
+      ]
+    },
+    {
+      "player_id": "PLY-0084",
+      "canonical_name": "Brian Oyoo",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Brian Oyoo"
+      ]
+    },
+    {
+      "player_id": "PLY-0085",
+      "canonical_name": "Brian Ziruel",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Brian Ziruel"
+      ]
+    },
+    {
+      "player_id": "PLY-0086",
+      "canonical_name": "Bwana F",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Bwana F"
+      ]
+    },
+    {
+      "player_id": "PLY-0087",
+      "canonical_name": "Calvin Ochieng",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Calvin Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0088",
+      "canonical_name": "Collins Kwata",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Collins Kwata"
+      ]
+    },
+    {
+      "player_id": "PLY-0089",
+      "canonical_name": "Darius Matere",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Darius Matere"
+      ]
+    },
+    {
+      "player_id": "PLY-0090",
+      "canonical_name": "Francis Bwana",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Francis Bwana"
+      ]
+    },
+    {
+      "player_id": "PLY-0091",
+      "canonical_name": "George Obumbo",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "George Obumbo"
+      ]
+    },
+    {
+      "player_id": "PLY-0092",
+      "canonical_name": "Geue Gesho",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Geue Gesho"
+      ]
+    },
+    {
+      "player_id": "PLY-0093",
+      "canonical_name": "Kingsley Quansah",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Kingsley Quansah"
+      ]
+    },
+    {
+      "player_id": "PLY-0094",
+      "canonical_name": "Lucas Otieno",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Lucas Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0095",
+      "canonical_name": "Majaliwa Gati",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Majaliwa Gati"
+      ]
+    },
+    {
+      "player_id": "PLY-0096",
+      "canonical_name": "Matere D",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Matere D"
+      ]
+    },
+    {
+      "player_id": "PLY-0097",
+      "canonical_name": "Newborn Omondi",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Newborn Omondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0099",
+      "canonical_name": "Oyoo B",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Oyoo B"
+      ]
+    },
+    {
+      "player_id": "PLY-0100",
+      "canonical_name": "Peter Ochieng",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Peter Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0101",
+      "canonical_name": "Ronald Ojuka",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Ronald Ojuka",
+        "Ojuka R"
+      ]
+    },
+    {
+      "player_id": "PLY-0102",
+      "canonical_name": "Spencer Kweyu",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Spencer Kweyu"
+      ]
+    },
+    {
+      "player_id": "PLY-0104",
+      "canonical_name": "Stephine Yang",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Stephine Yang"
+      ]
+    },
+    {
+      "player_id": "PLY-0105",
+      "canonical_name": "Titus Kioko",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Titus Kioko"
+      ]
+    },
+    {
+      "player_id": "PLY-0106",
+      "canonical_name": "Titus Musembi",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Titus Musembi"
+      ]
+    },
+    {
+      "player_id": "PLY-0107",
+      "canonical_name": "ZIRUEL BRIAN",
+      "division": "Men Division 1",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "ZIRUEL BRIAN"
+      ]
+    },
+    {
+      "player_id": "PLY-0108",
+      "canonical_name": "Adrian O.",
+      "division": "Men Division 1",
+      "teams": [
+        "Shoot 4 Life"
+      ],
+      "aliases": [
+        "Adrian O."
+      ]
+    },
+    {
+      "player_id": "PLY-0109",
+      "canonical_name": "Ali J.",
+      "division": "Men Division 1",
+      "teams": [
+        "Shoot 4 Life"
+      ],
+      "aliases": [
+        "Ali J."
+      ]
+    },
+    {
+      "player_id": "PLY-0110",
+      "canonical_name": "Daniel S",
+      "division": "Men Division 1",
+      "teams": [
+        "Shoot 4 Life"
+      ],
+      "aliases": [
+        "Daniel S"
+      ]
+    },
+    {
+      "player_id": "PLY-0111",
+      "canonical_name": "Dynoken O.",
+      "division": "Men Division 1",
+      "teams": [
+        "Shoot 4 Life"
+      ],
+      "aliases": [
+        "Dynoken O."
+      ]
+    },
+    {
+      "player_id": "PLY-0112",
+      "canonical_name": "Fred M.",
+      "division": "Men Division 1",
+      "teams": [
+        "Shoot 4 Life"
+      ],
+      "aliases": [
+        "Fred M."
+      ]
+    },
+    {
+      "player_id": "PLY-0113",
+      "canonical_name": "Ian M.",
+      "division": "Men Division 1",
+      "teams": [
+        "Shoot 4 Life"
+      ],
+      "aliases": [
+        "Ian M."
+      ]
+    },
+    {
+      "player_id": "PLY-0114",
+      "canonical_name": "Micah W",
+      "division": "Men Division 1",
+      "teams": [
+        "Shoot 4 Life"
+      ],
+      "aliases": [
+        "Micah W"
+      ]
+    },
+    {
+      "player_id": "PLY-0115",
+      "canonical_name": "Michael D.",
+      "division": "Men Division 1",
+      "teams": [
+        "Shoot 4 Life"
+      ],
+      "aliases": [
+        "Michael D."
+      ]
+    },
+    {
+      "player_id": "PLY-0116",
+      "canonical_name": "Solo M",
+      "division": "Men Division 1",
+      "teams": [
+        "Shoot 4 Life"
+      ],
+      "aliases": [
+        "Solo M"
+      ]
+    },
+    {
+      "player_id": "PLY-0117",
+      "canonical_name": "Walter C.",
+      "division": "Men Division 1",
+      "teams": [
+        "Shoot 4 Life"
+      ],
+      "aliases": [
+        "Walter C."
+      ]
+    },
+    {
+      "player_id": "PLY-0118",
+      "canonical_name": "Webi M.",
+      "division": "Men Division 1",
+      "teams": [
+        "Shoot 4 Life"
+      ],
+      "aliases": [
+        "Webi M."
+      ]
+    },
+    {
+      "player_id": "PLY-0119",
+      "canonical_name": "Allan Miricho",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Allan Miricho"
+      ]
+    },
+    {
+      "player_id": "PLY-0120",
+      "canonical_name": "Boniface Lochom",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Boniface Lochom"
+      ]
+    },
+    {
+      "player_id": "PLY-0121",
+      "canonical_name": "Brian Awiti",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Brian Awiti"
+      ]
+    },
+    {
+      "player_id": "PLY-0122",
+      "canonical_name": "Chris Warutere",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Chris Warutere"
+      ]
+    },
+    {
+      "player_id": "PLY-0123",
+      "canonical_name": "Christopher Okwiri",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Christopher Okwiri"
+      ]
+    },
+    {
+      "player_id": "PLY-0124",
+      "canonical_name": "Collins Ochieng",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Collins Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0125",
+      "canonical_name": "Derick Wachira",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Derick Wachira"
+      ]
+    },
+    {
+      "player_id": "PLY-0126",
+      "canonical_name": "Eddie Opiyo",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Eddie Opiyo"
+      ]
+    },
+    {
+      "player_id": "PLY-0127",
+      "canonical_name": "Edwin Kinyua",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Edwin Kinyua"
+      ]
+    },
+    {
+      "player_id": "PLY-0128",
+      "canonical_name": "Emmanuel Kipruto",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Emmanuel Kipruto"
+      ]
+    },
+    {
+      "player_id": "PLY-0129",
+      "canonical_name": "Fazul Hamisi (C)",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Fazul Hamisi (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0130",
+      "canonical_name": "Fortune Lwango",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Fortune Lwango"
+      ]
+    },
+    {
+      "player_id": "PLY-0131",
+      "canonical_name": "Isaac Kitongo",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Isaac Kitongo"
+      ]
+    },
+    {
+      "player_id": "PLY-0132",
+      "canonical_name": "Joseph Owino",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Joseph Owino"
+      ]
+    },
+    {
+      "player_id": "PLY-0133",
+      "canonical_name": "Noah Wasike",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Noah Wasike"
+      ]
+    },
+    {
+      "player_id": "PLY-0134",
+      "canonical_name": "Peter Odhiambo",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Peter Odhiambo"
+      ]
+    },
+    {
+      "player_id": "PLY-0135",
+      "canonical_name": "Peter Ouma",
+      "division": "Men Division 1",
+      "teams": [
+        "Snipers Basketball"
+      ],
+      "aliases": [
+        "Peter Ouma"
+      ]
+    },
+    {
+      "player_id": "PLY-0136",
+      "canonical_name": "Damian Ojijo",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Damian Ojijo"
+      ]
+    },
+    {
+      "player_id": "PLY-0137",
+      "canonical_name": "Ian Ochieng",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Ian Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0138",
+      "canonical_name": "Ian Opiyo",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Ian Opiyo"
+      ]
+    },
+    {
+      "player_id": "PLY-0139",
+      "canonical_name": "Jacob Juma",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Jacob Juma"
+      ]
+    },
+    {
+      "player_id": "PLY-0140",
+      "canonical_name": "Jesse Kwame",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Jesse Kwame"
+      ]
+    },
+    {
+      "player_id": "PLY-0141",
+      "canonical_name": "Kennedy Nyoti",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Kennedy Nyoti"
+      ]
+    },
+    {
+      "player_id": "PLY-0142",
+      "canonical_name": "Kigen Klyde",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Kigen Klyde"
+      ]
+    },
+    {
+      "player_id": "PLY-0143",
+      "canonical_name": "Mike Ohanga",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Mike Ohanga"
+      ]
+    },
+    {
+      "player_id": "PLY-0144",
+      "canonical_name": "Moses Ochieng",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Moses Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0145",
+      "canonical_name": "Nick Louis",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Nick Louis"
+      ]
+    },
+    {
+      "player_id": "PLY-0146",
+      "canonical_name": "Oscar Onyango",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Oscar Onyango"
+      ]
+    },
+    {
+      "player_id": "PLY-0147",
+      "canonical_name": "Ray Opiyo",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Ray Opiyo"
+      ]
+    },
+    {
+      "player_id": "PLY-0148",
+      "canonical_name": "Reuben Pere",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Reuben Pere"
+      ]
+    },
+    {
+      "player_id": "PLY-0149",
+      "canonical_name": "Robert Kamau",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Robert Kamau"
+      ]
+    },
+    {
+      "player_id": "PLY-0150",
+      "canonical_name": "Shilton Ochieng",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Shilton Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0151",
+      "canonical_name": "Simon Mwaura",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Simon Mwaura"
+      ]
+    },
+    {
+      "player_id": "PLY-0152",
+      "canonical_name": "Trevor Otieno",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Trevor Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0153",
+      "canonical_name": "Tyrel Odongo",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Tyrel Odongo"
+      ]
+    },
+    {
+      "player_id": "PLY-0154",
+      "canonical_name": "Willis Mboya",
+      "division": "Men Division 1",
+      "teams": [
+        "Strathmore Blades 1"
+      ],
+      "aliases": [
+        "Willis Mboya"
+      ]
+    },
+    {
+      "player_id": "PLY-0155",
+      "canonical_name": "Adrian Githinji",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Adrian Githinji"
+      ]
+    },
+    {
+      "player_id": "PLY-0156",
+      "canonical_name": "Ajak Simon",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Ajak Simon"
+      ]
+    },
+    {
+      "player_id": "PLY-0157",
+      "canonical_name": "Allan Juma",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Allan Juma"
+      ]
+    },
+    {
+      "player_id": "PLY-0158",
+      "canonical_name": "Amos Hakim",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Amos Hakim"
+      ]
+    },
+    {
+      "player_id": "PLY-0159",
+      "canonical_name": "Anthony Eric",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Anthony Eric"
+      ]
+    },
+    {
+      "player_id": "PLY-0160",
+      "canonical_name": "Arop Munydhang",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Arop Munydhang"
+      ]
+    },
+    {
+      "player_id": "PLY-0161",
+      "canonical_name": "Austin Muriuki",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Austin Muriuki"
+      ]
+    },
+    {
+      "player_id": "PLY-0162",
+      "canonical_name": "Charles Jacob",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Charles Jacob"
+      ]
+    },
+    {
+      "player_id": "PLY-0163",
+      "canonical_name": "Darlington Kisivuli",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Darlington Kisivuli"
+      ]
+    },
+    {
+      "player_id": "PLY-0164",
+      "canonical_name": "Elton Mineene",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Elton Mineene"
+      ]
+    },
+    {
+      "player_id": "PLY-0165",
+      "canonical_name": "George Kamanu",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "George Kamanu"
+      ]
+    },
+    {
+      "player_id": "PLY-0166",
+      "canonical_name": "Jackson Waweru",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Jackson Waweru"
+      ]
+    },
+    {
+      "player_id": "PLY-0167",
+      "canonical_name": "Joshua Athian",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Joshua Athian"
+      ]
+    },
+    {
+      "player_id": "PLY-0168",
+      "canonical_name": "Moses Gichana",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Moses Gichana"
+      ]
+    },
+    {
+      "player_id": "PLY-0169",
+      "canonical_name": "Moses Miriuki",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Moses Miriuki"
+      ]
+    },
+    {
+      "player_id": "PLY-0170",
+      "canonical_name": "Patrick Otango",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Patrick Otango"
+      ]
+    },
+    {
+      "player_id": "PLY-0171",
+      "canonical_name": "Titus Waibale",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Titus Waibale"
+      ]
+    },
+    {
+      "player_id": "PLY-0172",
+      "canonical_name": "Vitumbiko Mponela",
+      "division": "Men Division 1",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Vitumbiko Mponela"
+      ]
+    },
+    {
+      "player_id": "PLY-0173",
+      "canonical_name": "Brian Musili",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Brian Musili"
+      ]
+    },
+    {
+      "player_id": "PLY-0174",
+      "canonical_name": "Brian Ochieng",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Brian Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0175",
+      "canonical_name": "Collins Ojango",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Collins Ojango"
+      ]
+    },
+    {
+      "player_id": "PLY-0176",
+      "canonical_name": "Daniel Mwita",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Daniel Mwita"
+      ]
+    },
+    {
+      "player_id": "PLY-0177",
+      "canonical_name": "Duke Owen",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Duke Owen"
+      ]
+    },
+    {
+      "player_id": "PLY-0178",
+      "canonical_name": "Emmanuel Kimilu",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Emmanuel Kimilu"
+      ]
+    },
+    {
+      "player_id": "PLY-0179",
+      "canonical_name": "Ian Choge",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Ian Choge"
+      ]
+    },
+    {
+      "player_id": "PLY-0180",
+      "canonical_name": "Opiyo Messi",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Opiyo Messi"
+      ]
+    },
+    {
+      "player_id": "PLY-0181",
+      "canonical_name": "Robert Odhiambo",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Robert Odhiambo"
+      ]
+    },
+    {
+      "player_id": "PLY-0182",
+      "canonical_name": "Thomas Ochieng",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Thomas Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0183",
+      "canonical_name": "Victor Mazaria",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Victor Mazaria"
+      ]
+    },
+    {
+      "player_id": "PLY-0184",
+      "canonical_name": "Vincent Dete",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Vincent Dete"
+      ]
+    },
+    {
+      "player_id": "PLY-0185",
+      "canonical_name": "Vitalis Akisa",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Vitalis Akisa"
+      ]
+    },
+    {
+      "player_id": "PLY-0186",
+      "canonical_name": "Wesley Ochieng (C)",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Wesley Ochieng (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0187",
+      "canonical_name": "Wyclife Onush",
+      "division": "Men Division 1",
+      "teams": [
+        "Zetech Titans"
+      ],
+      "aliases": [
+        "Wyclife Onush"
+      ]
+    },
+    {
+      "player_id": "PLY-0188",
+      "canonical_name": "Alier Kuol",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "Alier Kuol"
+      ]
+    },
+    {
+      "player_id": "PLY-0189",
+      "canonical_name": "Brian Magudha",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "Brian Magudha"
+      ]
+    },
+    {
+      "player_id": "PLY-0190",
+      "canonical_name": "Brian Tasur",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "Brian Tasur"
+      ]
+    },
+    {
+      "player_id": "PLY-0191",
+      "canonical_name": "Fredrick Odendo",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "Fredrick Odendo"
+      ]
+    },
+    {
+      "player_id": "PLY-0192",
+      "canonical_name": "Gavin Rotich",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "Gavin Rotich"
+      ]
+    },
+    {
+      "player_id": "PLY-0193",
+      "canonical_name": "Isaac Thiech",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "Isaac Thiech"
+      ]
+    },
+    {
+      "player_id": "PLY-0194",
+      "canonical_name": "James Akuei",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "James Akuei"
+      ]
+    },
+    {
+      "player_id": "PLY-0195",
+      "canonical_name": "Justin Opiyo",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "Justin Opiyo"
+      ]
+    },
+    {
+      "player_id": "PLY-0196",
+      "canonical_name": "Kurjil Bovier",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "Kurjil Bovier"
+      ]
+    },
+    {
+      "player_id": "PLY-0197",
+      "canonical_name": "Maxwell Omondi",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "Maxwell Omondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0198",
+      "canonical_name": "Samwel Aleer",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "Samwel Aleer"
+      ]
+    },
+    {
+      "player_id": "PLY-0199",
+      "canonical_name": "Samwel Odhiambo",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "Samwel Odhiambo"
+      ]
+    },
+    {
+      "player_id": "PLY-0200",
+      "canonical_name": "Yien Matai",
+      "division": "Men Premier League",
+      "teams": [
+        "ANU Wolfpack"
+      ],
+      "aliases": [
+        "Yien Matai"
+      ]
+    },
+    {
+      "player_id": "PLY-0201",
+      "canonical_name": "Akoy Elijah",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Akoy Elijah"
+      ]
+    },
+    {
+      "player_id": "PLY-0202",
+      "canonical_name": "Alfred Nagweya",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Alfred Nagweya"
+      ]
+    },
+    {
+      "player_id": "PLY-0203",
+      "canonical_name": "Brian Ondiek",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Brian Ondiek"
+      ]
+    },
+    {
+      "player_id": "PLY-0204",
+      "canonical_name": "Clifford Ayumba",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Clifford Ayumba"
+      ]
+    },
+    {
+      "player_id": "PLY-0205",
+      "canonical_name": "CLIFFORD AYUMBA MAMBUYA",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "CLIFFORD AYUMBA MAMBUYA"
+      ]
+    },
+    {
+      "player_id": "PLY-0206",
+      "canonical_name": "COLLINS WAVITO WAFULA",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "COLLINS WAVITO WAFULA"
+      ]
+    },
+    {
+      "player_id": "PLY-0207",
+      "canonical_name": "Elijah Akoy Ghai",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Elijah Akoy Ghai"
+      ]
+    },
+    {
+      "player_id": "PLY-0208",
+      "canonical_name": "Haron Mwaneki Kaura",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Haron Mwaneki Kaura"
+      ]
+    },
+    {
+      "player_id": "PLY-0209",
+      "canonical_name": "Ian Kiprop",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Ian Kiprop"
+      ]
+    },
+    {
+      "player_id": "PLY-0210",
+      "canonical_name": "James Ogwae",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "James Ogwae"
+      ]
+    },
+    {
+      "player_id": "PLY-0211",
+      "canonical_name": "James Omondi",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "James Omondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0212",
+      "canonical_name": "James Omweno Ongwae",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "James Omweno Ongwae"
+      ]
+    },
+    {
+      "player_id": "PLY-0213",
+      "canonical_name": "Jeremiah Aliva",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Jeremiah Aliva"
+      ]
+    },
+    {
+      "player_id": "PLY-0214",
+      "canonical_name": "Kelvin Barasa",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Kelvin Barasa"
+      ]
+    },
+    {
+      "player_id": "PLY-0215",
+      "canonical_name": "Kelvin Wanyonyi Baraza",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Kelvin Wanyonyi Baraza"
+      ]
+    },
+    {
+      "player_id": "PLY-0216",
+      "canonical_name": "Maxwell Okech",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Maxwell Okech"
+      ]
+    },
+    {
+      "player_id": "PLY-0217",
+      "canonical_name": "Maxwell Oketch Otieno",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Maxwell Oketch Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0218",
+      "canonical_name": "Meshack Oloo",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Meshack Oloo"
+      ]
+    },
+    {
+      "player_id": "PLY-0219",
+      "canonical_name": "Neville Eric Otieno",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Neville Eric Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0220",
+      "canonical_name": "Neville Otieno",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Neville Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0221",
+      "canonical_name": "Sam Okiyo",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Sam Okiyo"
+      ]
+    },
+    {
+      "player_id": "PLY-0222",
+      "canonical_name": "Stephen Mungai",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "Stephen Mungai"
+      ]
+    },
+    {
+      "player_id": "PLY-0223",
+      "canonical_name": "William Sidigo",
+      "division": "Men Premier League",
+      "teams": [
+        "Eldonets Platinum"
+      ],
+      "aliases": [
+        "William Sidigo"
+      ]
+    },
+    {
+      "player_id": "PLY-0224",
+      "canonical_name": "Alex Nzuki",
+      "division": "Men Premier League",
+      "teams": [
+        "Equity Dumas"
+      ],
+      "aliases": [
+        "Alex Nzuki"
+      ]
+    },
+    {
+      "player_id": "PLY-0225",
+      "canonical_name": "Benjamin Muga",
+      "division": "Men Premier League",
+      "teams": [
+        "Equity Dumas"
+      ],
+      "aliases": [
+        "Benjamin Muga"
+      ]
+    },
+    {
+      "player_id": "PLY-0226",
+      "canonical_name": "Davies Siaji (C)",
+      "division": "Men Premier League",
+      "teams": [
+        "Equity Dumas"
+      ],
+      "aliases": [
+        "Davies Siaji (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0227",
+      "canonical_name": "Denis Koja",
+      "division": "Men Premier League",
+      "teams": [
+        "Equity Dumas"
+      ],
+      "aliases": [
+        "Denis Koja"
+      ]
+    },
+    {
+      "player_id": "PLY-0228",
+      "canonical_name": "Ivan Ombiru",
+      "division": "Men Premier League",
+      "teams": [
+        "Equity Dumas"
+      ],
+      "aliases": [
+        "Ivan Ombiru"
+      ]
+    },
+    {
+      "player_id": "PLY-0229",
+      "canonical_name": "Jackson Bisungu",
+      "division": "Men Premier League",
+      "teams": [
+        "Equity Dumas"
+      ],
+      "aliases": [
+        "Jackson Bisungu"
+      ]
+    },
+    {
+      "player_id": "PLY-0230",
+      "canonical_name": "Jordan Pipkin",
+      "division": "Men Premier League",
+      "teams": [
+        "Equity Dumas"
+      ],
+      "aliases": [
+        "Jordan Pipkin"
+      ]
+    },
+    {
+      "player_id": "PLY-0231",
+      "canonical_name": "Kennedy Dwallo",
+      "division": "Men Premier League",
+      "teams": [
+        "Equity Dumas"
+      ],
+      "aliases": [
+        "Kennedy Dwallo"
+      ]
+    },
+    {
+      "player_id": "PLY-0232",
+      "canonical_name": "Marol Achiei",
+      "division": "Men Premier League",
+      "teams": [
+        "Equity Dumas"
+      ],
+      "aliases": [
+        "Marol Achiei"
+      ]
+    },
+    {
+      "player_id": "PLY-0233",
+      "canonical_name": "Rodney Sande",
+      "division": "Men Premier League",
+      "teams": [
+        "Equity Dumas"
+      ],
+      "aliases": [
+        "Rodney Sande"
+      ]
+    },
+    {
+      "player_id": "PLY-0234",
+      "canonical_name": "Victor Ochieng",
+      "division": "Men Premier League",
+      "teams": [
+        "Equity Dumas"
+      ],
+      "aliases": [
+        "Victor Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0235",
+      "canonical_name": "Williams Olang",
+      "division": "Men Premier League",
+      "teams": [
+        "Equity Dumas"
+      ],
+      "aliases": [
+        "Williams Olang"
+      ]
+    },
+    {
+      "player_id": "PLY-0236",
+      "canonical_name": "Charles Anjeo",
+      "division": "Men Premier League",
+      "teams": [
+        "Kisumu Lakeside"
+      ],
+      "aliases": [
+        "Charles Anjeo"
+      ]
+    },
+    {
+      "player_id": "PLY-0237",
+      "canonical_name": "David Odera",
+      "division": "Men Premier League",
+      "teams": [
+        "Kisumu Lakeside"
+      ],
+      "aliases": [
+        "David Odera"
+      ]
+    },
+    {
+      "player_id": "PLY-0238",
+      "canonical_name": "Derrick Olang",
+      "division": "Men Premier League",
+      "teams": [
+        "Kisumu Lakeside"
+      ],
+      "aliases": [
+        "Derrick Olang"
+      ]
+    },
+    {
+      "player_id": "PLY-0239",
+      "canonical_name": "Edgar Miheso",
+      "division": "Men Premier League",
+      "teams": [
+        "Kisumu Lakeside"
+      ],
+      "aliases": [
+        "Edgar Miheso"
+      ]
+    },
+    {
+      "player_id": "PLY-0240",
+      "canonical_name": "Gabriel Onyango",
+      "division": "Men Premier League",
+      "teams": [
+        "Kisumu Lakeside"
+      ],
+      "aliases": [
+        "Gabriel Onyango"
+      ]
+    },
+    {
+      "player_id": "PLY-0241",
+      "canonical_name": "Geoffrey Obuya",
+      "division": "Men Premier League",
+      "teams": [
+        "Kisumu Lakeside"
+      ],
+      "aliases": [
+        "Geoffrey Obuya"
+      ]
+    },
+    {
+      "player_id": "PLY-0242",
+      "canonical_name": "Joshua Omwoyo",
+      "division": "Men Premier League",
+      "teams": [
+        "Kisumu Lakeside"
+      ],
+      "aliases": [
+        "Joshua Omwoyo"
+      ]
+    },
+    {
+      "player_id": "PLY-0243",
+      "canonical_name": "Justus Munyane",
+      "division": "Men Premier League",
+      "teams": [
+        "Kisumu Lakeside"
+      ],
+      "aliases": [
+        "Justus Munyane"
+      ]
+    },
+    {
+      "player_id": "PLY-0244",
+      "canonical_name": "Roberts Hope",
+      "division": "Men Premier League",
+      "teams": [
+        "Kisumu Lakeside"
+      ],
+      "aliases": [
+        "Roberts Hope"
+      ]
+    },
+    {
+      "player_id": "PLY-0245",
+      "canonical_name": "Sila Awuor (C)",
+      "division": "Men Premier League",
+      "teams": [
+        "Kisumu Lakeside"
+      ],
+      "aliases": [
+        "Sila Awuor (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0246",
+      "canonical_name": "Spencer Morrel",
+      "division": "Men Premier League",
+      "teams": [
+        "Kisumu Lakeside"
+      ],
+      "aliases": [
+        "Spencer Morrel"
+      ]
+    },
+    {
+      "player_id": "PLY-0247",
+      "canonical_name": "Brian Eleman",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Brian Eleman"
+      ]
+    },
+    {
+      "player_id": "PLY-0248",
+      "canonical_name": "Brownlee Jshin",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Brownlee Jshin"
+      ]
+    },
+    {
+      "player_id": "PLY-0249",
+      "canonical_name": "Cedric Tsangue",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Cedric Tsangue"
+      ]
+    },
+    {
+      "player_id": "PLY-0250",
+      "canonical_name": "Desmond Owili",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Desmond Owili"
+      ]
+    },
+    {
+      "player_id": "PLY-0251",
+      "canonical_name": "Gerry Wekesa",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Gerry Wekesa"
+      ]
+    },
+    {
+      "player_id": "PLY-0252",
+      "canonical_name": "J'Shin Brownlee",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "J'Shin Brownlee"
+      ]
+    },
+    {
+      "player_id": "PLY-0253",
+      "canonical_name": "Lennox Wanje",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Lennox Wanje"
+      ]
+    },
+    {
+      "player_id": "PLY-0254",
+      "canonical_name": "Martin Buluma",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Martin Buluma",
+        "Martin Buluma Ouma"
+      ]
+    },
+    {
+      "player_id": "PLY-0256",
+      "canonical_name": "Salim Kisilu",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Salim Kisilu"
+      ]
+    },
+    {
+      "player_id": "PLY-0257",
+      "canonical_name": "Tobias Odhiambo",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Tobias Odhiambo"
+      ]
+    },
+    {
+      "player_id": "PLY-0258",
+      "canonical_name": "Tobias Odhiambo (C)",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Tobias Odhiambo (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0259",
+      "canonical_name": "Trevor Opiyo",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Trevor Opiyo"
+      ]
+    },
+    {
+      "player_id": "PLY-0260",
+      "canonical_name": "Washington Ayiecho",
+      "division": "Men Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Washington Ayiecho"
+      ]
+    },
+    {
+      "player_id": "PLY-0261",
+      "canonical_name": "Alvin Ng'Ang'A",
+      "division": "Men Premier League",
+      "teams": [
+        "Moischers"
+      ],
+      "aliases": [
+        "Alvin Ng'Ang'A"
+      ]
+    },
+    {
+      "player_id": "PLY-0262",
+      "canonical_name": "Daddy Mwachofi",
+      "division": "Men Premier League",
+      "teams": [
+        "Moischers"
+      ],
+      "aliases": [
+        "Daddy Mwachofi"
+      ]
+    },
+    {
+      "player_id": "PLY-0263",
+      "canonical_name": "David Juan",
+      "division": "Men Premier League",
+      "teams": [
+        "Moischers"
+      ],
+      "aliases": [
+        "David Juan"
+      ]
+    },
+    {
+      "player_id": "PLY-0264",
+      "canonical_name": "Dickens Moses",
+      "division": "Men Premier League",
+      "teams": [
+        "Moischers"
+      ],
+      "aliases": [
+        "Dickens Moses"
+      ]
+    },
+    {
+      "player_id": "PLY-0265",
+      "canonical_name": "Didier Irakoze",
+      "division": "Men Premier League",
+      "teams": [
+        "Moischers"
+      ],
+      "aliases": [
+        "Didier Irakoze"
+      ]
+    },
+    {
+      "player_id": "PLY-0266",
+      "canonical_name": "Elcana Mboya",
+      "division": "Men Premier League",
+      "teams": [
+        "Moischers"
+      ],
+      "aliases": [
+        "Elcana Mboya"
+      ]
+    },
+    {
+      "player_id": "PLY-0267",
+      "canonical_name": "Evans Shikuku",
+      "division": "Men Premier League",
+      "teams": [
+        "Moischers"
+      ],
+      "aliases": [
+        "Evans Shikuku"
+      ]
+    },
+    {
+      "player_id": "PLY-0268",
+      "canonical_name": "Flovian Bizimana",
+      "division": "Men Premier League",
+      "teams": [
+        "Moischers"
+      ],
+      "aliases": [
+        "Flovian Bizimana"
+      ]
+    },
+    {
+      "player_id": "PLY-0269",
+      "canonical_name": "Jeff Onyango",
+      "division": "Men Premier League",
+      "teams": [
+        "Moischers"
+      ],
+      "aliases": [
+        "Jeff Onyango"
+      ]
+    },
+    {
+      "player_id": "PLY-0270",
+      "canonical_name": "Joseph Karanja",
+      "division": "Men Premier League",
+      "teams": [
+        "Moischers"
+      ],
+      "aliases": [
+        "Joseph Karanja"
+      ]
+    },
+    {
+      "player_id": "PLY-0271",
+      "canonical_name": "Musa Kipngetich (C)",
+      "division": "Men Premier League",
+      "teams": [
+        "Moischers"
+      ],
+      "aliases": [
+        "Musa Kipngetich (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0272",
+      "canonical_name": "Peejay Hawi",
+      "division": "Men Premier League",
+      "teams": [
+        "Moischers"
+      ],
+      "aliases": [
+        "Peejay Hawi"
+      ]
+    },
+    {
+      "player_id": "PLY-0273",
+      "canonical_name": "Abot Lagsa",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Abot Lagsa"
+      ]
+    },
+    {
+      "player_id": "PLY-0274",
+      "canonical_name": "Ariel Koranga",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Ariel Koranga"
+      ]
+    },
+    {
+      "player_id": "PLY-0275",
+      "canonical_name": "Ariel Okal",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Ariel Okal"
+      ]
+    },
+    {
+      "player_id": "PLY-0276",
+      "canonical_name": "Ariel Ortega",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Ariel Ortega"
+      ]
+    },
+    {
+      "player_id": "PLY-0277",
+      "canonical_name": "Bramwel Mwombe",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Bramwel Mwombe"
+      ]
+    },
+    {
+      "player_id": "PLY-0278",
+      "canonical_name": "Bush Wamukota",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Bush Wamukota"
+      ]
+    },
+    {
+      "player_id": "PLY-0279",
+      "canonical_name": "David Deng",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "David Deng"
+      ]
+    },
+    {
+      "player_id": "PLY-0280",
+      "canonical_name": "Derrick Ogechi",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Derrick Ogechi"
+      ]
+    },
+    {
+      "player_id": "PLY-0281",
+      "canonical_name": "Dismas Mbaka",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Dismas Mbaka"
+      ]
+    },
+    {
+      "player_id": "PLY-0282",
+      "canonical_name": "Eugene Adera",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Eugene Adera"
+      ]
+    },
+    {
+      "player_id": "PLY-0283",
+      "canonical_name": "Faheem Juma",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Faheem Juma"
+      ]
+    },
+    {
+      "player_id": "PLY-0284",
+      "canonical_name": "Feliciano Perez",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Feliciano Perez"
+      ]
+    },
+    {
+      "player_id": "PLY-0285",
+      "canonical_name": "Fidel Okoth",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Fidel Okoth"
+      ]
+    },
+    {
+      "player_id": "PLY-0286",
+      "canonical_name": "Garang Diing",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Garang Diing"
+      ]
+    },
+    {
+      "player_id": "PLY-0287",
+      "canonical_name": "Griffin Ligare",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Griffin Ligare"
+      ]
+    },
+    {
+      "player_id": "PLY-0288",
+      "canonical_name": "Ken Wachira",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Ken Wachira"
+      ]
+    },
+    {
+      "player_id": "PLY-0289",
+      "canonical_name": "Larry Shavanga",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Larry Shavanga"
+      ]
+    },
+    {
+      "player_id": "PLY-0290",
+      "canonical_name": "Moses Kamal",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Moses Kamal"
+      ]
+    },
+    {
+      "player_id": "PLY-0291",
+      "canonical_name": "Nana Appiah",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Nana Appiah"
+      ]
+    },
+    {
+      "player_id": "PLY-0292",
+      "canonical_name": "Nuradin Aden",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Nuradin Aden"
+      ]
+    },
+    {
+      "player_id": "PLY-0293",
+      "canonical_name": "Paul Ereng",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Paul Ereng"
+      ]
+    },
+    {
+      "player_id": "PLY-0294",
+      "canonical_name": "Tylor Ongwae (C)",
+      "division": "Men Premier League",
+      "teams": [
+        "Nairobi City Thunder"
+      ],
+      "aliases": [
+        "Tylor Ongwae (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0295",
+      "canonical_name": "Brian Oyoo",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Brian Oyoo"
+      ]
+    },
+    {
+      "player_id": "PLY-0296",
+      "canonical_name": "Brian Ziruel",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Brian Ziruel"
+      ]
+    },
+    {
+      "player_id": "PLY-0297",
+      "canonical_name": "Bryan Sivachi",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Bryan Sivachi"
+      ]
+    },
+    {
+      "player_id": "PLY-0298",
+      "canonical_name": "Collins Kwata",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Collins Kwata"
+      ]
+    },
+    {
+      "player_id": "PLY-0299",
+      "canonical_name": "David Ochieng",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "David Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0300",
+      "canonical_name": "Elias Guya",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Elias Guya"
+      ]
+    },
+    {
+      "player_id": "PLY-0301",
+      "canonical_name": "Geoffrey Obuya",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Geoffrey Obuya"
+      ]
+    },
+    {
+      "player_id": "PLY-0302",
+      "canonical_name": "George Obumbo",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "George Obumbo"
+      ]
+    },
+    {
+      "player_id": "PLY-0303",
+      "canonical_name": "Kingsley Quansah",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Kingsley Quansah"
+      ]
+    },
+    {
+      "player_id": "PLY-0304",
+      "canonical_name": "Lucas Otieno",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Lucas Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0305",
+      "canonical_name": "Makuch Deng",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Makuch Deng"
+      ]
+    },
+    {
+      "player_id": "PLY-0306",
+      "canonical_name": "Ngor Kuach",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Ngor Kuach"
+      ]
+    },
+    {
+      "player_id": "PLY-0307",
+      "canonical_name": "Peter Odhiambo",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Peter Odhiambo"
+      ]
+    },
+    {
+      "player_id": "PLY-0308",
+      "canonical_name": "Thomas Ragen",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Thomas Ragen"
+      ]
+    },
+    {
+      "player_id": "PLY-0309",
+      "canonical_name": "Titus Kioko",
+      "division": "Men Premier League",
+      "teams": [
+        "NBK Phoenix"
+      ],
+      "aliases": [
+        "Titus Kioko"
+      ]
+    },
+    {
+      "player_id": "PLY-0310",
+      "canonical_name": "Alvin Otieno",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Alvin Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0311",
+      "canonical_name": "Bramwell Chevai",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Bramwell Chevai"
+      ]
+    },
+    {
+      "player_id": "PLY-0312",
+      "canonical_name": "Brandon Ouche",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Brandon Ouche"
+      ]
+    },
+    {
+      "player_id": "PLY-0313",
+      "canonical_name": "Brian Laban",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Brian Laban"
+      ]
+    },
+    {
+      "player_id": "PLY-0314",
+      "canonical_name": "Clifton Allela",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Clifton Allela"
+      ]
+    },
+    {
+      "player_id": "PLY-0315",
+      "canonical_name": "Collins Nyamweya",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Collins Nyamweya"
+      ]
+    },
+    {
+      "player_id": "PLY-0316",
+      "canonical_name": "Daniel Lubutse",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Daniel Lubutse"
+      ]
+    },
+    {
+      "player_id": "PLY-0317",
+      "canonical_name": "Daniel Lubutse (C)",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Daniel Lubutse (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0318",
+      "canonical_name": "David Ochieng",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "David Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0319",
+      "canonical_name": "Frankline Okoth",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Frankline Okoth"
+      ]
+    },
+    {
+      "player_id": "PLY-0320",
+      "canonical_name": "Griffin Ligare",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Griffin Ligare"
+      ]
+    },
+    {
+      "player_id": "PLY-0322",
+      "canonical_name": "Lenson Liagala Kisia",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Lenson Liagala Kisia",
+        "lenson kisia"
+      ]
+    },
+    {
+      "player_id": "PLY-0323",
+      "canonical_name": "Paul Raburu",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Paul Raburu"
+      ]
+    },
+    {
+      "player_id": "PLY-0324",
+      "canonical_name": "Peter Kajumbe",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Peter Kajumbe"
+      ]
+    },
+    {
+      "player_id": "PLY-0325",
+      "canonical_name": "Ramadhan Makoha",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Ramadhan Makoha"
+      ]
+    },
+    {
+      "player_id": "PLY-0326",
+      "canonical_name": "Reinhardy Omondi",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Reinhardy Omondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0327",
+      "canonical_name": "Reinhardy Omondi (C)",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Reinhardy Omondi (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0328",
+      "canonical_name": "Thomas Otieno",
+      "division": "Men Premier League",
+      "teams": [
+        "Stanbic Shields"
+      ],
+      "aliases": [
+        "Thomas Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0329",
+      "canonical_name": "Ajak Aguero",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Ajak Aguero"
+      ]
+    },
+    {
+      "player_id": "PLY-0330",
+      "canonical_name": "Alvin Alusa Ogonda",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Alvin Alusa Ogonda"
+      ]
+    },
+    {
+      "player_id": "PLY-0331",
+      "canonical_name": "Awai Garang",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Awai Garang"
+      ]
+    },
+    {
+      "player_id": "PLY-0332",
+      "canonical_name": "Bramwel Chevai",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Bramwel Chevai"
+      ]
+    },
+    {
+      "player_id": "PLY-0333",
+      "canonical_name": "Craig Muturi",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Craig Muturi"
+      ]
+    },
+    {
+      "player_id": "PLY-0334",
+      "canonical_name": "Dan Mbugua Githetu",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Dan Mbugua Githetu",
+        "Daniel Mbugua"
+      ]
+    },
+    {
+      "player_id": "PLY-0336",
+      "canonical_name": "David Baraka",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "David Baraka"
+      ]
+    },
+    {
+      "player_id": "PLY-0337",
+      "canonical_name": "Dennis Koja",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Dennis Koja"
+      ]
+    },
+    {
+      "player_id": "PLY-0338",
+      "canonical_name": "Francis Sinyakwa",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Francis Sinyakwa"
+      ]
+    },
+    {
+      "player_id": "PLY-0339",
+      "canonical_name": "Francis Wafula (C)",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Francis Wafula (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0340",
+      "canonical_name": "Garang Hawai",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Garang Hawai"
+      ]
+    },
+    {
+      "player_id": "PLY-0341",
+      "canonical_name": "John Lual",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "John Lual"
+      ]
+    },
+    {
+      "player_id": "PLY-0342",
+      "canonical_name": "Jok Deng",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Jok Deng",
+        "Jok Deng Aleer"
+      ]
+    },
+    {
+      "player_id": "PLY-0344",
+      "canonical_name": "Jordi Handa",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Jordi Handa"
+      ]
+    },
+    {
+      "player_id": "PLY-0345",
+      "canonical_name": "Jordi Handa (C)",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Jordi Handa (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0346",
+      "canonical_name": "Lawrence Otieno",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Lawrence Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0348",
+      "canonical_name": "Patrick Ndungu",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Patrick Ndungu"
+      ]
+    },
+    {
+      "player_id": "PLY-0349",
+      "canonical_name": "Robert Odhiambo",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Robert Odhiambo"
+      ]
+    },
+    {
+      "player_id": "PLY-0350",
+      "canonical_name": "Robert Otieno",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Robert Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0351",
+      "canonical_name": "Ryan Kelly",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Ryan Kelly",
+        "Ryan Kelly Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0353",
+      "canonical_name": "Simon Aguer",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Simon Aguer"
+      ]
+    },
+    {
+      "player_id": "PLY-0354",
+      "canonical_name": "Stephen Andama",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Stephen Andama"
+      ]
+    },
+    {
+      "player_id": "PLY-0355",
+      "canonical_name": "Tephilah Maisori",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Tephilah Maisori"
+      ]
+    },
+    {
+      "player_id": "PLY-0356",
+      "canonical_name": "Timothy Ayieko",
+      "division": "Men Premier League",
+      "teams": [
+        "Strathmore Blades"
+      ],
+      "aliases": [
+        "Timothy Ayieko"
+      ]
+    },
+    {
+      "player_id": "PLY-0357",
+      "canonical_name": "ALI KANE",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "ALI KANE"
+      ]
+    },
+    {
+      "player_id": "PLY-0358",
+      "canonical_name": "Antonio Bwire",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "Antonio Bwire"
+      ]
+    },
+    {
+      "player_id": "PLY-0359",
+      "canonical_name": "Brans Nzioka",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "Brans Nzioka"
+      ]
+    },
+    {
+      "player_id": "PLY-0360",
+      "canonical_name": "Brian Omondi",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "Brian Omondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0361",
+      "canonical_name": "Churchill Odhiambo",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "Churchill Odhiambo"
+      ]
+    },
+    {
+      "player_id": "PLY-0362",
+      "canonical_name": "Collince Muliro",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "Collince Muliro"
+      ]
+    },
+    {
+      "player_id": "PLY-0363",
+      "canonical_name": "COLLINS MULIRO",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "COLLINS MULIRO"
+      ]
+    },
+    {
+      "player_id": "PLY-0364",
+      "canonical_name": "David Kitongo",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "David Kitongo"
+      ]
+    },
+    {
+      "player_id": "PLY-0365",
+      "canonical_name": "DERRICK OKONGO",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "DERRICK OKONGO"
+      ]
+    },
+    {
+      "player_id": "PLY-0366",
+      "canonical_name": "Elisha Odhiambo",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "Elisha Odhiambo"
+      ]
+    },
+    {
+      "player_id": "PLY-0367",
+      "canonical_name": "Elvis Mwalo",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "Elvis Akoyi",
+        "ELVIS MWALO"
+      ]
+    },
+    {
+      "player_id": "PLY-0369",
+      "canonical_name": "John Washika",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "John Washika"
+      ]
+    },
+    {
+      "player_id": "PLY-0370",
+      "canonical_name": "Reagan Okere",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "Reagan Okere"
+      ]
+    },
+    {
+      "player_id": "PLY-0371",
+      "canonical_name": "Simon Rapudo",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "Simon Rapudo"
+      ]
+    },
+    {
+      "player_id": "PLY-0372",
+      "canonical_name": "STEPHAN SIMIYU",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "STEPHAN SIMIYU"
+      ]
+    },
+    {
+      "player_id": "PLY-0373",
+      "canonical_name": "TIBERIOUS MENYA",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "TIBERIOUS MENYA"
+      ]
+    },
+    {
+      "player_id": "PLY-0374",
+      "canonical_name": "Vincent Juma",
+      "division": "Men Premier League",
+      "teams": [
+        "Ulinzi Warriors"
+      ],
+      "aliases": [
+        "Vincent Juma"
+      ]
+    },
+    {
+      "player_id": "PLY-0375",
+      "canonical_name": "Agulet Malek",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Agulet Malek"
+      ]
+    },
+    {
+      "player_id": "PLY-0376",
+      "canonical_name": "Alex Ramazani",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Alex Ramazani"
+      ]
+    },
+    {
+      "player_id": "PLY-0377",
+      "canonical_name": "Bienfait Kanane Aganze",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Bienfait Kanane Aganze"
+      ]
+    },
+    {
+      "player_id": "PLY-0378",
+      "canonical_name": "Bobby Onyango",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Bobby Onyango"
+      ]
+    },
+    {
+      "player_id": "PLY-0379",
+      "canonical_name": "Brian Sambai",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Brian Sambai"
+      ]
+    },
+    {
+      "player_id": "PLY-0380",
+      "canonical_name": "Brian Shivachi",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Brian Shivachi"
+      ]
+    },
+    {
+      "player_id": "PLY-0381",
+      "canonical_name": "Clinton Lijondo",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Clinton Lijondo"
+      ]
+    },
+    {
+      "player_id": "PLY-0382",
+      "canonical_name": "Collins Sudi",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Collins Sudi"
+      ]
+    },
+    {
+      "player_id": "PLY-0383",
+      "canonical_name": "Derrick Olang",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Derrick Olang"
+      ]
+    },
+    {
+      "player_id": "PLY-0384",
+      "canonical_name": "Dolph Benedict (C)",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Dolph Benedict (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0385",
+      "canonical_name": "Douglas Kivati",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Douglas Kivati"
+      ]
+    },
+    {
+      "player_id": "PLY-0386",
+      "canonical_name": "Edwin Otieno",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Edwin Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0387",
+      "canonical_name": "Elias Guya",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Elias Guya"
+      ]
+    },
+    {
+      "player_id": "PLY-0388",
+      "canonical_name": "Jason Sakwa",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Jason Sakwa"
+      ]
+    },
+    {
+      "player_id": "PLY-0389",
+      "canonical_name": "Job Byron",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Job Byron"
+      ]
+    },
+    {
+      "player_id": "PLY-0390",
+      "canonical_name": "Joseph Murage",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Joseph Murage"
+      ]
+    },
+    {
+      "player_id": "PLY-0391",
+      "canonical_name": "Kevin Mogisha",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Kevin Mogisha"
+      ]
+    },
+    {
+      "player_id": "PLY-0392",
+      "canonical_name": "Makuch Deng",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Makuch Deng"
+      ]
+    },
+    {
+      "player_id": "PLY-0393",
+      "canonical_name": "Marol Achiei",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Marol Achiei"
+      ]
+    },
+    {
+      "player_id": "PLY-0394",
+      "canonical_name": "Simon Wambua",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Simon Wambua"
+      ]
+    },
+    {
+      "player_id": "PLY-0395",
+      "canonical_name": "Thomas Kioko",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Thomas Kioko"
+      ]
+    },
+    {
+      "player_id": "PLY-0396",
+      "canonical_name": "Thomas Kioko (C)",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Thomas Kioko (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0397",
+      "canonical_name": "Tony Okol",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Tony Okol"
+      ]
+    },
+    {
+      "player_id": "PLY-0398",
+      "canonical_name": "Victor Bosire",
+      "division": "Men Premier League",
+      "teams": [
+        "Umoja Basketball"
+      ],
+      "aliases": [
+        "Victor Bosire"
+      ]
+    },
+    {
+      "player_id": "PLY-0399",
+      "canonical_name": "Bior Aguer",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Bior Aguer"
+      ]
+    },
+    {
+      "player_id": "PLY-0400",
+      "canonical_name": "Brandon Odhuno",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Brandon Odhuno"
+      ]
+    },
+    {
+      "player_id": "PLY-0401",
+      "canonical_name": "Chan Diing",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Chan Diing"
+      ]
+    },
+    {
+      "player_id": "PLY-0402",
+      "canonical_name": "Collins Mwongela",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Collins Mwongela"
+      ]
+    },
+    {
+      "player_id": "PLY-0403",
+      "canonical_name": "David Monyluak Miabok",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "David Monyluak Miabok"
+      ]
+    },
+    {
+      "player_id": "PLY-0404",
+      "canonical_name": "Edmond Kwame Osuga",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Edmond Kwame Osuga"
+      ]
+    },
+    {
+      "player_id": "PLY-0405",
+      "canonical_name": "Emmanuel Deng Ayieny",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Emmanuel Deng Ayieny"
+      ]
+    },
+    {
+      "player_id": "PLY-0406",
+      "canonical_name": "Jacob Aleu",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Jacob Aleu"
+      ]
+    },
+    {
+      "player_id": "PLY-0407",
+      "canonical_name": "Jean Mboma",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Jean Mboma"
+      ]
+    },
+    {
+      "player_id": "PLY-0408",
+      "canonical_name": "Joseph Blessings Odhiambo",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Joseph Blessings Odhiambo"
+      ]
+    },
+    {
+      "player_id": "PLY-0409",
+      "canonical_name": "Joseph Odhiambo",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Joseph Odhiambo"
+      ]
+    },
+    {
+      "player_id": "PLY-0410",
+      "canonical_name": "Kweli Obuya",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Kweli Obuya"
+      ]
+    },
+    {
+      "player_id": "PLY-0411",
+      "canonical_name": "Nestor Atanga",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Nestor Atanga"
+      ]
+    },
+    {
+      "player_id": "PLY-0412",
+      "canonical_name": "Niiva Morgan",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Niiva Morgan"
+      ]
+    },
+    {
+      "player_id": "PLY-0413",
+      "canonical_name": "Paul Angwenyi Arangi",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Paul Angwenyi Arangi"
+      ]
+    },
+    {
+      "player_id": "PLY-0414",
+      "canonical_name": "Powell Owino",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Powell Owino"
+      ]
+    },
+    {
+      "player_id": "PLY-0415",
+      "canonical_name": "Ryan Onyango (C)",
+      "division": "Men Premier League",
+      "teams": [
+        "UON Terror"
+      ],
+      "aliases": [
+        "Ryan Onyango (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0416",
+      "canonical_name": "Ajak Simon",
+      "division": "Men Premier League",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Ajak Simon"
+      ]
+    },
+    {
+      "player_id": "PLY-0417",
+      "canonical_name": "Allan Juma",
+      "division": "Men Premier League",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Allan Juma"
+      ]
+    },
+    {
+      "player_id": "PLY-0418",
+      "canonical_name": "Anthony Eric",
+      "division": "Men Premier League",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Anthony Eric"
+      ]
+    },
+    {
+      "player_id": "PLY-0419",
+      "canonical_name": "Austin Muriuki",
+      "division": "Men Premier League",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Austin Muriuki"
+      ]
+    },
+    {
+      "player_id": "PLY-0420",
+      "canonical_name": "Darlington Kisivuli",
+      "division": "Men Premier League",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Darlington Kisivuli"
+      ]
+    },
+    {
+      "player_id": "PLY-0421",
+      "canonical_name": "Deng Kuol",
+      "division": "Men Premier League",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Deng Kuol"
+      ]
+    },
+    {
+      "player_id": "PLY-0422",
+      "canonical_name": "Elton Mineene",
+      "division": "Men Premier League",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Elton Mineene"
+      ]
+    },
+    {
+      "player_id": "PLY-0423",
+      "canonical_name": "Glenn Morangi",
+      "division": "Men Premier League",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Glenn Morangi"
+      ]
+    },
+    {
+      "player_id": "PLY-0424",
+      "canonical_name": "Jeremiah Njoka",
+      "division": "Men Premier League",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Jeremiah Njoka"
+      ]
+    },
+    {
+      "player_id": "PLY-0425",
+      "canonical_name": "Joshua Athian",
+      "division": "Men Premier League",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Joshua Athian"
+      ]
+    },
+    {
+      "player_id": "PLY-0426",
+      "canonical_name": "Moses Gichana",
+      "division": "Men Premier League",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Moses Gichana"
+      ]
+    },
+    {
+      "player_id": "PLY-0427",
+      "canonical_name": "Vitumbiko Mponela",
+      "division": "Men Premier League",
+      "teams": [
+        "USIU Tigers"
+      ],
+      "aliases": [
+        "Vitumbiko Mponela"
+      ]
+    },
+    {
+      "player_id": "PLY-0428",
+      "canonical_name": "Adeng Garang",
+      "division": "Women Division 1",
+      "teams": [
+        "Malaikas"
+      ],
+      "aliases": [
+        "Adeng Garang"
+      ]
+    },
+    {
+      "player_id": "PLY-0429",
+      "canonical_name": "Ayen Aron",
+      "division": "Women Division 1",
+      "teams": [
+        "Malaikas"
+      ],
+      "aliases": [
+        "Ayen Aron"
+      ]
+    },
+    {
+      "player_id": "PLY-0430",
+      "canonical_name": "Debra Faith",
+      "division": "Women Division 1",
+      "teams": [
+        "Malaikas"
+      ],
+      "aliases": [
+        "Debra Faith"
+      ]
+    },
+    {
+      "player_id": "PLY-0431",
+      "canonical_name": "Dolfin Kerubo",
+      "division": "Women Division 1",
+      "teams": [
+        "Malaikas"
+      ],
+      "aliases": [
+        "Dolfin Kerubo"
+      ]
+    },
+    {
+      "player_id": "PLY-0432",
+      "canonical_name": "Jackline Amondi",
+      "division": "Women Division 1",
+      "teams": [
+        "Malaikas"
+      ],
+      "aliases": [
+        "Jackline Amondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0433",
+      "canonical_name": "Janet Kerubo",
+      "division": "Women Division 1",
+      "teams": [
+        "Malaikas"
+      ],
+      "aliases": [
+        "Janet Kerubo"
+      ]
+    },
+    {
+      "player_id": "PLY-0434",
+      "canonical_name": "Marcia Otieno",
+      "division": "Women Division 1",
+      "teams": [
+        "Malaikas"
+      ],
+      "aliases": [
+        "Marcia Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0435",
+      "canonical_name": "Melan Imani",
+      "division": "Women Division 1",
+      "teams": [
+        "Malaikas"
+      ],
+      "aliases": [
+        "Melan Imani"
+      ]
+    },
+    {
+      "player_id": "PLY-0436",
+      "canonical_name": "Nancy Kinaro",
+      "division": "Women Division 1",
+      "teams": [
+        "Malaikas"
+      ],
+      "aliases": [
+        "Nancy Kinaro"
+      ]
+    },
+    {
+      "player_id": "PLY-0437",
+      "canonical_name": "Nyawech Dong",
+      "division": "Women Division 1",
+      "teams": [
+        "Malaikas"
+      ],
+      "aliases": [
+        "Nyawech Dong"
+      ]
+    },
+    {
+      "player_id": "PLY-0438",
+      "canonical_name": "Sharon Odera Angachi",
+      "division": "Women Division 1",
+      "teams": [
+        "Malaikas"
+      ],
+      "aliases": [
+        "Sharon Odera Angachi"
+      ]
+    },
+    {
+      "player_id": "PLY-0439",
+      "canonical_name": "Velma Onyango (C)",
+      "division": "Women Division 1",
+      "teams": [
+        "Malaikas"
+      ],
+      "aliases": [
+        "Velma Onyango (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0440",
+      "canonical_name": "Agnes Khisa",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Agnes Khisa"
+      ]
+    },
+    {
+      "player_id": "PLY-0441",
+      "canonical_name": "Aurelia Joy",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Aurelia Joy"
+      ]
+    },
+    {
+      "player_id": "PLY-0442",
+      "canonical_name": "Beatrice Adhiambo",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Beatrice Adhiambo"
+      ]
+    },
+    {
+      "player_id": "PLY-0443",
+      "canonical_name": "Brenda Ngaira",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Brenda Ngaira"
+      ]
+    },
+    {
+      "player_id": "PLY-0444",
+      "canonical_name": "Christine Wanja",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Christine Wanja"
+      ]
+    },
+    {
+      "player_id": "PLY-0445",
+      "canonical_name": "Cynthia Kiptoo",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Cynthia Kiptoo"
+      ]
+    },
+    {
+      "player_id": "PLY-0446",
+      "canonical_name": "Jemimah Asiko",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Jemimah Asiko"
+      ]
+    },
+    {
+      "player_id": "PLY-0447",
+      "canonical_name": "Joy Collette (C)",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Joy Collette (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0448",
+      "canonical_name": "Lynne Vanessa",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Lynne Vanessa"
+      ]
+    },
+    {
+      "player_id": "PLY-0449",
+      "canonical_name": "Nancy Mutuku",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Nancy Mutuku"
+      ]
+    },
+    {
+      "player_id": "PLY-0450",
+      "canonical_name": "Patience Wambua",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Patience Wambua"
+      ]
+    },
+    {
+      "player_id": "PLY-0451",
+      "canonical_name": "Primerose Asura",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Primerose Asura"
+      ]
+    },
+    {
+      "player_id": "PLY-0452",
+      "canonical_name": "Synthia Kavilla",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Synthia Kavilla"
+      ]
+    },
+    {
+      "player_id": "PLY-0453",
+      "canonical_name": "Teresa Oloo",
+      "division": "Women Division 1",
+      "teams": [
+        "NBK Magics"
+      ],
+      "aliases": [
+        "Teresa Oloo"
+      ]
+    },
+    {
+      "player_id": "PLY-0454",
+      "canonical_name": "Anna Wanza",
+      "division": "Women Division 1",
+      "teams": [
+        "Storms"
+      ],
+      "aliases": [
+        "Anna Wanza"
+      ]
+    },
+    {
+      "player_id": "PLY-0455",
+      "canonical_name": "Dorris Akello",
+      "division": "Women Division 1",
+      "teams": [
+        "Storms"
+      ],
+      "aliases": [
+        "Dorris Akello"
+      ]
+    },
+    {
+      "player_id": "PLY-0456",
+      "canonical_name": "Lucy Otieno",
+      "division": "Women Division 1",
+      "teams": [
+        "Storms"
+      ],
+      "aliases": [
+        "Lucy Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0457",
+      "canonical_name": "Pheny Oloo",
+      "division": "Women Division 1",
+      "teams": [
+        "Storms"
+      ],
+      "aliases": [
+        "Pheny Oloo"
+      ]
+    },
+    {
+      "player_id": "PLY-0458",
+      "canonical_name": "Plamedi Bua",
+      "division": "Women Division 1",
+      "teams": [
+        "Storms"
+      ],
+      "aliases": [
+        "Plamedi Bua"
+      ]
+    },
+    {
+      "player_id": "PLY-0459",
+      "canonical_name": "Rachel Owegi",
+      "division": "Women Division 1",
+      "teams": [
+        "Storms"
+      ],
+      "aliases": [
+        "Rachel Owegi"
+      ]
+    },
+    {
+      "player_id": "PLY-0460",
+      "canonical_name": "Raisa Lucia",
+      "division": "Women Division 1",
+      "teams": [
+        "Storms"
+      ],
+      "aliases": [
+        "Raisa Lucia"
+      ]
+    },
+    {
+      "player_id": "PLY-0461",
+      "canonical_name": "Salome Wabuge",
+      "division": "Women Division 1",
+      "teams": [
+        "Storms"
+      ],
+      "aliases": [
+        "Salome Wabuge"
+      ]
+    },
+    {
+      "player_id": "PLY-0462",
+      "canonical_name": "Scholastica Wileka",
+      "division": "Women Division 1",
+      "teams": [
+        "Storms"
+      ],
+      "aliases": [
+        "Scholastica Wileka"
+      ]
+    },
+    {
+      "player_id": "PLY-0463",
+      "canonical_name": "Sherine Kamila",
+      "division": "Women Division 1",
+      "teams": [
+        "Storms"
+      ],
+      "aliases": [
+        "Sherine Kamila"
+      ]
+    },
+    {
+      "player_id": "PLY-0464",
+      "canonical_name": "Tracy Omondi",
+      "division": "Women Division 1",
+      "teams": [
+        "Storms"
+      ],
+      "aliases": [
+        "Tracy Omondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0465",
+      "canonical_name": "Vivian Emma",
+      "division": "Women Division 1",
+      "teams": [
+        "Storms"
+      ],
+      "aliases": [
+        "Vivian Emma"
+      ]
+    },
+    {
+      "player_id": "PLY-0466",
+      "canonical_name": "Christine Bai",
+      "division": "Women Division 1",
+      "teams": [
+        "Strathmore Swords 1"
+      ],
+      "aliases": [
+        "Christine Bai"
+      ]
+    },
+    {
+      "player_id": "PLY-0467",
+      "canonical_name": "Faith Omondi (C)",
+      "division": "Women Division 1",
+      "teams": [
+        "Strathmore Swords 1"
+      ],
+      "aliases": [
+        "Faith Omondi (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0468",
+      "canonical_name": "Grace Wacera",
+      "division": "Women Division 1",
+      "teams": [
+        "Strathmore Swords 1"
+      ],
+      "aliases": [
+        "Grace Wacera"
+      ]
+    },
+    {
+      "player_id": "PLY-0469",
+      "canonical_name": "Joy Mongare",
+      "division": "Women Division 1",
+      "teams": [
+        "Strathmore Swords 1"
+      ],
+      "aliases": [
+        "Joy Mongare"
+      ]
+    },
+    {
+      "player_id": "PLY-0470",
+      "canonical_name": "Laureen Telesia",
+      "division": "Women Division 1",
+      "teams": [
+        "Strathmore Swords 1"
+      ],
+      "aliases": [
+        "Laureen Telesia"
+      ]
+    },
+    {
+      "player_id": "PLY-0471",
+      "canonical_name": "Loise Zakia",
+      "division": "Women Division 1",
+      "teams": [
+        "Strathmore Swords 1"
+      ],
+      "aliases": [
+        "Loise Zakia"
+      ]
+    },
+    {
+      "player_id": "PLY-0472",
+      "canonical_name": "Sarah Wakanyi",
+      "division": "Women Division 1",
+      "teams": [
+        "Strathmore Swords 1"
+      ],
+      "aliases": [
+        "Sarah Wakanyi"
+      ]
+    },
+    {
+      "player_id": "PLY-0473",
+      "canonical_name": "Sarun Werede",
+      "division": "Women Division 1",
+      "teams": [
+        "Strathmore Swords 1"
+      ],
+      "aliases": [
+        "Sarun Werede"
+      ]
+    },
+    {
+      "player_id": "PLY-0474",
+      "canonical_name": "Sheila Owuor",
+      "division": "Women Division 1",
+      "teams": [
+        "Strathmore Swords 1"
+      ],
+      "aliases": [
+        "Sheila Owuor"
+      ]
+    },
+    {
+      "player_id": "PLY-0475",
+      "canonical_name": "Trizah Atieno",
+      "division": "Women Division 1",
+      "teams": [
+        "Strathmore Swords 1"
+      ],
+      "aliases": [
+        "Trizah Atieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0476",
+      "canonical_name": "Yvonne Otieno",
+      "division": "Women Division 1",
+      "teams": [
+        "Strathmore Swords 1"
+      ],
+      "aliases": [
+        "Yvonne Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0477",
+      "canonical_name": "Debporah Mukiri",
+      "division": "Women Premier League",
+      "teams": [
+        "Dream Girls"
+      ],
+      "aliases": [
+        "Debporah Mukiri"
+      ]
+    },
+    {
+      "player_id": "PLY-0478",
+      "canonical_name": "Doreen Wanja",
+      "division": "Women Premier League",
+      "teams": [
+        "Dream Girls"
+      ],
+      "aliases": [
+        "Doreen Wanja"
+      ]
+    },
+    {
+      "player_id": "PLY-0479",
+      "canonical_name": "Emmaculate Akinyi",
+      "division": "Women Premier League",
+      "teams": [
+        "Dream Girls"
+      ],
+      "aliases": [
+        "Emmaculate Akinyi"
+      ]
+    },
+    {
+      "player_id": "PLY-0480",
+      "canonical_name": "Esther Aliya",
+      "division": "Women Premier League",
+      "teams": [
+        "Dream Girls"
+      ],
+      "aliases": [
+        "Esther Aliya"
+      ]
+    },
+    {
+      "player_id": "PLY-0481",
+      "canonical_name": "Eunice Sande",
+      "division": "Women Premier League",
+      "teams": [
+        "Dream Girls"
+      ],
+      "aliases": [
+        "Eunice Sande"
+      ]
+    },
+    {
+      "player_id": "PLY-0482",
+      "canonical_name": "Gillian Tan (C)",
+      "division": "Women Premier League",
+      "teams": [
+        "Dream Girls"
+      ],
+      "aliases": [
+        "Gillian Tan (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0483",
+      "canonical_name": "Mitchell Omondi",
+      "division": "Women Premier League",
+      "teams": [
+        "Dream Girls"
+      ],
+      "aliases": [
+        "Mitchell Omondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0484",
+      "canonical_name": "Perod Mukoko",
+      "division": "Women Premier League",
+      "teams": [
+        "Dream Girls"
+      ],
+      "aliases": [
+        "Perod Mukoko"
+      ]
+    },
+    {
+      "player_id": "PLY-0485",
+      "canonical_name": "Purity Afandi",
+      "division": "Women Premier League",
+      "teams": [
+        "Dream Girls"
+      ],
+      "aliases": [
+        "Purity Afandi"
+      ]
+    },
+    {
+      "player_id": "PLY-0486",
+      "canonical_name": "Sandra Ekasiba",
+      "division": "Women Premier League",
+      "teams": [
+        "Dream Girls"
+      ],
+      "aliases": [
+        "Sandra Ekasiba"
+      ]
+    },
+    {
+      "player_id": "PLY-0487",
+      "canonical_name": "Thezesa Othuon",
+      "division": "Women Premier League",
+      "teams": [
+        "Dream Girls"
+      ],
+      "aliases": [
+        "Thezesa Othuon"
+      ]
+    },
+    {
+      "player_id": "PLY-0488",
+      "canonical_name": "Vivian Nafula",
+      "division": "Women Premier League",
+      "teams": [
+        "Dream Girls"
+      ],
+      "aliases": [
+        "Vivian Nafula"
+      ]
+    },
+    {
+      "player_id": "PLY-0489",
+      "canonical_name": "Joy Rono",
+      "division": "Women Premier League",
+      "teams": [
+        "Eldonets"
+      ],
+      "aliases": [
+        "Joy Rono"
+      ]
+    },
+    {
+      "player_id": "PLY-0490",
+      "canonical_name": "Juliet Bosire",
+      "division": "Women Premier League",
+      "teams": [
+        "Eldonets"
+      ],
+      "aliases": [
+        "Juliet Bosire"
+      ]
+    },
+    {
+      "player_id": "PLY-0491",
+      "canonical_name": "Leah Nasambu",
+      "division": "Women Premier League",
+      "teams": [
+        "Eldonets"
+      ],
+      "aliases": [
+        "Leah Nasambu"
+      ]
+    },
+    {
+      "player_id": "PLY-0492",
+      "canonical_name": "Lovin Lutta",
+      "division": "Women Premier League",
+      "teams": [
+        "Eldonets"
+      ],
+      "aliases": [
+        "Lovin Lutta"
+      ]
+    },
+    {
+      "player_id": "PLY-0493",
+      "canonical_name": "Lydia Jesang",
+      "division": "Women Premier League",
+      "teams": [
+        "Eldonets"
+      ],
+      "aliases": [
+        "Lydia Jesang"
+      ]
+    },
+    {
+      "player_id": "PLY-0494",
+      "canonical_name": "Sheila Cherotich (C)",
+      "division": "Women Premier League",
+      "teams": [
+        "Eldonets"
+      ],
+      "aliases": [
+        "Sheila Cherotich (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0495",
+      "canonical_name": "Sheilla Mwikali",
+      "division": "Women Premier League",
+      "teams": [
+        "Eldonets"
+      ],
+      "aliases": [
+        "Sheilla Mwikali"
+      ]
+    },
+    {
+      "player_id": "PLY-0496",
+      "canonical_name": "Stacey Ongwae",
+      "division": "Women Premier League",
+      "teams": [
+        "Eldonets"
+      ],
+      "aliases": [
+        "Stacey Ongwae"
+      ]
+    },
+    {
+      "player_id": "PLY-0497",
+      "canonical_name": "Stecy Bonareri",
+      "division": "Women Premier League",
+      "teams": [
+        "Eldonets"
+      ],
+      "aliases": [
+        "Stecy Bonareri"
+      ]
+    },
+    {
+      "player_id": "PLY-0498",
+      "canonical_name": "Sylviah Masese",
+      "division": "Women Premier League",
+      "teams": [
+        "Eldonets"
+      ],
+      "aliases": [
+        "Sylviah Masese"
+      ]
+    },
+    {
+      "player_id": "PLY-0499",
+      "canonical_name": "Agnettah Kambua",
+      "division": "Women Premier League",
+      "teams": [
+        "Equity Hawks"
+      ],
+      "aliases": [
+        "Agnettah Kambua"
+      ]
+    },
+    {
+      "player_id": "PLY-0500",
+      "canonical_name": "Betty Kananu Maithima",
+      "division": "Women Premier League",
+      "teams": [
+        "Equity Hawks"
+      ],
+      "aliases": [
+        "Betty Kananu Maithima"
+      ]
+    },
+    {
+      "player_id": "PLY-0501",
+      "canonical_name": "Elizabeth Okumu",
+      "division": "Women Premier League",
+      "teams": [
+        "Equity Hawks"
+      ],
+      "aliases": [
+        "Elizabeth Okumu"
+      ]
+    },
+    {
+      "player_id": "PLY-0502",
+      "canonical_name": "Frida Yagomba",
+      "division": "Women Premier League",
+      "teams": [
+        "Equity Hawks"
+      ],
+      "aliases": [
+        "Frida Yagomba"
+      ]
+    },
+    {
+      "player_id": "PLY-0503",
+      "canonical_name": "Jemimah Night",
+      "division": "Women Premier League",
+      "teams": [
+        "Equity Hawks"
+      ],
+      "aliases": [
+        "Jemimah Night"
+      ]
+    },
+    {
+      "player_id": "PLY-0504",
+      "canonical_name": "Kuei Garang",
+      "division": "Women Premier League",
+      "teams": [
+        "Equity Hawks"
+      ],
+      "aliases": [
+        "Kuei Garang"
+      ]
+    },
+    {
+      "player_id": "PLY-0505",
+      "canonical_name": "Lervine Owiti",
+      "division": "Women Premier League",
+      "teams": [
+        "Equity Hawks"
+      ],
+      "aliases": [
+        "Lervine Owiti"
+      ]
+    },
+    {
+      "player_id": "PLY-0506",
+      "canonical_name": "Melissa Otieno",
+      "division": "Women Premier League",
+      "teams": [
+        "Equity Hawks"
+      ],
+      "aliases": [
+        "Melissa Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0507",
+      "canonical_name": "Mercy Wanyama",
+      "division": "Women Premier League",
+      "teams": [
+        "Equity Hawks"
+      ],
+      "aliases": [
+        "Mercy Wanyama"
+      ]
+    },
+    {
+      "player_id": "PLY-0508",
+      "canonical_name": "Nafula Ruth",
+      "division": "Women Premier League",
+      "teams": [
+        "Equity Hawks"
+      ],
+      "aliases": [
+        "Nafula Ruth"
+      ]
+    },
+    {
+      "player_id": "PLY-0509",
+      "canonical_name": "Taudenciah Peter",
+      "division": "Women Premier League",
+      "teams": [
+        "Equity Hawks"
+      ],
+      "aliases": [
+        "Taudenciah Peter"
+      ]
+    },
+    {
+      "player_id": "PLY-0510",
+      "canonical_name": "Vallary Kemunto",
+      "division": "Women Premier League",
+      "teams": [
+        "Equity Hawks"
+      ],
+      "aliases": [
+        "Vallary Kemunto"
+      ]
+    },
+    {
+      "player_id": "PLY-0511",
+      "canonical_name": "Alima Doumbia",
+      "division": "Women Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Alima Doumbia"
+      ]
+    },
+    {
+      "player_id": "PLY-0512",
+      "canonical_name": "Angelina Adhiambo Agiki",
+      "division": "Women Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Angelina Adhiambo Agiki"
+      ]
+    },
+    {
+      "player_id": "PLY-0513",
+      "canonical_name": "Babra Diana Achieng",
+      "division": "Women Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Babra Diana Achieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0514",
+      "canonical_name": "Charlene Rachael Wandago (C)",
+      "division": "Women Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Charlene Rachael Wandago (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0515",
+      "canonical_name": "Cynthia Sarah Mawero",
+      "division": "Women Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Cynthia Sarah Mawero"
+      ]
+    },
+    {
+      "player_id": "PLY-0516",
+      "canonical_name": "Daisy Awino Onyango",
+      "division": "Women Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Daisy Awino Onyango"
+      ]
+    },
+    {
+      "player_id": "PLY-0517",
+      "canonical_name": "Mary Adhiambo Ochieng",
+      "division": "Women Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Mary Adhiambo Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0518",
+      "canonical_name": "Miriam Muindi",
+      "division": "Women Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Miriam Muindi"
+      ]
+    },
+    {
+      "player_id": "PLY-0519",
+      "canonical_name": "Selina Adongo Okumu",
+      "division": "Women Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Selina Adongo Okumu"
+      ]
+    },
+    {
+      "player_id": "PLY-0520",
+      "canonical_name": "Veronica Keita",
+      "division": "Women Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Veronica Keita"
+      ]
+    },
+    {
+      "player_id": "PLY-0521",
+      "canonical_name": "Yvonne Atieno Okello",
+      "division": "Women Premier League",
+      "teams": [
+        "KPA Dockers"
+      ],
+      "aliases": [
+        "Yvonne Atieno Okello"
+      ]
+    },
+    {
+      "player_id": "PLY-0522",
+      "canonical_name": "Casey Wanjiru",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Casey Wanjiru"
+      ]
+    },
+    {
+      "player_id": "PLY-0523",
+      "canonical_name": "Catherine Sirengo",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Catherine Sirengo"
+      ]
+    },
+    {
+      "player_id": "PLY-0524",
+      "canonical_name": "Cellestine Ago",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Cellestine Ago"
+      ]
+    },
+    {
+      "player_id": "PLY-0525",
+      "canonical_name": "Cindy Verah",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Cindy Verah"
+      ]
+    },
+    {
+      "player_id": "PLY-0526",
+      "canonical_name": "Elizabeth Ajiambo (C)",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Elizabeth Ajiambo (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0527",
+      "canonical_name": "Elsie Njonjo",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Elsie Njonjo"
+      ]
+    },
+    {
+      "player_id": "PLY-0528",
+      "canonical_name": "Faith Oduor",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Faith Oduor"
+      ]
+    },
+    {
+      "player_id": "PLY-0529",
+      "canonical_name": "Freshia Njeri",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Freshia Njeri"
+      ]
+    },
+    {
+      "player_id": "PLY-0530",
+      "canonical_name": "Kelly Daisy",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Kelly Daisy"
+      ]
+    },
+    {
+      "player_id": "PLY-0531",
+      "canonical_name": "Maryline Atieno",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Maryline Atieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0532",
+      "canonical_name": "Pauline Oduor",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Pauline Oduor"
+      ]
+    },
+    {
+      "player_id": "PLY-0533",
+      "canonical_name": "Sarah Japher",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Sarah Japher"
+      ]
+    },
+    {
+      "player_id": "PLY-0534",
+      "canonical_name": "Stacy Mwangale",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Stacy Mwangale"
+      ]
+    },
+    {
+      "player_id": "PLY-0535",
+      "canonical_name": "Winnie Atieno",
+      "division": "Women Premier League",
+      "teams": [
+        "Lady Titans"
+      ],
+      "aliases": [
+        "Winnie Atieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0536",
+      "canonical_name": "Ashley Minayo",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Ashley Minayo"
+      ]
+    },
+    {
+      "player_id": "PLY-0537",
+      "canonical_name": "Beryl Otieno",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Beryl Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0538",
+      "canonical_name": "Celia Okumu",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Celia Okumu"
+      ]
+    },
+    {
+      "player_id": "PLY-0539",
+      "canonical_name": "Celine Kinyua",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Celine Kinyua"
+      ]
+    },
+    {
+      "player_id": "PLY-0540",
+      "canonical_name": "Cylia Atieno",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Cylia Atieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0541",
+      "canonical_name": "Daisy Ayodi",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Daisy Ayodi"
+      ]
+    },
+    {
+      "player_id": "PLY-0542",
+      "canonical_name": "Daisy Chepng'Etich",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Daisy Chepng'Etich"
+      ]
+    },
+    {
+      "player_id": "PLY-0543",
+      "canonical_name": "Darlene Kirsty",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Darlene Kirsty"
+      ]
+    },
+    {
+      "player_id": "PLY-0544",
+      "canonical_name": "Diana Akinyi",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Diana Akinyi"
+      ]
+    },
+    {
+      "player_id": "PLY-0545",
+      "canonical_name": "Emily Bosibori",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Emily Bosibori"
+      ]
+    },
+    {
+      "player_id": "PLY-0546",
+      "canonical_name": "Fridah Kandie",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Fridah Kandie"
+      ]
+    },
+    {
+      "player_id": "PLY-0547",
+      "canonical_name": "Hilda Nyokabi",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Hilda Nyokabi"
+      ]
+    },
+    {
+      "player_id": "PLY-0548",
+      "canonical_name": "Joyce Otiende",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Joyce Otiende"
+      ]
+    },
+    {
+      "player_id": "PLY-0549",
+      "canonical_name": "Karen Nasiche (C)",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Karen Nasiche (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0550",
+      "canonical_name": "Maureen Otieno",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Maureen Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0551",
+      "canonical_name": "Morine Nyanganyi",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Morine Nyanganyi"
+      ]
+    },
+    {
+      "player_id": "PLY-0552",
+      "canonical_name": "Quinter Achayo",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Quinter Achayo"
+      ]
+    },
+    {
+      "player_id": "PLY-0553",
+      "canonical_name": "Rachel Akinyi (C)",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Rachel Akinyi (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0554",
+      "canonical_name": "Sharon Odera",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Sharon Odera"
+      ]
+    },
+    {
+      "player_id": "PLY-0555",
+      "canonical_name": "Yvette Nyawire Okozi",
+      "division": "Women Premier League",
+      "teams": [
+        "Stanbic Aces"
+      ],
+      "aliases": [
+        "Yvette Nyawire Okozi"
+      ]
+    },
+    {
+      "player_id": "PLY-0556",
+      "canonical_name": "Adala Juma (C)",
+      "division": "Women Premier League",
+      "teams": [
+        "Strathmore Swords"
+      ],
+      "aliases": [
+        "Adala Juma (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0557",
+      "canonical_name": "Cheryl Denalyn",
+      "division": "Women Premier League",
+      "teams": [
+        "Strathmore Swords"
+      ],
+      "aliases": [
+        "Cheryl Denalyn"
+      ]
+    },
+    {
+      "player_id": "PLY-0558",
+      "canonical_name": "Denise Apondi",
+      "division": "Women Premier League",
+      "teams": [
+        "Strathmore Swords"
+      ],
+      "aliases": [
+        "Denise Apondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0559",
+      "canonical_name": "Diana Nyambura",
+      "division": "Women Premier League",
+      "teams": [
+        "Strathmore Swords"
+      ],
+      "aliases": [
+        "Diana Nyambura"
+      ]
+    },
+    {
+      "player_id": "PLY-0560",
+      "canonical_name": "Faith Sane",
+      "division": "Women Premier League",
+      "teams": [
+        "Strathmore Swords"
+      ],
+      "aliases": [
+        "Faith Sane"
+      ]
+    },
+    {
+      "player_id": "PLY-0561",
+      "canonical_name": "Ivy Opicho",
+      "division": "Women Premier League",
+      "teams": [
+        "Strathmore Swords"
+      ],
+      "aliases": [
+        "Ivy Opicho"
+      ]
+    },
+    {
+      "player_id": "PLY-0562",
+      "canonical_name": "Jackie Adhiambo",
+      "division": "Women Premier League",
+      "teams": [
+        "Strathmore Swords"
+      ],
+      "aliases": [
+        "Jackie Adhiambo"
+      ]
+    },
+    {
+      "player_id": "PLY-0563",
+      "canonical_name": "Monica Louakana Atouaby",
+      "division": "Women Premier League",
+      "teams": [
+        "Strathmore Swords"
+      ],
+      "aliases": [
+        "Monica Louakana Atouaby"
+      ]
+    },
+    {
+      "player_id": "PLY-0564",
+      "canonical_name": "Seline Juma",
+      "division": "Women Premier League",
+      "teams": [
+        "Strathmore Swords"
+      ],
+      "aliases": [
+        "Seline Juma"
+      ]
+    },
+    {
+      "player_id": "PLY-0565",
+      "canonical_name": "Terencehil Msimbi",
+      "division": "Women Premier League",
+      "teams": [
+        "Strathmore Swords"
+      ],
+      "aliases": [
+        "Terencehil Msimbi"
+      ]
+    },
+    {
+      "player_id": "PLY-0566",
+      "canonical_name": "Vanessa Adongo",
+      "division": "Women Premier League",
+      "teams": [
+        "Strathmore Swords"
+      ],
+      "aliases": [
+        "Vanessa Adongo"
+      ]
+    },
+    {
+      "player_id": "PLY-0567",
+      "canonical_name": "Verol Akinyi",
+      "division": "Women Premier League",
+      "teams": [
+        "Strathmore Swords"
+      ],
+      "aliases": [
+        "Verol Akinyi"
+      ]
+    },
+    {
+      "player_id": "PLY-0568",
+      "canonical_name": "Albright Hope Ochieng",
+      "division": "Women Premier League",
+      "teams": [
+        "UON Dynamites"
+      ],
+      "aliases": [
+        "Albright Hope Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0569",
+      "canonical_name": "Ashley Atieno",
+      "division": "Women Premier League",
+      "teams": [
+        "UON Dynamites"
+      ],
+      "aliases": [
+        "Ashley Atieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0570",
+      "canonical_name": "Ellora Alisha Okoth",
+      "division": "Women Premier League",
+      "teams": [
+        "UON Dynamites"
+      ],
+      "aliases": [
+        "Ellora Alisha Okoth"
+      ]
+    },
+    {
+      "player_id": "PLY-0571",
+      "canonical_name": "Emma Awuor Omindo",
+      "division": "Women Premier League",
+      "teams": [
+        "UON Dynamites"
+      ],
+      "aliases": [
+        "Emma Awuor Omindo"
+      ]
+    },
+    {
+      "player_id": "PLY-0572",
+      "canonical_name": "Jane Kemunto Getugi",
+      "division": "Women Premier League",
+      "teams": [
+        "UON Dynamites"
+      ],
+      "aliases": [
+        "Jane Kemunto Getugi"
+      ]
+    },
+    {
+      "player_id": "PLY-0573",
+      "canonical_name": "Jennifer Odiwa",
+      "division": "Women Premier League",
+      "teams": [
+        "UON Dynamites"
+      ],
+      "aliases": [
+        "Jennifer Odiwa"
+      ]
+    },
+    {
+      "player_id": "PLY-0574",
+      "canonical_name": "Joy Busuru (C)",
+      "division": "Women Premier League",
+      "teams": [
+        "UON Dynamites"
+      ],
+      "aliases": [
+        "Joy Busuru (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0575",
+      "canonical_name": "Melissa Vuyanzi Birenge",
+      "division": "Women Premier League",
+      "teams": [
+        "UON Dynamites"
+      ],
+      "aliases": [
+        "Melissa Vuyanzi Birenge"
+      ]
+    },
+    {
+      "player_id": "PLY-0576",
+      "canonical_name": "Nissi Mayaka Majakuzi",
+      "division": "Women Premier League",
+      "teams": [
+        "UON Dynamites"
+      ],
+      "aliases": [
+        "Nissi Mayaka Majakuzi"
+      ]
+    },
+    {
+      "player_id": "PLY-0577",
+      "canonical_name": "Rosina Adhiambo Ochieng",
+      "division": "Women Premier League",
+      "teams": [
+        "UON Dynamites"
+      ],
+      "aliases": [
+        "Rosina Adhiambo Ochieng"
+      ]
+    },
+    {
+      "player_id": "PLY-0578",
+      "canonical_name": "Ruth Akinyi Omondi",
+      "division": "Women Premier League",
+      "teams": [
+        "UON Dynamites"
+      ],
+      "aliases": [
+        "Ruth Akinyi Omondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0579",
+      "canonical_name": "Sandra Zawadi Ogola",
+      "division": "Women Premier League",
+      "teams": [
+        "UON Dynamites"
+      ],
+      "aliases": [
+        "Sandra Zawadi Ogola"
+      ]
+    },
+    {
+      "player_id": "PLY-0580",
+      "canonical_name": "Anne Resone",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Anne Resone"
+      ]
+    },
+    {
+      "player_id": "PLY-0581",
+      "canonical_name": "Bruna Sakala",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Bruna Sakala"
+      ]
+    },
+    {
+      "player_id": "PLY-0582",
+      "canonical_name": "Catherine Mollel (C)",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Catherine Mollel (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0583",
+      "canonical_name": "Chelsea Mburu",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Chelsea Mburu"
+      ]
+    },
+    {
+      "player_id": "PLY-0584",
+      "canonical_name": "Chelsea Ndege",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Chelsea Ndege"
+      ]
+    },
+    {
+      "player_id": "PLY-0585",
+      "canonical_name": "Deborah Deng",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Deborah Deng"
+      ]
+    },
+    {
+      "player_id": "PLY-0586",
+      "canonical_name": "Ivy Sitati",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Ivy Sitati"
+      ]
+    },
+    {
+      "player_id": "PLY-0587",
+      "canonical_name": "Kendi Kirimi",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Kendi Kirimi"
+      ]
+    },
+    {
+      "player_id": "PLY-0588",
+      "canonical_name": "Keth Garang",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Keth Garang"
+      ]
+    },
+    {
+      "player_id": "PLY-0589",
+      "canonical_name": "Mary Lisa Omondi",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Mary Lisa Omondi"
+      ]
+    },
+    {
+      "player_id": "PLY-0590",
+      "canonical_name": "Ninel Naserian",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Ninel Naserian"
+      ]
+    },
+    {
+      "player_id": "PLY-0591",
+      "canonical_name": "Vanessa Aluoch",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Vanessa Aluoch"
+      ]
+    },
+    {
+      "player_id": "PLY-0592",
+      "canonical_name": "Yein Ouda",
+      "division": "Women Premier League",
+      "teams": [
+        "USIU Flames"
+      ],
+      "aliases": [
+        "Yein Ouda"
+      ]
+    },
+    {
+      "player_id": "PLY-0593",
+      "canonical_name": "Angela Auma",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Angela Auma"
+      ]
+    },
+    {
+      "player_id": "PLY-0594",
+      "canonical_name": "Angeth Deng Deng",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Angeth Deng Deng"
+      ]
+    },
+    {
+      "player_id": "PLY-0595",
+      "canonical_name": "Atap Lual",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Atap Lual"
+      ]
+    },
+    {
+      "player_id": "PLY-0596",
+      "canonical_name": "Beatrice Awuor (C)",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Beatrice Awuor (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0597",
+      "canonical_name": "Daisy Atieno",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Daisy Atieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0598",
+      "canonical_name": "Daisy Otieno",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Daisy Otieno"
+      ]
+    },
+    {
+      "player_id": "PLY-0599",
+      "canonical_name": "Evelyne Diana Atieli",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Evelyne Diana Atieli"
+      ]
+    },
+    {
+      "player_id": "PLY-0600",
+      "canonical_name": "Leila Ali",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Leila Ali"
+      ]
+    },
+    {
+      "player_id": "PLY-0601",
+      "canonical_name": "Lyn Ayugi",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Lyn Ayugi"
+      ]
+    },
+    {
+      "player_id": "PLY-0602",
+      "canonical_name": "Marion Precious Onyango",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Marion Precious Onyango"
+      ]
+    },
+    {
+      "player_id": "PLY-0603",
+      "canonical_name": "Mashar Roseline Ooko (C)",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Mashar Roseline Ooko (C)"
+      ]
+    },
+    {
+      "player_id": "PLY-0604",
+      "canonical_name": "Meggybecky Onyango",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Meggybecky Onyango"
+      ]
+    },
+    {
+      "player_id": "PLY-0605",
+      "canonical_name": "Naomi Bosibori Oyaro",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Naomi Bosibori Oyaro"
+      ]
+    },
+    {
+      "player_id": "PLY-0606",
+      "canonical_name": "Rose Joel",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Rose Joel"
+      ]
+    },
+    {
+      "player_id": "PLY-0607",
+      "canonical_name": "Valary Ounza",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Valary Ounza"
+      ]
+    },
+    {
+      "player_id": "PLY-0608",
+      "canonical_name": "Veronica Ayoo Ayoo",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Veronica Ayoo Ayoo"
+      ]
+    },
+    {
+      "player_id": "PLY-0609",
+      "canonical_name": "Yvette Aketch",
+      "division": "Women Premier League",
+      "teams": [
+        "Zetech Sparks"
+      ],
+      "aliases": [
+        "Yvette Aketch"
+      ]
+    }
+  ]
+}
