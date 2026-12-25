@@ -781,10 +781,11 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
           const stageMatch = (yearVal !== "ALL" || stageVal !== "all") ? stageGp > 0 : true;
           return divMatch && teamMatch && qMatch && stageMatch;
         });
+      const isAllDivisions = divVal === "ALL";
+      const scopedItems = isAllDivisions ? mergeSliceScopedByPlayer(sliceScoped) : sliceScoped;
+      const teamGamesMap = buildTeamGamesMap(scopedItems, yearVal, stageVal);
 
-      const teamGamesMap = buildTeamGamesMap(sliceScoped, yearVal, stageVal);
-
-      const enriched = sliceScoped.map(item => ({
+      const enriched = scopedItems.map(item => ({
         ...item,
         qual: evaluateQualification(item, teamGamesMap, statKey),
       }));
