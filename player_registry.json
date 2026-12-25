@@ -3615,7 +3615,7 @@
     },
     {
       "player_id": "PLY-0334",
-      "canonical_name": "Dan Mbugua Githetu",
+      "canonical_name": "Daniel Mbugua",
       "division": "Men Premier League",
       "teams": [
         "Strathmore Blades"
@@ -3937,14 +3937,16 @@
     },
     {
       "player_id": "PLY-0367",
-      "canonical_name": "Elvis Mwalo",
+      "canonical_name": "Elvis Akiyo",
       "division": "Men Premier League",
       "teams": [
         "Ulinzi Warriors"
       ],
       "aliases": [
         "Elvis Akoyi",
-        "ELVIS MWALO"
+        "ELVIS MWALO",
+        "Elvis Mwalo",
+        "Elvis Akiyo"
       ]
     },
     {
