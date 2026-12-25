@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>KNBL Stats Hub — Interactive League & Player Stats</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'/>">
   <style>
     :root {
       --bg: #050d1a;
@@ -384,9 +385,9 @@
 
     function enrichTwoPointStats(s) {
       if (!s) return s;
-      const two_pm = Math.max(0, Number((Number(s.fgm ?? 0) - Number(s.tpm ?? 0)).toFixed(1)));
-      const two_pa = Math.max(0, Number((Number(s.fga ?? 0) - Number(s.tpa ?? 0)).toFixed(1)));
-      const two_pct = two_pa > 0 ? Number(((two_pm / two_pa) * 100).toFixed(1)) : 0.0;
+      const two_pm = Math.max(0, Math.round(Number(s.fgm ?? 0) - Number(s.tpm ?? 0)));
+      const two_pa = Math.max(0, Math.round(Number(s.fga ?? 0) - Number(s.tpa ?? 0)));
+      const two_pct = two_pa > 0 ? Math.round((two_pm / two_pa) * 100) : 0;
       return { ...s, two_pm, two_pa, two_pct };
     }
 
@@ -431,7 +432,11 @@
   const div = String(player.division || "").trim();
   return `${div}::${team}::${name}`;
 }
-
+ function fmtAvg(value, decimals = 0) {
+  const num = Number(value);
+  if (!Number.isFinite(num)) return "0";
+  return decimals > 0 ? num.toFixed(decimals) : String(Math.round(num));
+}
       function mergeSliceScopedByPlayer(items) {
     const byKey = new Map();
     const numericSumFields = [
@@ -618,24 +623,22 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
     }
 
     function formatSignedStat(val) {
-      const num = Number(val ?? 0);
-      if (Number.isNaN(num)) return "0";
-      return num > 0 ? `+${num}` : `${num}`;
+      const rounded = Math.round(Number(val ?? 0));
+  if (!Number.isFinite(rounded)) return "0";
+  return rounded > 0 ? `+${rounded}` : `${rounded}`;
     }
 
     function formatLeaderboardValue(statKey, stats) {
       if (!stats) return "0";
       if (PCT_META[statKey]) {
         const { madeKey, attKey } = PCT_META[statKey];
-        const pct = Number(stats[statKey] ?? 0).toFixed(1);
+        const pct = fmtAvg(stats[statKey] ?? 0, 0)
         const made = stats[madeKey] ?? 0;
         const att = stats[attKey] ?? 0;
         return `${pct}%<span class="stat-sub">(${made}/${att})</span>`;
       }
       const val = stats[statKey] ?? 0;
-        if (statKey === "mpg") {
-    const num = Number(val);
-    return Number.isFinite(num) ? num.toFixed(1) : "0.0";
+       if (statKey === "mpg") return fmtAvg(val, 0);
   }
   if (statKey === "min_total") {
     if (stats.min_display) return stats.min_display;
@@ -737,10 +740,10 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
           <div class="split-title">${title}</div>
           <div class="split-meta">${s.gp ?? 0} GP • ${s.pts ?? 0} PTS</div>
           <div class="split-lines">
-            <strong>${Number(s.ppg ?? 0).toFixed(1)}</strong> PPG •
-            <strong>${Number(s.rpg ?? 0).toFixed(1)}</strong> RPG •
-            <strong>${Number(s.apg ?? 0).toFixed(1)}</strong> APG<br/>
-            FG ${Number(s.fg_pct ?? 0).toFixed(1)}% • 3P ${Number(s.tp_pct ?? 0).toFixed(1)}% • FT ${Number(s.ft_pct ?? 0).toFixed(1)}%
+            <strong>${fmtAvg(s.ppg, 0)}</strong> PPG •
+            <strong>${fmtAvg(s.rpg, 0)}</strong> RPG •
+            <strong>${fmtAvg(s.apg, 0)}</strong> APG<br/>
+           FG ${fmtAvg(s.fg_pct, 0)}% • 3P ${fmtAvg(s.tp_pct, 0)}% • FT ${fmtAvg(s.ft_pct, 0)}%
           </div>
         </div>`;
     }
@@ -792,15 +795,15 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
 
         <div class="stat-pills">
           <div class="pill">
-            <div class="val">${Number(activeStats?.ppg ?? 0).toFixed(1)}</div>
+            <div class="val">${fmtAvg(activeStats?.ppg ?? 0, 0)}</div>
             <div class="lbl">PPG</div>
           </div>
           <div class="pill">
-            <div class="val">${Number(activeStats?.rpg ?? 0).toFixed(1)}</div>
+            <div class="val">${fmtAvg(activeStats?.rpg ?? 0, 0)}</div>
             <div class="lbl">RPG</div>
           </div>
           <div class="pill">
-            <div class="val">${Number(activeStats?.apg ?? 0).toFixed(1)}</div>
+            <div class="val">${fmtAvg(activeStats?.apg ?? 0, 0)}</div>
             <div class="lbl">APG</div>
           </div>
         </div>
