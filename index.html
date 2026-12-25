@@ -439,24 +439,41 @@
             stageVal === "all" ||
             String(g.stage || "regular").toLowerCase().includes(stageVal === "playoffs" ? "playoff" : "reg");
           if (!yearOk || !stageOk) continue;
-
-          if (!dateSetsByTeam.has(team)) dateSetsByTeam.set(team, new Set());
-          dateSetsByTeam.get(team).add(date);
+          const div = String(g.division || "").trim();
+          const yr = String(extractGameYear(g));
+          const divKey = `${yr}|${div}|${team}`;
+          const bucketKey = team.toUpperCase().includes("KPA") ? divKey : team;
+          if (!dateSetsByTeam.has(bucketKey)) dateSetsByTeam.set(bucketKey, new Set());
+          dateSetsByTeam.get(bucketKey).add(date);
         }
       }
 
-      const teamGamesMap = new Map();
-      for (const [team, set] of dateSetsByTeam.entries()) {
-        teamGamesMap.set(team, set.size);
-      }
+     const teamGamesMap = new Map();
+const metaCounts = (typeof RAW !== "undefined" && RAW && RAW.team_games_by_division) || {};
 
-      // Fallback / floor from player GP if game-level rows aren't present for a team in this slice
-      for (const item of scopedItems || []) {
-        const team = String(item.base?.team || "").trim();
-        const gp = Number(item.stats?.gp ?? 0);
-        if (!team) continue;
-        const current = teamGamesMap.get(team) ?? 0;
-        if (gp > current) teamGamesMap.set(team, gp);
+for (const [key, set] of dateSetsByTeam.entries()) {
+  const metaVal =
+    key.includes("|") &&
+    yearVal !== "ALL" &&
+    stageVal === "all" &&
+    Object.prototype.hasOwnProperty.call(metaCounts, key)
+      ? Number(metaCounts[key])
+      : set.size;
+  teamGamesMap.set(key, metaVal);
+}
+
+// Fallback / floor from player GP if game-level rows aren't present for a team in this slice
+for (const item of scopedItems || []) {
+  const team = String(item.base?.team || "").trim();
+  const div = String(item.base?.division || item.division || "").trim();
+  const yr = String(yearVal !== "ALL" ? yearVal : (item.base?.year || "2026"));
+  const gp = Number(item.stats?.gp ?? 0);
+  if (!team) continue;
+  const bucketKey = team.toUpperCase().includes("KPA") && div ? `${yr}|${div}|${team}` : team;
+  const current = teamGamesMap.get(bucketKey) ?? 0;
+  if (gp > current) teamGamesMap.set(bucketKey, gp);
+}
+ 
       }
 
       return teamGamesMap;
