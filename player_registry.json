@@ -3581,17 +3581,6 @@
       ]
     },
     {
-      "player_id": "PLY-0331",
-      "canonical_name": "Awai Garang",
-      "division": "Men Premier League",
-      "teams": [
-        "Strathmore Blades"
-      ],
-      "aliases": [
-        "Awai Garang"
-      ]
-    },
-    {
       "player_id": "PLY-0332",
       "canonical_name": "Bramwel Chevai",
       "division": "Men Premier League",
@@ -3677,7 +3666,8 @@
         "Strathmore Blades"
       ],
       "aliases": [
-        "Garang Hawai"
+        "Garang Hawai",
+        "Awai Garang"
       ]
     },
     {
@@ -3744,7 +3734,8 @@
         "Strathmore Blades"
       ],
       "aliases": [
-        "Patrick Ndungu"
+        "Patrick Ndungu",
+        "Patrick Githura Ndung'u"
       ]
     },
     {
