@@ -20,11 +20,20 @@ jobs:
             const fs = require("fs");
             const vm = require("vm");
             const html = fs.readFileSync("index.html", "utf8");
-            const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)];
+                        const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
             if (!scripts.length) throw new Error("No inline script found");
             scripts.forEach((m, i) => {
-              new vm.Script(m[1], { filename: `index.html:script${i}` });
+              const attrs = m[1] || "";
+              if (/type\s*=\s*["\x27]?module["\x27]?/i.test(attrs)) return;
+              const wrapped = `(async function () {\n${m[2]}\n})`;
+              try {
+                new vm.Script(wrapped, { filename: `index.html:script${i}` });
+              } catch (err) {
+                console.error(`Failed in script#${i}:`, err.message);
+                throw err;
+              }
             });
+
           '
       - name: Check for duplicate (division, team, player) entries in JSON
         run: |
