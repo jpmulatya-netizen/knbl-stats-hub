@@ -432,6 +432,74 @@
   return `${div}::${team}::${name}`;
 }
 
+      function mergeSliceScopedByPlayer(items) {
+    const byKey = new Map();
+    const numericSumFields = [
+      "gp", "pts", "reb", "ast", "stl", "blk", "to", "eff",
+      "min_sec", "fgm", "fga", "tpm", "tpa", "ftm", "fta", "plus_minus"
+    ];
+
+    for (const item of items || []) {
+      const key = getPlayerKey(item, true);
+      const incomingStats = item.stats || {};
+      const incomingGp = Number(incomingStats.gp ?? 0) || 0;
+
+      if (!byKey.has(key)) {
+        byKey.set(key, {
+          ...item,
+          division: "All Divisions",
+          stats: { ...incomingStats },
+          games: Array.isArray(item.games) ? [...item.games] : [],
+          _hasActiveGp: incomingGp > 0
+        });
+        continue;
+      }
+
+      const current = byKey.get(key);
+      const currentStats = current.stats || {};
+
+      for (const field of numericSumFields) {
+        const a = Number(currentStats[field] ?? 0) || 0;
+        const b = Number(incomingStats[field] ?? 0) || 0;
+        if (field in currentStats || field in incomingStats) {
+          currentStats[field] = a + b;
+        }
+      }
+
+      if (Array.isArray(item.games) && item.games.length) {
+        current.games = [...(current.games || []), ...item.games];
+      }
+
+      // Preserve non-hold metadata if the first row was a 0-GP hold entry.
+      if (!current._hasActiveGp && incomingGp > 0) {
+        current.player = item.player ?? current.player;
+        current.team = item.team ?? current.team;
+        current._hasActiveGp = true;
+      }
+
+      const totalGp = Number(currentStats.gp ?? 0) || 0;
+      if (totalGp > 0) {
+        currentStats.ppg = (Number(currentStats.pts ?? 0) || 0) / totalGp;
+        currentStats.rpg = (Number(currentStats.reb ?? 0) || 0) / totalGp;
+        currentStats.apg = (Number(currentStats.ast ?? 0) || 0) / totalGp;
+        currentStats.mpg = ((Number(currentStats.min_sec ?? 0) || 0) / 60) / totalGp;
+      }
+      if ((Number(currentStats.fga ?? 0) || 0) > 0) {
+        currentStats.fg_pct = ((Number(currentStats.fgm ?? 0) || 0) / Number(currentStats.fga)) * 100;
+      }
+      if ((Number(currentStats.tpa ?? 0) || 0) > 0) {
+        currentStats.tp_pct = ((Number(currentStats.tpm ?? 0) || 0) / Number(currentStats.tpa)) * 100;
+      }
+      if ((Number(currentStats.fta ?? 0) || 0) > 0) {
+        currentStats.ft_pct = ((Number(currentStats.ftm ?? 0) || 0) / Number(currentStats.fta)) * 100;
+      }
+
+      current.stats = currentStats;
+    }
+
+    return Array.from(byKey.values()).map(({ _hasActiveGp, ...rest }) => rest);
+  }
+
 
     function buildTeamGamesMap(scopedItems, yearVal, stageVal) {
       const dateSetsByTeam = new Map();
