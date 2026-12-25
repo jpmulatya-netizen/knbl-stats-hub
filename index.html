@@ -473,16 +473,16 @@ for (const item of scopedItems || []) {
   const current = teamGamesMap.get(bucketKey) ?? 0;
   if (gp > current) teamGamesMap.set(bucketKey, gp);
 }
- 
-      }
-
       return teamGamesMap;
     }
 
     function evaluateQualification(item, teamGamesMap, statKey) {
       const team = String(item.base?.team || "").trim();
       const gp = Number(item.stats?.gp ?? 0);
-      const teamGames = Number(teamGamesMap.get(team) ?? gp);
+     const div = String(item.base?.division || item.division || "").trim();
+const yr = String(item.base?.year || "2026");
+const bucketKey = team.toUpperCase().includes("KPA") && div ? `${yr}|${div}|${team}` : team;
+const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?? gp);
       const minGp = teamGames > 0 ? Math.max(1, Math.ceil(teamGames * QUAL_RULES.minTeamGpRatio)) : 1;
       const gpOk = gp >= minGp;
 
