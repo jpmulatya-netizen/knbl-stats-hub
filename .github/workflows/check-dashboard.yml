@@ -16,32 +16,40 @@ jobs:
           node-version: '20'
       - name: Check inline script syntax
         run: |
-          node -e '
+          node << 'EOF'
             const fs = require("fs");
             const os = require("os");
             const path = require("path");
             const { execFileSync } = require("child_process");
+
             const html = fs.readFileSync("index.html", "utf8");
-            const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
+            const scriptTagRe = new RegExp("<script\\b([^>]*)>([\\s\\S]*?)<\\/script>", "gi");
+            const scripts = [...html.matchAll(scriptTagRe)];
             if (!scripts.length) throw new Error("No inline script found");
+
             scripts.forEach((m, i) => {
               const attrs = m[1] || "";
-              const isModule = /type\s*=\s*["\x27]?module["\x27]?/i.test(attrs);
+              if (/\bsrc\s*=/i.test(attrs)) return;
+              const typeMatch = attrs.match(/\btype\s*=\s*["']?([^"'\s>]+)/i);
+              const type = (typeMatch?.[1] || "").toLowerCase();
+              if (type && !type.includes("javascript") && type !== "module") return;
+
+              const isModule = type === "module";
               const code = m[2].replace(/^\s*if\s*\(stats\.min_display\)\s*return\s+stats\.min_display;\s*$/m, "");
               const tmp = path.join(os.tmpdir(), `knbl-script-${i}.${isModule ? "mjs" : "js"}`);
               fs.writeFileSync(tmp, code, "utf8");
-                           try {
+              try {
                 execFileSync(process.execPath, ["--check", tmp], { stdio: "pipe" });
               } catch (err) {
-                const msg = Buffer.isBuffer(err.stderr) ? err.stderr.toString("utf8") : (err.message || String(err));
-                console.error(`Failed in script#${i} (${isModule ? "mjs" : "js"}):\n` + msg);
+                const stderr = Buffer.isBuffer(err.stderr) ? err.stderr.toString("utf8") : "";
+                console.error(`Failed in script#${i} (${isModule ? "mjs" : "js"}):\n${stderr || err.message}`);
                 process.exitCode = 1;
               } finally {
                 fs.rmSync(tmp, { force: true });
               }
-
-              }
             });
+          EOF
+
           '
 
       - name: Check for duplicate (division, team, player) entries in JSON
