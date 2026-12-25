@@ -439,20 +439,24 @@
       "min_sec", "fgm", "fga", "tpm", "tpa", "ftm", "fta", "plus_minus"
     ];
 
-    for (const item of items || []) {
-      const key = getPlayerKey(item, true);
-      const incomingStats = item.stats || {};
-      const incomingGp = Number(incomingStats.gp ?? 0) || 0;
+ (items || []).forEach((item, idx) => {
+  const base = item?.base ?? item;
+  const team = String(base?.team || "").trim().toUpperCase();
+  const name = String(base?.player || "").trim().toLowerCase();
+  const key = (team && name) ? `ALL::${team}::${name}` : `ROW::${idx}`;
+  const incomingStats = item?.stats || {};
+  const incomingGp = Number(incomingStats.gp ?? 0) || 0;
+
 
       if (!byKey.has(key)) {
         byKey.set(key, {
           ...item,
-          division: "All Divisions",
+          base: { ...base, division: "All Divisions" },
           stats: { ...incomingStats },
           games: Array.isArray(item.games) ? [...item.games] : [],
           _hasActiveGp: incomingGp > 0
         });
-        continue;
+       return;
       }
 
       const current = byKey.get(key);
@@ -472,9 +476,15 @@
 
       // Preserve non-hold metadata if the first row was a 0-GP hold entry.
       if (!current._hasActiveGp && incomingGp > 0) {
-        current.player = item.player ?? current.player;
-        current.team = item.team ?? current.team;
-        current._hasActiveGp = true;
+  current.base = {
+    ...current.base,
+    player: base?.player ?? current.base?.player,
+    team: base?.team ?? current.base?.team,
+    division: "All Divisions"
+  };
+  current._hasActiveGp = true;
+}
+
       }
 
       const totalGp = Number(currentStats.gp ?? 0) || 0;
