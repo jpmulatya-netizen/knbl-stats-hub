@@ -502,10 +502,11 @@
         currentStats.ft_pct = ((Number(currentStats.ftm ?? 0) || 0) / Number(currentStats.fta)) * 100;
       }
 
-      current.stats = currentStats;
-    }
+         current.stats = currentStats;
+  });
 
-    return Array.from(byKey.values()).map(({ _hasActiveGp, ...rest }) => rest);
+  return Array.from(byKey.values()).map(({ _hasActiveGp, ...rest }) => rest);
+
   }
 
 
