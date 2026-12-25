@@ -30,13 +30,16 @@ jobs:
               const code = m[2].replace(/^\s*if\s*\(stats\.min_display\)\s*return\s+stats\.min_display;\s*$/m, "");
               const tmp = path.join(os.tmpdir(), `knbl-script-${i}.${isModule ? "mjs" : "js"}`);
               fs.writeFileSync(tmp, code, "utf8");
-              try {
+                           try {
                 execFileSync(process.execPath, ["--check", tmp], { stdio: "pipe" });
               } catch (err) {
-                console.error(`Failed in script#${i}:`, err.stderr?.toString() || err.message);
-                throw err;
+                const msg = Buffer.isBuffer(err.stderr) ? err.stderr.toString("utf8") : (err.message || String(err));
+                console.error(`Failed in script#${i} (${isModule ? "mjs" : "js"}):\n` + msg);
+                process.exitCode = 1;
               } finally {
                 fs.rmSync(tmp, { force: true });
+              }
+
               }
             });
           '
