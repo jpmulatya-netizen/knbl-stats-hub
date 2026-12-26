@@ -432,10 +432,12 @@
   const div = String(player.division || "").trim();
   return `${div}::${team}::${name}`;
 }
- function fmtAvg(value, decimals = 0) {
+ function fmtAvg(value) {
   const num = Number(value);
   if (!Number.isFinite(num)) return "0";
-  return decimals > 0 ? num.toFixed(decimals) : String(Math.round(num));
+  return String(Math.round(num));
+}
+
 }
       function mergeSliceScopedByPlayer(items) {
     const byKey = new Map();
@@ -646,8 +648,8 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
   }
       if (statKey === "pmg" || statKey === "plus_minus") {
         return formatSignedStat(val);
-      }
-      return val;
+    return fmtAvg(val);
+
   }
     function populateYearFilter() {
       const yearSelect = document.getElementById("yearFilter");
@@ -921,15 +923,15 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
         tr.addEventListener("click", () => {
           selectedPlayerKey = decodeURIComponent(tr.dataset.pkey);
           const match = filtered.find(item => getPlayerKey(item.base) === selectedPlayerKey) || filtered[0];
-          renderPlayerDetail(match.base, stageVal, yearVal, match.qual);
+          renderPlayerDetail(match.stats || match.base, stageVal, yearVal, match.qual);
         });
       });
 
       const activeMatch =
         (selectedPlayerKey && filtered.find(item => getPlayerKey(item.base) === selectedPlayerKey)) ||
         filtered[0];
-      selectedPlayerKey = getPlayerKey(activeMatch.base);
-      renderPlayerDetail(activeMatch.base, stageVal, yearVal, activeMatch.qual);
+      selectedPlayerKey = getPlayerKey(activeMatch.stats || activeMatch.base);
+      renderPlayerDetail(activeMatch.stats || activeMatch.base, stageVal, yearVal, activeMatch.qual);
     }
 
     document.querySelectorAll("#qualToggleGroup .toggle-btn").forEach(btn => {
