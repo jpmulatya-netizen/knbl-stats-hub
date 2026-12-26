@@ -931,7 +931,7 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
       selectedPlayerKey = getPlayerKey(activeMatch.stats || activeMatch.base);
       renderPlayerDetail(activeMatch.stats || activeMatch.base, stageVal, yearVal, activeMatch.qual);
     }
-
+    }
     document.querySelectorAll("#qualToggleGroup .toggle-btn").forEach(btn => {
       btn.addEventListener("click", () => setQualificationMode(btn.dataset.qual));
     });
