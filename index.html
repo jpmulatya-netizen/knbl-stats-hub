@@ -648,7 +648,7 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
         return formatSignedStat(val);
       }
       return val;
-
+  }
     function populateYearFilter() {
       const yearSelect = document.getElementById("yearFilter");
       const currentVal = yearSelect.value || "ALL";
