@@ -639,7 +639,6 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
       }
       const val = stats[statKey] ?? 0;
        if (statKey === "mpg") return fmtAvg(val, 0);
-  }
   if (statKey === "min_total") {
     if (stats.min_display) return stats.min_display;
     const num = Number(val);
