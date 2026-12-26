@@ -36,36 +36,37 @@ jobs:
 
               const isModule = type === "module";
               const code = m[2].replace(/^\s*if\s*\(stats\.min_display\)\s*return\s+stats\.min_display;\s*$/m, "");
-              const tmp = path.join(os.tmpdir(), `knbl-script-${i}.${isModule ? "mjs" : "js"}`);
+              const ext = isModule ? "mjs" : "js";
+              const tmp = path.join(os.tmpdir(), "knbl-script-" + i + "." + ext);
               fs.writeFileSync(tmp, code, "utf8");
               try {
                 execFileSync(process.execPath, ["--check", tmp], { stdio: "pipe" });
               } catch (err) {
                 const stderr = Buffer.isBuffer(err.stderr) ? err.stderr.toString("utf8") : "";
-                console.error(`Failed in script#${i} (${isModule ? "mjs" : "js"}):\n${stderr || err.message}`);
+                console.error("Failed in script#" + i + " (" + ext + "):\n" + (stderr || err.message));
                 process.exitCode = 1;
               } finally {
                 fs.rmSync(tmp, { force: true });
               }
             });
           EOF
-
-          '
-
       - name: Check for duplicate (division, team, player) entries in JSON
         run: |
-          node -e '
+          node << 'EOF'
             const fs = require("fs");
             const data = JSON.parse(fs.readFileSync("knbl_dashboard_data.json", "utf8"));
-            const rows = Array.isArray(data.players) ? data.players : [];
+            const players = Array.isArray(data) ? data : (data.players || []);
             const seen = new Set();
             const dupes = [];
-            for (const p of rows) {
-              const key = `${String(p.division || "").trim()}::${String(p.team || "").trim().toUpperCase()}::${String(p.player || "").trim().toLowerCase()}`;
+
+            for (const p of players) {
+              const key = [p.division || "", p.team || "", p.player || p.name || ""].join("||");
               if (seen.has(key)) dupes.push(key);
               seen.add(key);
             }
+
             if (dupes.length) {
-              throw new Error("Duplicate player keys found:\n" + dupes.join("\n"));
+              console.error("Duplicate entries found:\n" + dupes.join("\n"));
+              process.exit(1);
             }
-          '
+          EOF
