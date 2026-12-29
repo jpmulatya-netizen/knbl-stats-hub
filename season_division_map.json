@@ -1,0 +1,62 @@
+{
+  "aliases": {
+    "CLIQUE MAMBAZ": "Clique Mambas",
+    "UNITED INTL STATES UNIVERSITY": "USIU Tigers"
+  },
+  "reserve_teams": [
+    "Strathmore Blades 1",
+    "Strathmore Swords 1"
+  ],
+  "multi_season_transitions": {
+    "USIU Tigers": {
+      "2025": "Men Premier League",
+      "2026": "Men Division 1",
+      "status": "relegated"
+    },
+    "NBK Phoenix": {
+      "allowed_divisions": [
+        "Men Premier League",
+        "Men Division 1"
+      ],
+      "status": "multi_season_history"
+    }
+  },
+  "teams": {
+    "ANU Wolfpack": { "allowed_divisions": ["Men Premier League"] },
+    "Clique Mambas": { "allowed_divisions": ["Men Division 1"] },
+    "Coastal Kings": { "allowed_divisions": ["Men Division 1"] },
+    "Dream Girls": { "allowed_divisions": ["Women Premier League"] },
+    "Eldonets": { "allowed_divisions": ["Women Premier League"] },
+    "Eldonets Platinum": { "allowed_divisions": ["Men Premier League"] },
+    "Equity Dumas": { "allowed_divisions": ["Men Premier League"] },
+    "Equity Hawks": { "allowed_divisions": ["Women Premier League"] },
+    "JKUAT Straycats": { "allowed_divisions": ["Men Division 1"] },
+    "KPA Dockers": { "allowed_divisions": ["Men Premier League", "Women Premier League"] },
+    "Kisii Raptors": { "allowed_divisions": ["Men Division 1"] },
+    "Kisumu Lakeside": { "allowed_divisions": ["Men Premier League"] },
+    "Lady Titans": { "allowed_divisions": ["Women Premier League"] },
+    "Malaikas": { "allowed_divisions": ["Women Division 1"] },
+    "Moi Air Base (MAB)": { "allowed_divisions": ["Men Division 1"] },
+    "Moischers": { "allowed_divisions": ["Men Premier League"] },
+    "NBK Magics": { "allowed_divisions": ["Women Division 1"] },
+    "NBK Phoenix": { "allowed_divisions": ["Men Premier League", "Men Division 1"] },
+    "Nairobi City Thunder": { "allowed_divisions": ["Men Premier League"] },
+    "Shoot 4 Life": { "allowed_divisions": ["Men Division 1"] },
+    "Snipers Basketball": { "allowed_divisions": ["Men Division 1"] },
+    "Stanbic Aces": { "allowed_divisions": ["Women Premier League"] },
+    "Stanbic Shields": { "allowed_divisions": ["Men Premier League"] },
+    "Storms": { "allowed_divisions": ["Women Division 1"] },
+    "Strathmore Blades": { "allowed_divisions": ["Men Premier League"] },
+    "Strathmore Blades 1": { "allowed_divisions": ["Men Division 1"] },
+    "Strathmore Swords": { "allowed_divisions": ["Men Division 1", "Women Division 1", "Women Premier League"] },
+    "Strathmore Swords 1": { "allowed_divisions": ["Women Division 1"] },
+    "UON Dynamites": { "allowed_divisions": ["Women Premier League"] },
+    "UON Terror": { "allowed_divisions": ["Men Premier League"] },
+    "USIU Flames": { "allowed_divisions": ["Women Premier League"] },
+    "USIU Tigers": { "allowed_divisions": ["Men Premier League", "Men Division 1"] },
+    "Ulinzi Warriors": { "allowed_divisions": ["Men Premier League"] },
+    "Umoja Basketball": { "allowed_divisions": ["Men Premier League"] },
+    "Zetech Sparks": { "allowed_divisions": ["Women Premier League"] },
+    "Zetech Titans": { "allowed_divisions": ["Men Division 1"] }
+  }
+}
