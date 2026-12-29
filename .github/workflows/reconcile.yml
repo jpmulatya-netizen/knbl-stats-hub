@@ -6,6 +6,7 @@ on:
     paths:
       - "knbl_dashboard_data.json"
       - "player_registry.json"
+      - "season_division_map.json"
       - "export_dashboard_json.py"
       - "normalize_knbl_json.py"
       - "audit_json.py"
@@ -38,7 +39,7 @@ jobs:
 
       - name: Run general reconciliation audit
         env:
-          KNBL_STRICT_RECONCILE: "0"
+          KNBL_STRICT_RECONCILE: "1"
         run: python reconcile_audit.py
 
       - name: Upload reconciliation report
