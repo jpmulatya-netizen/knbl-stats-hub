@@ -201,8 +201,8 @@
       border-top: 1px solid var(--border);
       padding-top: 10px;
     }
-  @media (max-width: 560px) { .split-grid { grid-template-columns: 1fr; } .pill { padding: 8px 6px; } .pill .val { font-size: 1rem; } }
-</style>
+    @media (max-width: 560px) { .split-grid { grid-template-columns: 1fr; } .pill { padding: 8px 6px; } .pill .val { font-size: 1rem; } }
+  </style>
 </head>
 <body>
   <div class="container">
@@ -307,7 +307,7 @@
       <div class="card">
         <h2>Player Stat Breakdown</h2>
         <div id="playerDetail" class="detail-box">
-          <p class="empty">Tap any player row to inspect full per-game, split & total numbers.</p>
+          <p class="empty">Tap any player row to inspect full per-game, split &amp; total numbers.</p>
         </div>
         <div class="ppv-note" id="ppvStatus">
           Pay-Per-View Pass Mode: Currently Open Free. Ready for M-Pesa / pass gating in a future release.
@@ -349,7 +349,7 @@
       epg: "EFF/G",
       pmg: "+/-/G",
       mpg: "MPG",
-     min_total: "MIN",
+      min_total: "MIN",
       ft_pct: "FT%",
       fg_pct: "FG%",
       two_pct: "2P%",
@@ -424,96 +424,99 @@
     }
 
     function getPlayerKey(player, mergeDivisions = false) {
-  const team = String(player.team || "").trim().toUpperCase();
-  const name = String(player.player || "").trim().toLowerCase();
-  if (mergeDivisions) {
-    return `ALL::${team}::${name}`;
-  }
-  const div = String(player.division || "").trim();
-  return `${div}::${team}::${name}`;
-}
- function fmtAvg(value) {
-  const num = Number(value);
-  if (!Number.isFinite(num)) return "0";
-  return String(Math.round(num));
-}
-      function mergeSliceScopedByPlayer(items) {
-    const byKey = new Map();
-    const numericSumFields = [
-      "gp", "pts", "reb", "ast", "stl", "blk", "to", "eff",
-      "min_sec", "fgm", "fga", "tpm", "tpa", "ftm", "fta", "plus_minus"
-    ];
-
- (items || []).forEach((item, idx) => {
-  const base = item?.base ?? item;
-  const team = String(base?.team || "").trim().toUpperCase();
-  const name = String(base?.player || "").trim().toLowerCase();
-  const key = (team && name) ? `ALL::${team}::${name}` : `ROW::${idx}`;
-  const incomingStats = item?.stats || {};
-  const incomingGp = Number(incomingStats.gp ?? 0) || 0;
-
-
-      if (!byKey.has(key)) {
-        byKey.set(key, {
-          ...item,
-          base: { ...base, division: "All Divisions" },
-          stats: { ...incomingStats },
-          games: Array.isArray(item.games) ? [...item.games] : [],
-          _hasActiveGp: incomingGp > 0
-        });
-       return;
+      const team = String(player.team || "").trim().toUpperCase();
+      const name = String(player.player || "").trim().toLowerCase();
+      if (mergeDivisions) {
+        return `ALL::${team}::${name}`;
       }
+      const div = String(player.division || "").trim();
+      return `${div}::${team}::${name}`;
+    }
 
-      const current = byKey.get(key);
-      const currentStats = current.stats || {};
+    function fmtAvg(value) {
+      const num = Number(value);
+      if (!Number.isFinite(num)) return "0";
+      return String(Math.round(num));
+    }
 
-      for (const field of numericSumFields) {
-        const a = Number(currentStats[field] ?? 0) || 0;
-        const b = Number(incomingStats[field] ?? 0) || 0;
-        if (field in currentStats || field in incomingStats) {
-          currentStats[field] = a + b;
+    function mergeSliceScopedByPlayer(items) {
+      const byKey = new Map();
+      const numericSumFields = [
+        "gp", "pts", "reb", "ast", "stl", "blk", "to", "eff",
+        "min_sec", "fgm", "fga", "tpm", "tpa", "ftm", "fta", "plus_minus"
+      ];
+
+      (items || []).forEach((item, idx) => {
+        const base = item?.base ?? item;
+        const team = String(base?.team || "").trim().toUpperCase();
+        const name = String(base?.player || "").trim().toLowerCase();
+        const key = (team && name) ? `ALL::${team}::${name}` : `ROW::${idx}`;
+        const incomingStats = item?.stats || {};
+        const incomingGp = Number(incomingStats.gp ?? 0) || 0;
+
+        if (!byKey.has(key)) {
+          byKey.set(key, {
+            ...item,
+            base: { ...base, division: "All Divisions" },
+            stats: { ...incomingStats },
+            games: Array.isArray(item.games) ? [...item.games] : [],
+            _hasActiveGp: incomingGp > 0
+          });
+          return;
         }
-      }
 
-      if (Array.isArray(item.games) && item.games.length) {
-        current.games = [...(current.games || []), ...item.games];
-      }
+        const current = byKey.get(key);
+        const currentStats = current.stats || {};
 
-      // Preserve non-hold metadata if the first row was a 0-GP hold entry.
-      if (!current._hasActiveGp && incomingGp > 0) {
-  current.base = {
-    ...current.base,
-    player: base?.player ?? current.base?.player,
-    team: base?.team ?? current.base?.team,
-    division: "All Divisions"
-  };
-  current._hasActiveGp = true;
-}
+        for (const field of numericSumFields) {
+          const a = Number(currentStats[field] ?? 0) || 0;
+          const b = Number(incomingStats[field] ?? 0) || 0;
+          if (field in currentStats || field in incomingStats) {
+            currentStats[field] = a + b;
+          }
+        }
 
-      const totalGp = Number(currentStats.gp ?? 0) || 0;
-      if (totalGp > 0) {
-        currentStats.ppg = (Number(currentStats.pts ?? 0) || 0) / totalGp;
-        currentStats.rpg = (Number(currentStats.reb ?? 0) || 0) / totalGp;
-        currentStats.apg = (Number(currentStats.ast ?? 0) || 0) / totalGp;
-        currentStats.mpg = ((Number(currentStats.min_sec ?? 0) || 0) / 60) / totalGp;
-      }
-      if ((Number(currentStats.fga ?? 0) || 0) > 0) {
-        currentStats.fg_pct = ((Number(currentStats.fgm ?? 0) || 0) / Number(currentStats.fga)) * 100;
-      }
-      if ((Number(currentStats.tpa ?? 0) || 0) > 0) {
-        currentStats.tp_pct = ((Number(currentStats.tpm ?? 0) || 0) / Number(currentStats.tpa)) * 100;
-      }
-      if ((Number(currentStats.fta ?? 0) || 0) > 0) {
-        currentStats.ft_pct = ((Number(currentStats.ftm ?? 0) || 0) / Number(currentStats.fta)) * 100;
-      }
+        if (Array.isArray(item.games) && item.games.length) {
+          current.games = [...(current.games || []), ...item.games];
+        }
 
-         current.stats = currentStats;
-  });
+        if (!current._hasActiveGp && incomingGp > 0) {
+          current.base = {
+            ...current.base,
+            player: base?.player ?? current.base?.player,
+            team: base?.team ?? current.base?.team,
+            division: "All Divisions"
+          };
+          current._hasActiveGp = true;
+        }
 
-  return Array.from(byKey.values()).map(({ _hasActiveGp, ...rest }) => rest);
+        const totalGp = Number(currentStats.gp ?? 0) || 0;
+        if (totalGp > 0) {
+          currentStats.ppg = (Number(currentStats.pts ?? 0) || 0) / totalGp;
+          currentStats.rpg = (Number(currentStats.reb ?? 0) || 0) / totalGp;
+          currentStats.apg = (Number(currentStats.ast ?? 0) || 0) / totalGp;
+          currentStats.spg = (Number(currentStats.stl ?? 0) || 0) / totalGp;
+          currentStats.bpg = (Number(currentStats.blk ?? 0) || 0) / totalGp;
+          currentStats.tpg = (Number(currentStats.to ?? 0) || 0) / totalGp;
+          currentStats.epg = (Number(currentStats.eff ?? 0) || 0) / totalGp;
+          currentStats.pmg = (Number(currentStats.plus_minus ?? 0) || 0) / totalGp;
+          currentStats.mpg = ((Number(currentStats.min_sec ?? 0) || 0) / 60) / totalGp;
+        }
+        if ((Number(currentStats.fga ?? 0) || 0) > 0) {
+          currentStats.fg_pct = ((Number(currentStats.fgm ?? 0) || 0) / Number(currentStats.fga)) * 100;
+        }
+        if ((Number(currentStats.tpa ?? 0) || 0) > 0) {
+          currentStats.tp_pct = ((Number(currentStats.tpm ?? 0) || 0) / Number(currentStats.tpa)) * 100;
+        }
+        if ((Number(currentStats.fta ?? 0) || 0) > 0) {
+          currentStats.ft_pct = ((Number(currentStats.ftm ?? 0) || 0) / Number(currentStats.fta)) * 100;
+        }
 
-  }
+        current.stats = enrichTwoPointStats(currentStats);
+      });
 
+      return Array.from(byKey.values()).map(({ _hasActiveGp, ...rest }) => rest);
+    }
 
     function buildTeamGamesMap(scopedItems, yearVal, stageVal) {
       const dateSetsByTeam = new Map();
@@ -537,41 +540,40 @@
         }
       }
 
-     const teamGamesMap = new Map();
-const metaCounts = (typeof RAW !== "undefined" && RAW && RAW.team_games_by_division) || {};
+      const teamGamesMap = new Map();
+      const metaCounts = (typeof RAW !== "undefined" && RAW && RAW.team_games_by_division) || {};
 
-for (const [key, set] of dateSetsByTeam.entries()) {
-  const metaVal =
-    key.includes("|") &&
-    yearVal !== "ALL" &&
-    stageVal === "all" &&
-    Object.prototype.hasOwnProperty.call(metaCounts, key)
-      ? Number(metaCounts[key])
-      : set.size;
-  teamGamesMap.set(key, metaVal);
-}
+      for (const [key, set] of dateSetsByTeam.entries()) {
+        const metaVal =
+          key.includes("|") &&
+          yearVal !== "ALL" &&
+          stageVal === "all" &&
+          Object.prototype.hasOwnProperty.call(metaCounts, key)
+            ? Number(metaCounts[key])
+            : set.size;
+        teamGamesMap.set(key, metaVal);
+      }
 
-// Fallback / floor from player GP if game-level rows aren't present for a team in this slice
-for (const item of scopedItems || []) {
-  const team = String(item.base?.team || "").trim();
-  const div = String(item.base?.division || item.division || "").trim();
-  const yr = String(yearVal !== "ALL" ? yearVal : (item.base?.year || "2026"));
-  const gp = Number(item.stats?.gp ?? 0);
-  if (!team) continue;
-  const bucketKey = team.toUpperCase().includes("KPA") && div ? `${yr}|${div}|${team}` : team;
-  const current = teamGamesMap.get(bucketKey) ?? 0;
-  if (gp > current) teamGamesMap.set(bucketKey, gp);
-}
+      for (const item of scopedItems || []) {
+        const team = String(item.base?.team || "").trim();
+        const div = String(item.base?.division || item.division || "").trim();
+        const yr = String(yearVal !== "ALL" ? yearVal : (item.base?.year || "2026"));
+        const gp = Number(item.stats?.gp ?? 0);
+        if (!team) continue;
+        const bucketKey = team.toUpperCase().includes("KPA") && div ? `${yr}|${div}|${team}` : team;
+        const current = teamGamesMap.get(bucketKey) ?? 0;
+        if (gp > current) teamGamesMap.set(bucketKey, gp);
+      }
       return teamGamesMap;
     }
 
     function evaluateQualification(item, teamGamesMap, statKey) {
       const team = String(item.base?.team || "").trim();
       const gp = Number(item.stats?.gp ?? 0);
-     const div = String(item.base?.division || item.division || "").trim();
-const yr = String(item.base?.year || "2026");
-const bucketKey = team.toUpperCase().includes("KPA") && div ? `${yr}|${div}|${team}` : team;
-const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?? gp);
+      const div = String(item.base?.division || item.division || "").trim();
+      const yr = String(item.base?.year || "2026");
+      const bucketKey = team.toUpperCase().includes("KPA") && div ? `${yr}|${div}|${team}` : team;
+      const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?? gp);
       const minGp = teamGames > 0 ? Math.max(1, Math.ceil(teamGames * QUAL_RULES.minTeamGpRatio)) : 1;
       const gpOk = gp >= minGp;
 
@@ -624,31 +626,32 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
 
     function formatSignedStat(val) {
       const rounded = Math.round(Number(val ?? 0));
-  if (!Number.isFinite(rounded)) return "0";
-  return rounded > 0 ? `+${rounded}` : `${rounded}`;
+      if (!Number.isFinite(rounded)) return "0";
+      return rounded > 0 ? `+${rounded}` : `${rounded}`;
     }
 
     function formatLeaderboardValue(statKey, stats) {
       if (!stats) return "0";
       if (PCT_META[statKey]) {
         const { madeKey, attKey } = PCT_META[statKey];
-        const pct = fmtAvg(stats[statKey] ?? 0, 0)
-        const made = stats[madeKey] ?? 0;
-        const att = stats[attKey] ?? 0;
+        const pct = fmtAvg(stats[statKey] ?? 0);
+        const made = Math.round(Number(stats[madeKey] ?? 0));
+        const att = Math.round(Number(stats[attKey] ?? 0));
         return `${pct}%<span class="stat-sub">(${made}/${att})</span>`;
       }
       const val = stats[statKey] ?? 0;
-       if (statKey === "mpg") return fmtAvg(val, 0);
-  if (statKey === "min_total") {
-    if (stats.min_display) return stats.min_display;
-    const num = Number(val);
-    return Number.isFinite(num) ? String(Math.round(num)) : "0";
-  }
+      if (statKey === "mpg") return fmtAvg(val);
+      if (statKey === "min_total") {
+        if (stats.min_display) return String(stats.min_display).split(".")[0];
+        const num = Number(val);
+        return Number.isFinite(num) ? String(Math.round(num)) : "0";
+      }
       if (statKey === "pmg" || statKey === "plus_minus") {
         return formatSignedStat(val);
-    return fmtAvg(val);
+      }
+      return fmtAvg(val);
+    }
 
-  }
     function populateYearFilter() {
       const yearSelect = document.getElementById("yearFilter");
       const currentVal = yearSelect.value || "ALL";
@@ -736,17 +739,17 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
       return `
         <div class="split-card">
           <div class="split-title">${title}</div>
-          <div class="split-meta">${s.gp ?? 0} GP • ${s.pts ?? 0} PTS</div>
+          <div class="split-meta">${fmtAvg(s.gp)} GP • ${fmtAvg(s.pts)} PTS</div>
           <div class="split-lines">
-            <strong>${fmtAvg(s.ppg, 0)}</strong> PPG •
-            <strong>${fmtAvg(s.rpg, 0)}</strong> RPG •
-            <strong>${fmtAvg(s.apg, 0)}</strong> APG<br/>
-           FG ${fmtAvg(s.fg_pct, 0)}% • 3P ${fmtAvg(s.tp_pct, 0)}% • FT ${fmtAvg(s.ft_pct, 0)}%
+            <strong>${fmtAvg(s.ppg)}</strong> PPG •
+            <strong>${fmtAvg(s.rpg)}</strong> RPG •
+            <strong>${fmtAvg(s.apg)}</strong> APG<br/>
+            FG ${fmtAvg(s.fg_pct)}% • 3P ${fmtAvg(s.tp_pct)}% • FT ${fmtAvg(s.ft_pct)}%
           </div>
         </div>`;
     }
 
-    function renderPlayerDetail(player, stageVal, yearVal, qualInfo) {
+    function renderPlayerDetail(player, stageVal, yearVal, qualInfo, statsOverride) {
       const detailEl = document.getElementById("playerDetail");
       if (!player) {
         detailEl.innerHTML = `<p class="empty">No player selected for this filter.</p>`;
@@ -754,7 +757,7 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
       }
 
       const splits = getScopedSplits(player, yearVal);
-      const activeStats = getStageStats(player, stageVal, yearVal) || splits.all || enrichTwoPointStats(player);
+      const activeStats = statsOverride || getStageStats(player, stageVal, yearVal) || splits.all || enrichTwoPointStats(player);
       const scopeLabel = yearVal === "ALL" ? "All Years" : `${yearVal} Season`;
       const qualStatusLine = qualInfo
         ? (qualInfo.qualified
@@ -767,7 +770,7 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
             .filter(g => {
               const samePlayer = String(g.player || "").toLowerCase() === String(player.player || "").toLowerCase()
                 && String(g.team || "").toLowerCase() === String(player.team || "").toLowerCase()
-                && (!player.division || !g.division || g.division === player.division);
+                && (!player.division || player.division === "All Divisions" || !g.division || g.division === player.division);
               const yearOk = yearVal === "ALL" || extractGameYear(g) === yearVal;
               const stageOk = stageVal === "all" || String(g.stage || "regular").toLowerCase().includes(stageVal === "playoffs" ? "playoff" : "reg");
               return samePlayer && yearOk && stageOk;
@@ -780,7 +783,7 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
         ? `<div class="game-list">` + matchingGames.map(g => `
             <div class="game-row">
               <span>${formatStageBadge(g.stage)} ${g.date || ""} ${g.opponent ? `vs ${g.opponent}` : ""}</span>
-              <strong>${g.pts ?? 0} PTS / ${g.reb ?? 0} REB / ${g.ast ?? 0} AST / ${g.blk ?? 0} BLK (${g.eff ?? 0} EFF)</strong>
+              <strong>${fmtAvg(g.pts)} PTS / ${fmtAvg(g.reb)} REB / ${fmtAvg(g.ast)} AST / ${fmtAvg(g.blk)} BLK (${fmtAvg(g.eff)} EFF)</strong>
             </div>
           `).join("") + `</div>`
         : "";
@@ -793,15 +796,15 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
 
         <div class="stat-pills">
           <div class="pill">
-            <div class="val">${fmtAvg(activeStats?.ppg ?? 0, 0)}</div>
+            <div class="val">${fmtAvg(activeStats?.ppg ?? 0)}</div>
             <div class="lbl">PPG</div>
           </div>
           <div class="pill">
-            <div class="val">${fmtAvg(activeStats?.rpg ?? 0, 0)}</div>
+            <div class="val">${fmtAvg(activeStats?.rpg ?? 0)}</div>
             <div class="lbl">RPG</div>
           </div>
           <div class="pill">
-            <div class="val">${fmtAvg(activeStats?.apg ?? 0, 0)}</div>
+            <div class="val">${fmtAvg(activeStats?.apg ?? 0)}</div>
             <div class="lbl">APG</div>
           </div>
         </div>
@@ -814,14 +817,14 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
         <div class="split-card">
           <div class="split-title">Totals (${STAGE_LABELS[stageVal] || "All Games"})</div>
           <div class="split-lines">
-            GP: <strong>${activeStats?.gp ?? 0}</strong> •
-            PTS: <strong>${activeStats?.pts ?? 0}</strong> •
-            REB: <strong>${activeStats?.reb ?? 0}</strong> •
-            AST: <strong>${activeStats?.ast ?? 0}</strong> •
-            STL: <strong>${activeStats?.stl ?? 0}</strong> •
-            BLK: <strong>${activeStats?.blk ?? 0}</strong> •
-            TO: <strong>${activeStats?.to ?? 0}</strong> •
-            EFF: <strong>${activeStats?.eff ?? 0}</strong>
+            GP: <strong>${fmtAvg(activeStats?.gp ?? 0)}</strong> •
+            PTS: <strong>${fmtAvg(activeStats?.pts ?? 0)}</strong> •
+            REB: <strong>${fmtAvg(activeStats?.reb ?? 0)}</strong> •
+            AST: <strong>${fmtAvg(activeStats?.ast ?? 0)}</strong> •
+            STL: <strong>${fmtAvg(activeStats?.stl ?? 0)}</strong> •
+            BLK: <strong>${fmtAvg(activeStats?.blk ?? 0)}</strong> •
+            TO: <strong>${fmtAvg(activeStats?.to ?? 0)}</strong> •
+            EFF: <strong>${fmtAvg(activeStats?.eff ?? 0)}</strong>
           </div>
         </div>
         ${gamesHtml}
@@ -859,6 +862,7 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
           const stageMatch = (yearVal !== "ALL" || stageVal !== "all") ? stageGp > 0 : true;
           return divMatch && teamMatch && qMatch && stageMatch;
         });
+
       const isAllDivisions = divVal === "ALL";
       const scopedItems = isAllDivisions ? mergeSliceScopedByPlayer(sliceScoped) : sliceScoped;
       const teamGamesMap = buildTeamGamesMap(scopedItems, yearVal, stageVal);
@@ -892,7 +896,7 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
         const showAllBtn = qualificationMode === "qualified" && totalMatchingCount > 0
           ? `<button type="button" id="emptyShowAllBtn" class="inline-link-btn">Show All (${totalMatchingCount})</button>`
           : "";
-        tbody.innerHTML = `<tr><td colspan="5" class="empty">No ${qualificationMode === "qualified" ? "qualified " : ""}players found for ${yearPrefix}${stageLabel} (${qualifiedCount}/${totalMatchingCount} qualified). ${showAllBtn}</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="5" class="empty">No ${qualificationMode === "qualified" ? "qualified " : ""}players found for this filter.${showAllBtn}</td></tr>`;
         document.getElementById("emptyShowAllBtn")?.addEventListener("click", () => setQualificationMode("all"));
         document.getElementById("playerDetail").innerHTML = `<p class="empty">No player selected for this filter.</p>`;
         return;
@@ -900,18 +904,18 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
 
       const rowsToRender = teamVal === "ALL" ? filtered.slice(0, 20) : filtered;
       tbody.innerHTML = rowsToRender.map(({ base, stats, qual }, idx) => {
-        const pKey = getPlayerKey(base);
+        const pKey = getPlayerKey(base, isAllDivisions);
         const badgeHtml = qualificationMode === "all"
           ? (qual.qualified
               ? `<span class="qual-pill qual-yes">QUAL</span>`
-              : `<span class="qual-pill qual-no" title="${qual.reasonText}">${qual.reasonText || "UNQUAL"}</span>`)
+              : `<span class="qual-pill qual-no" title="${qual.reasonText || "UNQUAL"}">${qual.reasonText || "UNQUAL"}</span>`)
           : "";
         return `
           <tr class="player-row" data-pkey="${encodeURIComponent(pKey)}">
             <td>${idx + 1}</td>
             <td><strong>${base.player}</strong>${badgeHtml}</td>
             <td>${base.team}</td>
-            <td>${stats.gp}/${qual.teamGames}</td>
+            <td>${fmtAvg(stats.gp)}/${fmtAvg(qual.teamGames)}</td>
             <td class="stat-hi">${formatLeaderboardValue(statKey, stats)}</td>
           </tr>
         `;
@@ -920,18 +924,20 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
       tbody.querySelectorAll("tr.player-row").forEach(tr => {
         tr.addEventListener("click", () => {
           selectedPlayerKey = decodeURIComponent(tr.dataset.pkey);
-          const match = filtered.find(item => getPlayerKey(item.base) === selectedPlayerKey) || filtered[0];
-          renderPlayerDetail(match.stats || match.base, stageVal, yearVal, match.qual);
+          const match = filtered.find(item => getPlayerKey(item.base, isAllDivisions) === selectedPlayerKey) || filtered[0];
+          renderPlayerDetail(match.base, stageVal, yearVal, match.qual, match.stats);
         });
       });
 
       const activeMatch =
-        (selectedPlayerKey && filtered.find(item => getPlayerKey(item.base) === selectedPlayerKey)) ||
+        (selectedPlayerKey && filtered.find(item => getPlayerKey(item.base, isAllDivisions) === selectedPlayerKey)) ||
         filtered[0];
-      selectedPlayerKey = getPlayerKey(activeMatch.stats || activeMatch.base);
-      renderPlayerDetail(activeMatch.stats || activeMatch.base, stageVal, yearVal, activeMatch.qual);
+      selectedPlayerKey = getPlayerKey(activeMatch.base, isAllDivisions);
+      renderPlayerDetail(activeMatch.base, stageVal, yearVal, activeMatch.qual, activeMatch.stats);
     }
+
     window.render = render;
+
     document.querySelectorAll("#qualToggleGroup .toggle-btn").forEach(btn => {
       btn.addEventListener("click", () => setQualificationMode(btn.dataset.qual));
     });
@@ -942,9 +948,11 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
         render();
       });
     });
+
     ["teamFilter", "stageFilter", "statSelect"].forEach(id => {
       document.getElementById(id)?.addEventListener("change", () => window.render());
     });
+
     document.getElementById("searchInput")?.addEventListener("input", () => window.render());
 
     loadData();
