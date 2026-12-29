@@ -735,7 +735,15 @@
   const isAllYears = !selectedYear || String(selectedYear).toUpperCase() === "ALL";
   const splitGpSum = Number(reg.gp || 0) + Number(ply.gp || 0);
 
-  if (isAllYears && totalGp > 0 && splitGpSum < totalGp && Array.isArray(gameLogs) && gameLogs.length > 0) {
+  const hasPlayoffLogs = Array.isArray(gameLogs) && gameLogs.some((g) => {
+  const stage = String((g && (g.stage || g.type)) || "").toLowerCase();
+  return stage.startsWith("ply") || stage.includes("play");
+});
+const shouldReconcile = isAllYears && Array.isArray(gameLogs) && gameLogs.length > 0 && (
+  (totalGp > 0 && splitGpSum < totalGp) || (Number(ply.gp || 0) === 0 && hasPlayoffLogs)
+);
+if (shouldReconcile) {
+
     const agg = {
       regular: { gp: 0, pts: 0, reb: 0, ast: 0, _source: "logs" },
       playoffs: { gp: 0, pts: 0, reb: 0, ast: 0, _source: "logs" }
