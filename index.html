@@ -931,7 +931,7 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
       selectedPlayerKey = getPlayerKey(activeMatch.stats || activeMatch.base);
       renderPlayerDetail(activeMatch.stats || activeMatch.base, stageVal, yearVal, activeMatch.qual);
     }
-      }
+    window.render = render;
     document.querySelectorAll("#qualToggleGroup .toggle-btn").forEach(btn => {
       btn.addEventListener("click", () => setQualificationMode(btn.dataset.qual));
     });
@@ -943,9 +943,9 @@ const teamGames = Number(teamGamesMap.get(bucketKey) ?? teamGamesMap.get(team) ?
       });
     });
     ["teamFilter", "stageFilter", "statSelect"].forEach(id => {
-      document.getElementById(id)?.addEventListener("change", render);
+      document.getElementById(id)?.addEventListener("change", () => window.render());
     });
-    document.getElementById("searchInput")?.addEventListener("input", render);
+    document.getElementById("searchInput")?.addEventListener("input", () => window.render());
 
     loadData();
   </script>
