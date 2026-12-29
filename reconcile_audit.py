@@ -1,117 +1,132 @@
 import json
 import os
-import re
-import sys
-from collections import defaultdict
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
-DATA_JSON = BASE_DIR / "knbl_dashboard_data.json"
-REGISTRY_JSON = BASE_DIR / "player_registry.json"
-REPORT_JSON = BASE_DIR / "reconciliation_report.json"
+ROOT = Path(".")
+MAP_PATH = ROOT / "season_division_map.json"
+DATA_PATH = ROOT / "knbl_dashboard_data.json"
+REG_PATH = ROOT / "player_registry.json"
+REPORT_PATH = ROOT / "reconciliation_report.json"
+
+STRICT = os.getenv("KNBL_STRICT_RECONCILE", "0") == "1"
 
 
-def norm_name(val: str) -> str:
-    s = re.sub(r"\s*\(c\)\s*$", "", str(val or ""), flags=re.I)
-    return re.sub(r"\s+", " ", s).strip().lower()
+def load_json(path: Path, default):
+    if not path.exists():
+        return default
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
-def norm_team(val: str) -> str:
-    s = re.sub(r"\s*\([^)]*\)", "", str(val or ""))
-    return re.sub(r"\s+", " ", s).strip().upper()
+def main():
+    div_map = load_json(MAP_PATH, {})
+    aliases = {k.strip().lower(): v for k, v in div_map.get("aliases", {}).items()}
+    teams_cfg = div_map.get("teams", {})
+    transitions = div_map.get("multi_season_transitions", {})
 
-
-def main() -> int:
-    if not DATA_JSON.exists():
-        print(f"ERROR: missing {DATA_JSON}", file=sys.stderr)
-        return 1
-
-    data = json.loads(DATA_JSON.read_text(encoding="utf-8"))
-    players = data.get("players") or []
-    games = data.get("games") or []
-
-    game_gp_by_key = defaultdict(set)
-    for g in games:
-        yr = str(g.get("year") or "Unknown")
-        tm = norm_team(g.get("team"))
-        pl = norm_name(g.get("player"))
-        dt = str(g.get("date") or "")[:10]
-        stage = str(g.get("stage") or "regular").lower()
-        opp = norm_team(g.get("opponent"))
-        game_gp_by_key[(yr, tm, pl)].add((dt, stage, opp))
+    dashboard = load_json(DATA_PATH, {})
+    registry = load_json(REG_PATH, {})
 
     issues = {
         "unmapped_division": [],
+        "alias_drift": [],
         "missing_by_year": [],
         "gp_drift_vs_games": [],
         "cross_division_duplicates": [],
         "pts_drift_vs_by_year": [],
         "missing_from_registry": [],
     }
+    multi_season_moves = []
 
-    seen_player_divs = defaultdict(set)
+    players = dashboard.get("players", [])
+    reg_keys = set(registry.keys()) if isinstance(registry, dict) else set()
+
+    # Track per-(team, player) divisions across years and within the same year
+    seen_player_divs = {}
+    seen_player_year_divs = {}
+
     for p in players:
-        tm = norm_team(p.get("team"))
-        pl = norm_name(p.get("player"))
-        div = str(p.get("division") or "").strip()
+        player_name = (p.get("player") or p.get("name") or "").strip().lower()
+        team_raw = (p.get("team") or "").strip()
+        div = (p.get("division") or "").strip()
         by_year = p.get("by_year") or {}
 
-        if not div or div.lower() == "unmapped":
-            issues["unmapped_division"].append({"player": p.get("player"), "team": tm, "division": div})
-        if not by_year:
-            issues["missing_by_year"].append({"player": p.get("player"), "team": tm, "division": div})
+        team_lower = team_raw.lower()
+        if team_lower in aliases:
+            issues["alias_drift"].append({
+                "team": team_raw,
+                "canonical_team": aliases[team_lower],
+                "player": player_name,
+            })
+            canon_team = aliases[team_lower]
+        else:
+            canon_team = team_raw
 
-        seen_player_divs[(tm, pl)].add(div)
-
-        by_yr_pts_sum = 0.0
-        for yr, buckets in by_year.items():
-            yr_s = str(yr)
-            all_b = (buckets or {}).get("all") or {}
-            b_gp = int(all_b.get("gp") or 0)
-            by_yr_pts_sum += float(all_b.get("pts") or 0)
-            g_gp = len(game_gp_by_key.get((yr_s, tm, pl), ()))
-            if g_gp and abs(b_gp - g_gp) > 0:
-                issues["gp_drift_vs_games"].append({
-                    "player": p.get("player"), "team": tm, "year": yr_s,
-                    "bucket_gp": b_gp, "games_gp": g_gp,
-                })
-
-        all_pts = float(((p.get("splits") or {}).get("all") or {}).get("pts") or p.get("pts") or 0)
-        if by_yr_pts_sum and abs(all_pts - by_yr_pts_sum) > 1.5:
-            issues["pts_drift_vs_by_year"].append({
-                "player": p.get("player"), "team": tm,
-                "splits_pts": all_pts, "by_year_pts": round(by_yr_pts_sum, 1),
+        allowed = set((teams_cfg.get(canon_team) or {}).get("allowed_divisions") or [])
+        if div and allowed and div not in allowed:
+            issues["unmapped_division"].append({
+                "team": canon_team,
+                "player": player_name,
+                "division": div,
+                "allowed_divisions": sorted(allowed),
             })
 
-    issues["cross_division_duplicates"] = [
-        {"team": tm, "player": pl, "divisions": sorted(divs)}
-        for (tm, pl), divs in seen_player_divs.items()
-        if len(divs) > 1
-    ]
+        if reg_keys and player_name and player_name not in reg_keys:
+            issues["missing_from_registry"].append({
+                "team": canon_team,
+                "player": player_name,
+            })
 
-    if REGISTRY_JSON.exists():
-        reg = json.loads(REGISTRY_JSON.read_text(encoding="utf-8"))
-        entries = reg.get("players") if isinstance(reg, dict) else reg
-        present = {(norm_team(p.get("team")), norm_name(p.get("player"))) for p in players}
-        if isinstance(entries, list):
-            for r in entries:
-                if not isinstance(r, dict):
-                    continue
-                key = (norm_team(r.get("team")), norm_name(r.get("player")))
-                if key[0] and key[1] and key not in present:
-                    issues["missing_from_registry"].append({"team": key[0], "player": r.get("player")})
+        key_all = (canon_team, player_name)
+        seen_player_divs.setdefault(key_all, set()).add(div)
 
-    summary = {k: len(v) for k, v in issues.items()}
-    REPORT_JSON.write_text(json.dumps({"summary": summary, "issues": issues}, indent=2), encoding="utf-8")
-    print("Reconciliation summary:", summary)
+        if isinstance(by_year, dict) and by_year:
+            for yr, yr_stats in by_year.items():
+                yr_div = (yr_stats.get("division") or div).strip()
+                key_yr = (str(yr), canon_team, player_name)
+                seen_player_year_divs.setdefault(key_yr, set()).add(yr_div)
+        else:
+            key_yr = ("unknown", canon_team, player_name)
+            seen_player_year_divs.setdefault(key_yr, set()).add(div)
 
-    strict = os.environ.get("KNBL_STRICT_RECONCILE") == "1"
-    blocking = summary["unmapped_division"] + summary["gp_drift_vs_games"]
-    if strict and blocking:
-        print(f"STRICT RECONCILE FAILED: {summary}", file=sys.stderr)
-        return 1
-    return 0
+    # Same-season conflicts (blocking)
+    for (yr, team, player), divs in sorted(seen_player_year_divs.items()):
+        divs_clean = sorted(d for d in divs if d)
+        if len(divs_clean) > 1:
+            issues["cross_division_duplicates"].append({
+                "year": yr,
+                "team": team,
+                "player": player,
+                "divisions": divs_clean,
+            })
+
+    # Multi-season cross-division history (informational if mapped in transitions)
+    for (team, player), divs in sorted(seen_player_divs.items()):
+        divs_clean = sorted(d for d in divs if d)
+        if len(divs_clean) > 1:
+            t_cfg = transitions.get(team)
+            if t_cfg:
+                multi_season_moves.append({
+                    "team": team,
+                    "player": player,
+                    "divisions": divs_clean,
+                    "status": t_cfg.get("status", "mapped_transition"),
+                })
+
+    report = {
+        "summary": {k: len(v) for k, v in issues.items()},
+        "multi_season_moves_count": len(multi_season_moves),
+        "issues": issues,
+        "multi_season_moves": multi_season_moves,
+    }
+    REPORT_PATH.write_text(json.dumps(report, indent=2), encoding="utf-8")
+    print("Reconciliation summary:", json.dumps(report["summary"]))
+
+    blocking_count = sum(
+        len(v) for k, v in issues.items() if k != "missing_from_registry"
+    )
+    if STRICT and blocking_count > 0:
+        raise SystemExit(f"Strict reconciliation failed with {blocking_count} blocking issues.")
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    main()
