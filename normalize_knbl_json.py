@@ -1,8 +1,22 @@
 import json
 from pathlib import Path
 
+MAP_PATH = Path(__file__).resolve().parent / "season_division_map.json"
+
+
+def _load_aliases() -> dict[str, str]:
+    if not MAP_PATH.exists():
+        return {}
+    data = json.loads(MAP_PATH.read_text(encoding="utf-8"))
+    return {
+        k.strip().upper(): v.strip().upper()
+        for k, v in (data.get("aliases") or {}).items()
+    }
+
 
 def normalize_data(data: dict, merge_stanbic_shields: bool = True) -> dict:
+    aliases = _load_aliases()
+
     def walk(obj):
         if isinstance(obj, dict):
             div = obj.get("division")
@@ -19,6 +33,8 @@ def normalize_data(data: dict, merge_stanbic_shields: bool = True) -> dict:
                         and upper == "STANBIC SHIELD"
                     ):
                         cleaned = "STANBIC SHIELDS"
+                    elif upper in aliases:
+                        cleaned = aliases[upper]
                     obj[key] = cleaned
             for v in obj.values():
                 walk(v)
