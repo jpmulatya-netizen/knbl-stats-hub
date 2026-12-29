@@ -1,0 +1,50 @@
+name: KNBL Data Reconciliation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "knbl_dashboard_data.json"
+      - "player_registry.json"
+      - "export_dashboard_json.py"
+      - "normalize_knbl_json.py"
+      - "audit_json.py"
+      - "reconcile_audit.py"
+      - ".github/workflows/reconcile.yml"
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run JSON normalization guard
+        run: python normalize_knbl_json.py
+
+      - name: Run existing JSON audit if present
+        run: |
+          if [ -f audit_json.py ]; then
+            python audit_json.py
+          fi
+
+      - name: Run general reconciliation audit
+        env:
+          KNBL_STRICT_RECONCILE: "0"
+        run: python reconcile_audit.py
+
+      - name: Upload reconciliation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reconciliation-report
+          path: reconciliation_report.json
+          if-no-files-found: ignore
