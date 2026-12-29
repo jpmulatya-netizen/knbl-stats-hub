@@ -727,28 +727,62 @@
       render();
     }
 
-    function renderSplitCard(title, s) {
-      if (!s || (s.gp ?? 0) === 0) {
-        return `
-          <div class="split-card">
-            <div class="split-title">${title}</div>
-            <div class="split-meta">0 GP</div>
-            <div class="split-lines empty" style="padding:0;">No games recorded</div>
-          </div>`;
-      }
-      return `
-        <div class="split-card">
-          <div class="split-title">${title}</div>
-          <div class="split-meta">${fmtAvg(s.gp)} GP • ${fmtAvg(s.pts)} PTS</div>
-          <div class="split-lines">
-            <strong>${fmtAvg(s.ppg)}</strong> PPG •
-            <strong>${fmtAvg(s.rpg)}</strong> RPG •
-            <strong>${fmtAvg(s.apg)}</strong> APG<br/>
-            FG ${fmtAvg(s.fg_pct)}% • 3P ${fmtAvg(s.tp_pct)}% • FT ${fmtAvg(s.ft_pct)}%
-          </div>
-        </div>`;
-    }
+   function resolveBreakdownSplits(player, selectedYear, gameLogs = []) {
+  const splits = (player && player.splits) || {};
+  const reg = { ...(splits.regular || {}) };
+  const ply = { ...(splits.playoffs || {}) };
+  const totalGp = Number((player && player.gp) || (splits.all && splits.all.gp) || 0);
+  const isAllYears = !selectedYear || String(selectedYear).toUpperCase() === "ALL";
+  const splitGpSum = Number(reg.gp || 0) + Number(ply.gp || 0);
 
+  if (isAllYears && totalGp > 0 && splitGpSum < totalGp && Array.isArray(gameLogs) && gameLogs.length > 0) {
+    const agg = {
+      regular: { gp: 0, pts: 0, reb: 0, ast: 0, _source: "logs" },
+      playoffs: { gp: 0, pts: 0, reb: 0, ast: 0, _source: "logs" }
+    };
+    for (const g of gameLogs) {
+      const stage = String((g && (g.stage || g.type)) || "").toLowerCase();
+      const bucket = stage.startsWith("ply") || stage.includes("play") ? agg.playoffs : agg.regular;
+      bucket.gp += 1;
+      bucket.pts += Number((g && g.pts) || 0);
+      bucket.reb += Number((g && g.reb) || 0);
+      bucket.ast += Number((g && g.ast) || 0);
+    }
+    return {
+      regular: agg.regular.gp > 0 ? agg.regular : reg,
+      playoffs: agg.playoffs.gp > 0 ? agg.playoffs : ply
+    };
+  }
+  return { regular: reg, playoffs: ply };
+}
+
+function renderSplitCard(title, s) {
+  const gp = Number(s && s.gp ? s.gp : 0);
+  if (!s || gp === 0) {
+    return `
+      <div class="split-card">
+        <div class="split-title">${title}</div>
+        <div class="split-meta">0 GP</div>
+        <div class="split-lines empty" style="padding:0;">No games recorded</div>
+      </div>`;
+  }
+  const note = s._source === "logs"
+    ? `<div class="split-note" style="font-size:11px;opacity:0.75;">Derived from game logs</div>`
+    : "";
+  const pts = Number(s.pts || 0);
+  const reb = Number(s.reb || 0);
+  const ast = Number(s.ast || 0);
+  const ppg = s.ppg != null ? Number(s.ppg).toFixed(0) : (pts / gp).toFixed(0);
+  const rpg = s.rpg != null ? Number(s.rpg).toFixed(0) : (reb / gp).toFixed(0);
+  const apg = s.apg != null ? Number(s.apg).toFixed(0) : (ast / gp).toFixed(0);
+  return `
+    <div class="split-card">
+      <div class="split-title">${title}</div>
+      <div class="split-meta">${gp} GP • ${pts.toFixed(0)} PTS</div>
+      <div class="split-lines">${ppg} PPG • ${rpg} RPG • ${apg} APG</div>
+      ${note}
+    </div>`;
+}
     function renderPlayerDetail(player, stageVal, yearVal, qualInfo, statsOverride) {
       const detailEl = document.getElementById("playerDetail");
       if (!player) {
@@ -810,8 +844,14 @@
         </div>
 
         <div class="split-grid">
-          ${renderSplitCard("Regular Season", splits.regular)}
-          ${renderSplitCard("Playoffs", splits.playoffs)}
+                  ${(() => {
+            const resolved = resolveBreakdownSplits(player, yearVal, matchingGames);
+            return [
+              renderSplitCard("Regular Season", resolved.regular),
+              renderSplitCard("Playoffs", resolved.playoffs)
+            ].join("");
+          })()}
+
         </div>
 
         <div class="split-card">
